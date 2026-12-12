@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Campus City — India's engineering colleges in 3D</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="scene"></div>
+
+  <header class="panel top">
+    <div class="brand">
+      <h1>Campus City</h1>
+      <p><span id="count">…</span> engineering colleges · height = NIRF rank · lit = open now</p>
+    </div>
+    <div class="search">
+      <input id="search" type="search" placeholder="Search an institute or city…" autocomplete="off" aria-label="Search institutes" />
+      <ul id="results" role="listbox" hidden></ul>
+    </div>
+  </header>
+
+  <aside class="panel side" id="side">
+    <button class="collapse" id="collapse" aria-label="Toggle filters">☰</button>
+    <div class="side-body">
+      <h2>Districts</h2>
+      <div id="filters" class="chips"></div>
+      <label class="toggle"><input type="checkbox" id="openOnly" /> Show only open now</label>
+
+      <h2>Time <span class="muted">(IST)</span></h2>
+      <div class="time">
+        <label class="toggle"><input type="checkbox" id="live" checked /> Live</label>
+        <select id="day" disabled aria-label="Day">
+          <option value="1">Mon</option><option value="2">Tue</option><option value="3">Wed</option>
+          <option value="4">Thu</option><option value="5">Fri</option><option value="6">Sat</option><option value="0">Sun</option>
+        </select>
+        <input id="hour" type="range" min="0" max="23.5" step="0.5" disabled aria-label="Hour" />
+        <span id="clock" class="clock"></span>
+      </div>
+      <p class="muted small" id="openCount"></p>
+
+      <button class="primary" id="addBtn">+ Add or correct an organisation</button>
+      <details class="sources">
+        <summary>Data sources</summary>
+        <ul id="sources"></ul>
+        <p class="small muted">Ranks come from each institute's latest NIRF Engineering entry on Wikipedia; the year is shown on every card. Opening hours are typical office hours unless an institute has submitted its own.</p>
+      </details>
+    </div>
+  </aside>
+
+  <div id="card" class="card" hidden></div>
+
+  <dialog id="addDialog">
+    <form id="addForm" method="dialog">
+      <h2>Add or correct an organisation</h2>
+      <p class="muted small">Submissions are reviewed before they appear in the city. Only add <b>public</b> business contact details.</p>
+      <label>Type
+        <select name="type" required>
+          <option>Institute</option><option>Startup</option><option>Company</option>
+        </select>
+      </label>
+      <label>Run by
+        <select name="ownership">
+          <option value="Govt">Government (state / central)</option><option value="Private">Private</option>
+        </select>
+      </label>
+      <label>Name <input name="name" required maxlength="120" /></label>
+      <label>Official website <input name="website" type="url" required placeholder="https://" /></label>
+      <div class="row">
+        <label>City <input name="city" maxlength="60" /></label>
+        <label>State <input name="state" maxlength="60" /></label>
+      </div>
+      <div class="row">
+        <label>Public email <input name="email" type="email" maxlength="120" /></label>
+        <label>Public phone <input name="phone" type="tel" maxlength="30" /></label>
+      </div>
+      <div class="row">
+        <label>Opens <input name="open" type="time" value="09:00" /></label>
+        <label>Closes <input name="close" type="time" value="17:30" /></label>
+        <label>Days
+          <select name="days">
+            <option value="1,2,3,4,5">Mon–Fri</option><option value="1,2,3,4,5,6">Mon–Sat</option><option value="0,1,2,3,4,5,6">Every day</option>
+          </select>
+        </label>
+      </div>
+      <div class="row">
+        <label>Employees (companies) <input name="employees" type="number" min="1" /></label>
+        <label>NIRF rank (institutes) <input name="rank" type="number" min="1" /></label>
+      </div>
+      <label>Source for size / rank <input name="source" type="url" placeholder="https:// link that proves it" /></label>
+      <label class="toggle"><input type="checkbox" name="hiring" /> Currently offering internships / jobs</label>
+      <div class="actions">
+        <button type="button" id="cancelAdd">Cancel</button>
+        <button type="submit" class="primary">Submit for review</button>
+      </div>
+      <div id="submitResult" class="small" hidden></div>
+    </form>
+  </dialog>
+
+  <div id="loading">Building the city…</div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
