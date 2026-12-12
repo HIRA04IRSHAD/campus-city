@@ -1,5 +1,7 @@
 # Campus City
 
+**Live:** https://hira04irshad.github.io/campus-city/
+
 A 3D city of 734 Indian engineering colleges, built only from real, free and open data.
 
 Districts: **IITs** (downtown), **NITs**, **IIITs & IISERs**, **State & Govt colleges**, **Private colleges**, and **Type not stated** (open data doesn't say whether these are government or private yet).
