@@ -31,10 +31,15 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 const safeUrl = (u) => { try { const x = new URL(u); return /^https?:$/.test(x.protocol) ? x.href : null; } catch { return null; } };
 
 // ---------- data ----------
-const [base, subs] = await Promise.all([
+const [base, subs, deptData] = await Promise.all([
   fetch('data/institutes.json').then((r) => r.json()),
   fetch('data/submissions.json').then((r) => (r.ok ? r.json() : [])).catch(() => []),
+  fetch('data/departments.json').then((r) => (r.ok ? r.json() : null)).catch(() => null),
 ]);
+for (const o of base.institutes) {
+  const d = deptData?.institutes?.[o.id];
+  if (d?.departments?.length) { o.depts = d.departments; o.deptsChecked = d.checkedAt; }
+}
 const orgs = mergeSubmissions(base.institutes, subs);
 $('count').textContent = orgs.length;
 $('sources').innerHTML = base.sources.map((s) => `<li>${esc(s)}</li>`).join('') + '<li>Approved community submissions</li>';
@@ -345,6 +350,7 @@ function cardHTML(o, pinned) {
     site ? ['Website', `<a href="${esc(site)}" target="_blank" rel="noopener">${esc(new URL(site).hostname.replace(/^www\./, ''))}</a>`] : null,
     ['Hours', esc(hoursText(o))],
     o.hiring ? ['Hiring', 'Offering internships / jobs'] : null,
+    o.depts ? ['Depts', esc(`${o.depts.length} listed, ${o.depts.filter((d) => d.hod).length} with HOD email`)] : null,
   ].filter(Boolean);
   const open = isOpen(o);
   return `
@@ -358,10 +364,25 @@ function cardHTML(o, pinned) {
       </div>
     </div>
     <dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
+    ${pinned && o.depts ? deptsHTML(o) : ''}
     ${!o.phone && !o.email ? '<div class="hint">No public phone or email in open data yet. Institutes can add theirs via “Add or correct”.</div>' : ''}
     ${pinned && site ? `<a class="visit" href="${esc(site)}" target="_blank" rel="noopener">Visit website ↗</a>` : ''}
-    ${!pinned && site ? '<div class="hint">Click the building to open its website</div>' : ''}
+    ${!pinned && o.depts ? '<div class="hint">Click the building to see departments and HOD emails</div>' : ''}
+    ${!pinned && !o.depts && site ? '<div class="hint">Click the building to open its website</div>' : ''}
     ${o.wikipedia ? `<div class="hint">Source: <a href="${esc(o.wikipedia)}" target="_blank" rel="noopener">Wikipedia</a> · <a href="${esc(o.wikidata)}" target="_blank" rel="noopener">Wikidata</a></div>` : ''}`;
+}
+function deptsHTML(o) {
+  const items = o.depts.map((d) => {
+    const url = safeUrl(d.url);
+    const src = d.hod && safeUrl(d.hod.source);
+    const name = url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(d.name)}</a>` : esc(d.name);
+    const hod = d.hod
+      ? `<div class="hod">HOD${d.hod.name ? ' ' + esc(d.hod.name) : ''}: <a href="mailto:${esc(d.hod.email)}">${esc(d.hod.email)}</a>${src ? ` <a class="src" href="${esc(src)}" target="_blank" rel="noopener" title="Page this email was found on">source</a>` : ''}</div>`
+      : '';
+    return `<li>${name}${hod}</li>`;
+  }).join('');
+  return `<div class="depts"><h4>Departments</h4><ul>${items}</ul></div>
+    <div class="hint">Read from the institute's own website${o.deptsChecked ? ' on ' + esc(o.deptsChecked) : ''}. Check the source page before writing.</div>`;
 }
 let pinnedOrg = null;
 function showCard(o, x, y, pinned = false) {
@@ -412,7 +433,7 @@ renderer.domElement.addEventListener('pointerup', (e) => {
   const o = m.userData.org;
   if (e.pointerType === 'mouse') {
     const site = safeUrl(o.website);
-    if (site) window.open(site, '_blank', 'noopener');
+    if (site && !o.depts) window.open(site, '_blank', 'noopener');
     else { pinnedOrg = o; setHighlight(m); showCard(o, e.clientX, e.clientY, true); }
   } else {
     // touch: no hover, so first tap shows the card with a "Visit website" button

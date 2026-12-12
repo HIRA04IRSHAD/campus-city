@@ -1,0 +1,4 @@
+{
+ "source": "Read from each institute's own website by scripts/fetch-departments.mjs. Each HOD email links to the page it was found on.",
+ "institutes": {}
+}
