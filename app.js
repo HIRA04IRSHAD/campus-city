@@ -9,7 +9,7 @@ import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 // ---------- config ----------
 const CONFIG = {
   // Set to "your-github-user/your-repo" to receive submissions as GitHub issues (free moderation queue).
-  githubRepo: '',
+  githubRepo: 'HIRA04IRSHAD/campus-city',
   // Used when an organisation has not submitted its own hours. Shown as "typical", never as verified.
   defaultHours: { days: [1, 2, 3, 4, 5], open: '09:00', close: '17:30', tz: 'Asia/Kolkata', verified: false },
 };
