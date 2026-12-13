@@ -35,13 +35,7 @@ Known gaps: only colleges with a Wikipedia article are included, so many small p
 
 ## Departments and HOD emails (`data/departments.json`)
 
-Built by `node scripts/fetch-departments.mjs` (Node 18+, no dependencies). It reads each college's own website: the home page, its departments / academics / contact pages, and each department's HOD or faculty page (at most 45 pages per site, one page at a time, and it follows `robots.txt`).
-
-- A department is listed only if the site links to it by name.
-- A HOD email is kept only if the site prints it next to "HOD" / "Head of Department", or the address itself says so (for example `hodcse@...`). Hidden forms like `hod [at] college [dot] ac [dot] in` and Cloudflare-protected addresses are decoded.
-- Every email keeps the URL of the page it was found on, shown as "source" on the card.
-
-Progress is saved as it runs, so it can be stopped and started again. Useful flags: `--limit=20`, `--only=Q858662` (Wikidata id), `--refresh`, `--concurrency=6`. Sites that only load content with JavaScript, use contact forms, or don't publish emails will have few or no results.
+The card can show a college's departments with HOD emails. No source is wired up yet, so the file is empty and the card shows nothing extra. Entries are keyed by Wikidata id: `{"institutes": {"Q858662": {"checkedAt": "YYYY-MM-DD", "departments": [{"name": "...", "url": "...", "hod": {"email": "...", "name": "...", "source": "page the email is published on"}}]}}}`.
 
 ## Community submissions
 
