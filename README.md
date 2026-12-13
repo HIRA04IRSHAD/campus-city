@@ -9,7 +9,7 @@ Districts: **IITs** (downtown), **NITs**, **IIITs & IISERs**, **State & Govt col
 - **Ranking picker**: choose any of the 16 NIRF 2025 lists (Engineering, Overall, Universities, Research, Innovation, State public universities, Management, Medical, Dental, Pharmacy, Law, Architecture, Agriculture, SDG, Open universities, Skill universities) or the older Wikipedia NIRF Engineering ranks. The city re-sorts so the best ranked stand tallest in the middle of each district, and the panel lists every ranked institution in order (click one to fly to it). Tick "Show only institutions in this ranking" to hide the rest.
 - **Height** = rank in the chosen list (log scale; red beacon = top of the list). Short grey towers are not ranked in that list. NIRF publishes exact ranks at the top and bands (for example 101-150) further down; a band is shown as the band and sorts at its midpoint.
 - **Lit windows** = open right now (IST). Hours are typical office hours (Mon–Fri 09:00–17:30) unless an institute submits its own.
-- **Hover** shows the contact card. **Click** opens the website, or, for colleges with department data, pins the card with each department and its HOD email. On phones, tap shows the card with a "Visit website" button.
+- **Hover** shows the contact card. **Click** opens the website, or, for the top 50 NIRF Engineering colleges, pins the card with each department and its head's email. On phones, tap shows the card with a "Visit website" button.
 - **Search** flies to an institute. **Filters** toggle districts or show only what's open.
 
 ## Run locally
@@ -48,7 +48,9 @@ Known gaps: only colleges with a Wikipedia article are included, so many small p
 
 ## Departments and HOD emails (`data/departments.json`)
 
-The card can show a college's departments with HOD emails. No source is wired up yet, so the file is empty and the card shows nothing extra. Entries are keyed by Wikidata id: `{"institutes": {"Q858662": {"checkedAt": "YYYY-MM-DD", "departments": [{"name": "...", "url": "...", "hod": {"email": "...", "name": "...", "source": "page the email is published on"}}]}}}`.
+Departments and their heads for 49 of the top 50 colleges in NIRF Engineering 2025, read from each college's own website on 2026-12-13: 596 departments, 356 with the head's email. Every entry links to the page it was published on, and nothing was guessed: if a page didn't name a head or give an email, the field is empty. Colleges run by schools show the head as Dean, Chair or Chairperson. Institute of Chemical Technology, Mumbai is missing because its site could not be read.
+
+Entries are keyed by building id: `{"institutes": {"Q858662": {"checkedAt": "YYYY-MM-DD", "headTitle": "HOD (optional, e.g. Dean)", "departments": [{"name": "...", "url": "...", "hod": {"name": "...", "email": "...", "source": "page the name or email is published on"}}]}}}`. `name` and `email` are each optional.
 
 ## Community submissions
 

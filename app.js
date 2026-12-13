@@ -43,12 +43,12 @@ const [base, subs, deptData, rankData] = await Promise.all([
   fetch('data/departments.json').then((r) => (r.ok ? r.json() : null)).catch(() => null),
   fetch('data/rankings.json').then((r) => (r.ok ? r.json() : null)).catch(() => null),
 ]);
-for (const o of base.institutes) {
-  const d = deptData?.institutes?.[o.id];
-  if (d?.departments?.length) { o.depts = d.departments; o.deptsChecked = d.checkedAt; }
-}
 // Institutions that appear in an official NIRF list but were not in the Wikidata list get their own buildings
 if (rankData) base.institutes.push(...rankData.added.map((a) => ({ ...a })));
+for (const o of base.institutes) {
+  const d = deptData?.institutes?.[o.id];
+  if (d?.departments?.length) { o.depts = d.departments; o.deptsChecked = d.checkedAt; o.headTitle = d.headTitle || 'HOD'; }
+}
 for (const o of base.institutes) o.nirf = rankData?.ranks?.[o.id] || null;
 const orgs = mergeSubmissions(base.institutes, subs);
 $('count').textContent = orgs.length;
@@ -436,7 +436,7 @@ function cardHTML(o, pinned) {
     site ? ['Website', `<a href="${esc(site)}" target="_blank" rel="noopener">${esc(new URL(site).hostname.replace(/^www\./, ''))}</a>`] : null,
     ['Hours', esc(hoursText(o))],
     o.hiring ? ['Hiring', 'Offering internships / jobs'] : null,
-    o.depts ? ['Depts', esc(`${o.depts.length} listed, ${o.depts.filter((d) => d.hod).length} with HOD email`)] : null,
+    o.depts ? ['Depts', esc(`${o.depts.length} listed, ${o.depts.filter((d) => d.hod?.email).length} with ${o.headTitle} email`)] : null,
   ].filter(Boolean);
   const open = isOpen(o);
   return `
@@ -453,7 +453,7 @@ function cardHTML(o, pinned) {
     ${pinned && o.depts ? deptsHTML(o) : ''}
     ${!o.phone && !o.email ? '<div class="hint">No public phone or email in open data yet. Institutes can add theirs via “Add or correct”.</div>' : ''}
     ${pinned && site ? `<a class="visit" href="${esc(site)}" target="_blank" rel="noopener">Visit website ↗</a>` : ''}
-    ${!pinned && o.depts ? '<div class="hint">Click the building to see departments and HOD emails</div>' : ''}
+    ${!pinned && o.depts ? '<div class="hint">Click the building to see departments and ${esc(o.headTitle)} emails</div>' : ''}
     ${!pinned && !o.depts && site ? '<div class="hint">Click the building to open its website</div>' : ''}
     ${all ? `<div class="hint">Ranks: <a href="${esc(safeUrl(ranking.url) || BASE_URL)}" target="_blank" rel="noopener">NIRF India Rankings ${rankData.year}</a>, Ministry of Education</div>` : ''}
     ${o.wikipedia ? `<div class="hint">Source: <a href="${esc(o.wikipedia)}" target="_blank" rel="noopener">Wikipedia</a> · <a href="${esc(o.wikidata)}" target="_blank" rel="noopener">Wikidata</a></div>` : ''}`;
@@ -463,8 +463,9 @@ function deptsHTML(o) {
     const url = safeUrl(d.url);
     const src = d.hod && safeUrl(d.hod.source);
     const name = url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(d.name)}</a>` : esc(d.name);
-    const hod = d.hod
-      ? `<div class="hod">HOD${d.hod.name ? ' ' + esc(d.hod.name) : ''}: <a href="mailto:${esc(d.hod.email)}">${esc(d.hod.email)}</a>${src ? ` <a class="src" href="${esc(src)}" target="_blank" rel="noopener" title="Page this email was found on">source</a>` : ''}</div>`
+    const email = d.hod?.email ? `: <a href="mailto:${esc(d.hod.email)}">${esc(d.hod.email)}</a>` : '';
+    const hod = d.hod && (d.hod.name || d.hod.email)
+      ? `<div class="hod">${esc(o.headTitle)}${d.hod.name ? ' ' + esc(d.hod.name) : ''}${email}${src ? ` <a class="src" href="${esc(src)}" target="_blank" rel="noopener" title="Page this was found on">source</a>` : ''}</div>`
       : '';
     return `<li>${name}${hod}</li>`;
   }).join('');
