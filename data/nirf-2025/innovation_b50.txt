@@ -1,0 +1,40 @@
+Amity University|Gautam Budh Nagar|Uttar Pradesh
+Andhra University, Visakhapatnam|Visakhapatnam|Andhra Pradesh
+B. S. Abdur Rahman Crescent Institute of Science and Technology|Chennai|Tamil Nadu
+Banasthali Vidyapith|Banasthali|Rajasthan
+Chandigarh University|Mohali|Punjab
+Chitkara University|Rajpura|Punjab
+Galgotias University|Gautam Budh Nagar|Uttar Pradesh
+Gandhi Institute of Technology And Management (GITAM)|Visakhapatnam|Andhra Pradesh
+Gujarat Technological University|Ahmedabad|Gujarat
+Indraprastha Institute of Information Technology|New Delhi|Delhi
+Indian Agricultural Research Institute|New Delhi|Delhi
+Indian Institute of Technology (Banaras Hindu University) Varanasi|Varanasi|Uttar Pradesh
+Indian Institute of Technology (Indian School of Mines)|Dhanbad|Jharkhand
+Indian Institute of Technology Guwahati|Guwahati|Assam
+Indian Institute of Technology Indore|Indore|Madhya Pradesh
+Indian Institute of Technology Patna|Patna|Bihar
+Kalasalingam Academy of Research and Education|Krishnan Koil|Tamil Nadu
+Kalinga Institute of Industrial Technology|Bhubaneswar|Odisha
+KIET Group of Institutions|Ghaziabad|Uttar Pradesh
+Koneru Lakshmaiah Education Foundation University (K L College of Engineering)|Vaddeswaram|Andhra Pradesh
+Lovely Professional University|Phagwara|Punjab
+Manipal Academy of Higher Education-Manipal|Manipal|Karnataka
+Manipal University Jaipur|Jaipur|Rajasthan
+National Institute of Technology Calicut|Kozhikode|Kerala
+National Institute of Technology Rourkela|Rourkela|Odisha
+National Institute of Technology Tiruchirappalli|Tiruchirappalli|Tamil Nadu
+Pandit Deendayal Energy University|Gandhinagar|Gujarat
+Panjab University|Chandigarh|Chandigarh
+Parul University|Vadodara|Gujarat
+Rathinam Technical Campus|Coimbatore|Tamil Nadu
+S.R.M. Institute of Science and Technology|Chennai|Tamil Nadu
+Sathyabama Institute of Science and Technology|Chennai|Tamil Nadu
+Saveetha Institute of Medical and Technical Sciences|Chennai|Tamil Nadu
+Sharda University|Greater Noida|Uttar Pradesh
+Sri Krishna College of Engineering and Technology|Coimbatore|Tamil Nadu
+Sri Sairam Engineering College|Kancheepuram|Tamil Nadu
+Sri Sivasubramaniya Nadar College of Engineering|Kalavakkam|Tamil Nadu
+UPES|Dehradun|Uttarakhand
+Vel Tech Rangarajan Dr. Sagunthala R & D Institute of Science and Technology|Chennai|Tamil Nadu
+Vellore Institute of Technology|Vellore|Tamil Nadu

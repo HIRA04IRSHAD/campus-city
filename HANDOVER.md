@@ -4,9 +4,9 @@ Last updated 2026-12-13.
 
 ## What this is
 
-A 3D city (Three.js, plain static site, no build step) of Indian engineering colleges.
+A 3D city (Three.js, plain static site, no build step) of Indian colleges and universities.
 
-- Building height = NIRF Engineering rank (log scale, red beacon on top 10).
+- A ranking picker chooses one of the 16 NIRF 2025 lists (or the older Wikipedia NIRF Engineering ranks). Building height = rank in that list (log scale, red beacon on the top of the list), and the side panel lists the ranked institutions in order.
 - Lit windows = open now in IST.
 - Hover shows a contact card, click opens the website, search flies to a college, district filters.
 - "Add or correct" form opens a pre-filled GitHub issue labelled `submission`.
@@ -37,6 +37,7 @@ Before starting it, check:
 7. **QS rankings.** The owner asked about using QS World University Rankings. Answer given: not from the QS site (their terms forbid reuse and the data is paid), but the Wikipedia ranking infobox usually carries QS, THE and ARWU ranks with citations. Not yet approved or built (open item 2).
 8. **GitHub access trouble.** Pushes started failing with 403 "Claude doesn't have GitHub access". The owner reinstalled the Claude GitHub App (All repositories, read and write) and re-linked GitHub on claude.ai. After a few retries the push went through. If it happens again: reconnect at https://claude.ai/customize/connectors?auth_start=github&auth_start_force=1, check the app at https://github.com/apps/claude/installations/select_target, or start a new session.
 9. **Hand-off.** This file was written so work can continue in a new session.
+10. **All NIRF rankings and a picker (2026-12-13).** The owner asked for all rankings, a selector for which ranking to sort by, and as many universities as possible. All 16 NIRF 2025 lists were copied from nirfindia.org (read through a browser, since it blocks automated downloads) into `data/nirf-2025/`. `scripts/build-rankings.mjs` matches them to existing buildings and writes `data/rankings.json`; 210 matched and 426 institutions were added as new buildings in new districts. QS, THE and ARWU were not added because no free, consistent copy was reachable.
 
 ## GitHub access
 
@@ -58,13 +59,17 @@ Pushing works again as of 2026-12-13. The site is served from `main`. A session 
 | `data/submissions.json` | Approved community entries, merged by name at load time. Approve by pasting the issue's JSON here. |
 | `data/departments.json` | Departments and HOD emails. **Currently empty**, no source chosen yet (format in README). |
 | `scripts/fetch-institutes.mjs` | Rebuilds `institutes.json`. Needs Wikipedia and Wikidata access. |
+| `data/nirf-2025/` | The 16 official NIRF 2025 lists as text, plus `aliases.json` (hand-checked NIRF name to building name). |
+| `scripts/build-rankings.mjs` | Rebuilds `data/rankings.json` from `data/nirf-2025/`. No network needed. |
+| `data/rankings.json` | NIRF 2025 ranks per building, plus the 426 ranked institutions that were not in `institutes.json`. |
 
 Run the site locally with `python -m http.server 5173` in the repo folder.
 
 ## Data today
 
-- 734 colleges: 23 IITs, 31 NITs, 37 IIITs and IISERs, 243 state/govt, 248 private, 152 type not stated.
-- 593 have a website. 188 have a NIRF rank. Some known ones are missing a rank (NIT Trichy, IIT Hyderabad).
+- 1,160 buildings: the 734 Wikipedia colleges (23 IITs, 31 NITs, 37 IIITs and IISERs, 243 state/govt, 248 private, 152 type not stated) plus 426 from NIRF 2025 (143 universities, 59 medical and dental, 55 management, 54 pharmacy, 16 law, 14 agriculture, 85 other, mostly engineering colleges).
+- 636 buildings have at least one NIRF 2025 rank. The 426 NIRF-only buildings have no website, coordinates or govt/private type yet.
+- 593 of the Wikipedia colleges have a website. 188 have a Wikipedia NIRF rank. Some known ones are missing a rank (NIT Trichy, IIT Hyderabad).
 - Opening hours are a placeholder (Mon to Fri 09:00 to 17:30), marked "not verified".
 - Phone and email from open data are almost empty.
 - Govt/private classification follows Wikipedia and may be debatable (for example BIT Patna is listed as govt).
@@ -82,8 +87,8 @@ Site side (already built, kept): a college with entries in `data/departments.jso
 ## Open items, in rough priority
 
 1. Decide with the owner where department and HOD email data comes from (no scraper).
-2. **QS / THE / ARWU ranks (awaiting the owner's yes).** The plan is to read them from the same Wikipedia ranking infobox `fetch-institutes.mjs` already uses, not from the QS website (QS terms forbid reuse and the full data is paid). Show them on the card with the year and "per Wikipedia", and keep height on NIRF. Also proposed: a new "Universities" district for QS-ranked Indian universities not in the city yet (for example IISc, Delhi University). Only about 50 to 60 Indian institutes are QS ranked.
-3. Fill missing NIRF ranks. The owner could save the official NIRF 2025 Engineering page into `data/` for parsing, since nirfindia.org blocks automated downloads.
+2. **QS / THE / ARWU ranks.** Not added. Wikipedia infoboxes carry them only per institute, with mixed years, and Wikipedia was not reachable from the cloud session in bulk. If a free, consistent list is found, add it as another entry in `rankings.json` and it will appear in the picker.
+3. Add websites, coordinates and govt/private type for the 426 NIRF-only buildings, and check the few possible duplicates noted in the README.
 4. Real opening hours, from institute submissions.
 5. Measure frame rate on a low-end laptop and a phone.
 6. After the institution sector: startups and companies (internships and jobs).

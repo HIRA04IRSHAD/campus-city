@@ -1,0 +1,100 @@
+U-0456|1|Indian Institute of Technology Madras|Chennai|Tamil Nadu
+U-0220|2|Indian Institute of Science|Bengaluru|Karnataka
+U-0306|3|Indian Institute of Technology Bombay|Mumbai|Maharashtra
+I-1074|4|Indian Institute of Technology Delhi|New Delhi|Delhi
+I-1075|5|Indian Institute of Technology Kanpur|Kanpur|Uttar Pradesh
+U-0573|6|Indian Institute of Technology Kharagpur|Kharagpur|West Bengal
+U-0560|7|Indian Institute of Technology Roorkee|Roorkee|Uttarakhand
+N-15|8|All India Institute of Medical Sciences, Delhi|New Delhi|Delhi
+U-0109|9|Jawaharlal Nehru University|New Delhi|Delhi
+U-0500|10|Banaras Hindu University|Varanasi|Uttar Pradesh
+U-0053|11|Indian Institute of Technology Guwahati|Guwahati|Assam
+U-0013|12|Indian Institute of Technology Hyderabad|Hyderabad|Telangana
+U-0108|13|Jamia Millia Islamia|New Delhi|Delhi
+U-0234|14|Manipal Academy of Higher Education-Manipal|Manipal|Karnataka
+U-0120|15|University of Delhi|Delhi|Delhi
+U-0391|16|Birla Institute of Technology & Science -Pilani|Pilani|Rajasthan
+U-0436|17|Amrita Vishwa Vidyapeetham|Coimbatore|Tamil Nadu
+U-0575|18|Jadavpur University|Kolkata|West Bengal
+U-0496|19|Aligarh Muslim University|Aligarh|Uttar Pradesh
+U-0304|20|Homi Bhabha National Institute|Mumbai|Maharashtra
+U-0490|21|Vellore Institute of Technology|Vellore|Tamil Nadu
+U-0473|22|S.R.M. Institute of Science and Technology|Chennai|Tamil Nadu
+I-1441|23|Saveetha Institute of Medical and Technical Sciences|Chennai|Tamil Nadu
+U-0101|24|Indian Agricultural Research Institute|New Delhi|Delhi
+U-0363|25|Siksha `O` Anusandhan|Bhubaneswar|Odisha
+U-0042|26|University of Hyderabad|Hyderabad|Telangana
+U-0356|27|Kalinga Institute of Industrial Technology|Bhubaneswar|Odisha
+U-0273|27|Indian Institute of Technology Indore|Indore|Madhya Pradesh
+U-0439|29|Anna University|Chennai|Tamil Nadu
+U-0467|30|National Institute of Technology Tiruchirappalli|Tiruchirappalli|Tamil Nadu
+U-0701|31|Indian Institute of Technology (Banaras Hindu University) Varanasi|Varanasi|Uttar Pradesh
+U-0747|32|Chandigarh University|Mohali|Punjab
+U-0079|33|Post Graduate Institute of Medical Education and Research|Chandigarh|Chandigarh
+U-0357|34|National Institute of Technology Rourkela|Rourkela|Odisha
+U-0205|35|Indian Institute of Technology (Indian School of Mines)|Dhanbad|Jharkhand
+U-0064|36|Indian Institute of Technology Patna|Patna|Bihar
+U-0497|37|Amity University|Gautam Budh Nagar|Uttar Pradesh
+U-0222|38|JSS Academy of Higher Education and Research|Mysuru|Karnataka
+U-0139|39|Indian Institute of Technology Gandhinagar|Gandhinagar|Gujarat
+U-0329|40|Symbiosis International|Pune|Maharashtra
+U-0006|41|Andhra University, Visakhapatnam|Visakhapatnam|Andhra Pradesh
+U-0260|42|Kerala University|Thiruvananthapuram|Kerala
+U-0368|43|Jawaharlal Institute of Post Graduate Medical Education & Research|Puducherry|Puducherry
+I-1480|44|Thapar Institute of Engineering and Technology (Deemed-to-be-university)|Patiala|Punjab
+U-0263|45|National Institute of Technology Calicut|Kozhikode|Kerala
+U-0020|46|Koneru Lakshmaiah Education Foundation University (K L College of Engineering)|Vaddeswaram|Andhra Pradesh
+U-0570|47|Calcutta University|Kolkata|West Bengal
+U-0458|48|Kalasalingam Academy of Research and Education|Krishnan Koil|Tamil Nadu
+U-0379|49|Lovely Professional University|Phagwara|Punjab
+U-0253|50|Cochin University of Science and Technology|Cochin|Kerala
+U-0476|51|Shanmugha Arts Science Technology & Research Academy|Thanjavur|Tamil Nadu
+U-0052|52|Gauhati University|Guwahati|Assam
+U-0027|53|Osmania University|Hyderabad|Telangana
+U-0237|54|National Institute of Technology Karnataka, Surathkal|Surathkal|Karnataka
+U-0305|55|Indian Institute of Science Education & Research Pune|Pune|Maharashtra
+U-0378|56|Indian Institute of Technology Ropar|Rupnagar|Punjab
+U-0078|57|Panjab University|Chandigarh|Chandigarh
+U-0184|58|Indian Institute of Technology Mandi|Mandi|Himachal Pradesh
+U-0196|59|University of Kashmir|Srinagar|Jammu and Kashmir
+U-0236|60|National Institute of Mental Health & Neuro Sciences, Bangalore|Bengaluru|Karnataka
+U-0448|61|Bharathidasan University|Tiruchirappalli|Tamil Nadu
+U-0098|62|Delhi Technological University|New Delhi|Delhi
+U-0025|63|National Institute of Technology Warangal|Warangal|Telangana
+U-0308|64|Institute of Chemical Technology|Mumbai|Maharashtra
+U-0564|64|UPES|Dehradun|Uttarakhand
+U-0395|66|Indian Institute of Technology Jodhpur|Jodhpur|Rajasthan
+U-0572|67|Indian Institute of Science Education & Research Kolkata|Mohanpur|West Bengal
+I-1357|68|University of Madras|Chennai|Tamil Nadu
+U-0498|69|Babasheb Bhimrao Ambedkar University|Lucknow|Uttar Pradesh
+U-0377|70|Indian Institute of Science Education & Research, Mohali|Mohali|Punjab
+I-1110|71|Dr. D. Y. Patil Vidyapeeth|Pune|Maharashtra
+U-0555|72|Graphic Era University|Dehradun|Uttarakhand
+U-0435|73|Alagappa University|Karaikudi|Tamil Nadu
+U-0107|74|Jamia Hamdard|New Delhi|Delhi
+U-0272|75|Indian Institute of Science Education & Research Bhopal|Bhopal|Madhya Pradesh
+U-0447|76|Bharathiar University|Coimbatore|Tamil Nadu
+U-0410|77|Malaviya National Institute of Technology|Jaipur|Rajasthan
+U-0691|78|All India Institute of Medical Sciences Rishikesh|Rishikesh|Uttarakhand
+U-0262|79|Mahatma Gandhi University, Kottayam|Kottayam|Kerala
+U-0355|80|Indian Institute of Technology Bhubaneswar|Bhubaneswar|Odisha
+U-0381|81|Punjab Agricultural University|Ludhiana|Punjab
+C-16604|82|Sri Sivasubramaniya Nadar College of Engineering|Kalavakkam|Tamil Nadu
+U-0523|83|King George`s Medical University|Lucknow|Uttar Pradesh
+U-0295|84|Datta Meghe Institute of Higher Education and Research|Wardha|Maharashtra
+U-0642|85|Shiv Nadar University|Gautam Buddha Nagar|Uttar Pradesh
+U-0334|86|Visvesvaraya National Institute of Technology, Nagpur|Nagpur|Maharashtra
+U-0195|87|University of Jammu|Jammu|Jammu and Kashmir
+U-0485|88|Tamil Nadu Agricultural University|Coimbatore|Tamil Nadu
+U-0014|89|International Institute of Information Technology Hyderabad|Hyderabad|Telangana
+U-0446|90|Bharath Institute of Higher Education & Research|Chennai|Tamil Nadu
+U-0323|91|Savitribai Phule Pune University|Pune|Maharashtra
+U-0318|92|Mumbai University|Mumbai|Maharashtra
+U-0474|93|Sathyabama Institute of Science and Technology|Chennai|Tamil Nadu
+U-0200|94|Sher-e-Kashmir University of Agricultural Science and Technology of Kashmir|Srinagar|Jammu and Kashmir
+N-10|95|SVKM`s Narsee Monjee Institute of Management Studies|Mumbai|Maharashtra
+U-0217|96|Christ University|Bengaluru|Karnataka
+U-0055|97|National Institute of Technology Silchar|Silchar|Assam
+U-0749|98|Manipal University Jaipur|Jaipur|Rajasthan
+U-0739|99|Madan Mohan Malaviya University of Technology|Gorakhpur|Uttar Pradesh
+U-0688|100|All India Institute of Medical Sciences Bhubaneswar|Khordha|Odisha

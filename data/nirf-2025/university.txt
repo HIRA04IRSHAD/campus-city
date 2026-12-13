@@ -1,0 +1,100 @@
+U-0220|1
+U-0109|2
+U-0234|3
+U-0108|4
+U-0120|5
+U-0500|6
+U-0391|7
+U-0436|8
+U-0575|9
+U-0496|10
+U-0473|11
+U-0304|12
+I-1441|13
+U-0490|14
+U-0363|15
+U-0101|16
+U-0356|17
+U-0042|18
+U-0747|19
+U-0439|20
+U-0222|21
+U-0497|22
+U-0006|23
+U-0329|24
+U-0260|25
+I-1480|26
+U-0020|26
+U-0458|28
+U-0476|29
+U-0027|30
+U-0379|31
+U-0253|32
+U-0052|33
+U-0196|34
+U-0078|35
+U-0448|36
+U-0498|37
+I-1357|38
+U-0570|39
+U-0308|40
+I-1110|41
+U-0098|42
+U-0262|43
+U-0435|44
+U-0564|45
+U-0447|46
+U-0107|47
+U-0555|48
+U-0295|49
+U-0523|50
+U-0195|51
+N-10|52
+U-0474|53
+U-0318|54
+U-0014|55
+U-0323|56
+U-0642|57
+U-0749|58
+I-1361|59|Bharati Vidyapeeth|Pune|Maharashtra
+I-1486|60|Sri Ramachandra Institute of Higher Education and Research|Chennai|Tamil Nadu
+U-0451|61|Chettinad Academy of Research and Education|Kelambakkam, Chengalpattu District|Tamil Nadu
+U-0223|62|Jain University, Bangalore|Bengaluru|Karnataka
+U-0217|63
+U-0381|64
+U-0215|65|Bangalore University|Bengaluru|Karnataka
+U-0389|66|Banasthali Vidyapith|Banasthali|Rajasthan
+U-0370|67|Sri Balaji Vidyapeeth Mahatma Gandhi Medical College Campus|Puducherry|Puducherry
+U-0739|68
+U-0190|69|Shoolini University of Biotechnology and Management Sciences|Solan|Himachal Pradesh
+U-0043|70|Vignan's Foundation for Science, Technology and Research|Guntur|Andhra Pradesh
+U-0235|71|Mysore University|Mysuru|Karnataka
+U-0331|72|Tata Institute of Social Sciences|Mumbai|Maharashtra
+U-0485|73
+U-0136|74|Gujarat University|Ahmedabad|Gujarat
+U-0200|75
+U-0446|76
+U-0372|77|Central University of Punjab|Bathinda|Punjab
+U-0373|78|Chitkara University|Rajpura|Punjab
+U-0056|79|Tezpur University|Tezpur|Assam
+U-0239|80|NITTE|Mangaluru|Karnataka
+U-0017|81|Jawaharlal Nehru Technological University|Hyderabad|Telangana
+U-0345|82|Mizoram University|Aizawl|Mizoram
+U-0449|83|Central University of Tamil Nadu|Tiruvarur|Tamil Nadu
+U-0003|84|Acharya Nagarjuna University|Guntur|Andhra Pradesh
+U-0463|85|Madurai Kamaraj University|Madurai|Tamil Nadu
+U-0168|85|Maharishi Markandeshwar|Ambala|Haryana
+U-0541|87|Sharda University|Greater Noida|Uttar Pradesh
+U-0011|88|Gandhi Institute of Technology And Management (GITAM)|Visakhapatnam|Andhra Pradesh
+U-0392|89|Central University of Rajasthan|Kishangarh|Rajasthan
+U-0384|90|Sant Longowal Institute of Engineering & Technology|Longowal|Punjab
+U-0321|91|Padmashree Dr. D. Y. Patil Vidyapeeth, Mumbai|Mumbai|Maharashtra
+U-0202|92|Birla Institute of Technology|Ranchi|Jharkhand
+U-0099|93|Guru Gobind Singh Indraprastha University|New Delhi|Delhi
+U-0470|94|Periyar University|Salem|Tamil Nadu
+U-0248|95|University of Agricultural Sciences, Bangalore|Bengaluru|Karnataka
+U-0169|96|Manav Rachna International Institute of Research & Studies|Faridabad|Haryana
+U-0050|97|Assam University-Silchar|Silchar|Assam
+U-0524|98|University of Lucknow|Lucknow|Uttar Pradesh
+U-0444|99|Avinashilingam Institute for Home Science & Higher Education for Women|Coimbatore|Tamil Nadu
+U-0105|100|Indraprastha Institute of Information Technology|New Delhi|Delhi

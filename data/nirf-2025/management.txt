@@ -1,0 +1,100 @@
+S-8890|1|Indian Institute of Management Ahmedabad|Ahmedabad|Gujarat
+S-8903|2|Indian Institute of Management Bangalore|Bengaluru|Karnataka
+S-8909|3|Indian Institute of Management Kozhikode|Kozhikode|Kerala
+I-1074|4|Indian Institute of Technology Delhi|New Delhi|Delhi
+S-8959|5|Indian Institute of Management Lucknow|Lucknow|Uttar Pradesh
+S-8931|6|Indian Institute of Management Mumbai|Mumbai|Maharashtra
+S-8972|7|Indian Institute of Management Calcutta|Kolkata|West Bengal
+S-8918|8|Indian Institute of Management Indore|Indore|Madhya Pradesh
+I-1170|9|Management Development Institute|Gurugram|Haryana
+S-132|10|XLRI - Xavier School of Management|Jamshedpur|Jharkhand
+C-19343|11|Symbiosis Institute of Business Management|Pune|Maharashtra
+U-0573|12|Indian Institute of Technology Kharagpur|Kharagpur|West Bengal
+U-0456|13|Indian Institute of Technology Madras|Chennai|Tamil Nadu
+U-0306|14|Indian Institute of Technology Bombay|Mumbai|Maharashtra
+S-8868|15|Indian Institute of Management Raipur|Raipur|Chhattisgarh
+S-8948|16|Indian Institute of Management Tiruchirappalli|Tiruchirappalli|Tamil Nadu
+U-0102|17|Indian Institute of Foreign Trade|New Delhi|Delhi
+S-8904|18|Indian Institute of Management Ranchi|Ranchi|Jharkhand
+S-8895|19|Indian Institute of Management Rohtak|Rohtak|Haryana
+I-1044|20|S. P. Jain Institute of Management and Research|Mumbai|Maharashtra
+S-8942|21|Indian Institute of Management Udaipur|Udaipur|Rajasthan
+U-0560|22|Indian Institute of Technology Roorkee|Roorkee|Uttarakhand
+S-8967|23|Indian Institute of Management Kashipur|Kashipur|Uttarakhand
+N-10|24|SVKM's Narsee Monjee Institute of Management Studies|Mumbai|Maharashtra
+S-15962|25|Indian Institute of Management Nagpur|Nagpur|Maharashtra
+U-0436|26|Amrita Vishwa Vidyapeetham|Coimbatore|Tamil Nadu
+I-1075|27|Indian Institute of Technology Kanpur|Kanpur|Uttar Pradesh
+U-0108|28|Jamia Millia Islamia|New Delhi|Delhi
+U-1007|29|Indian Institute of Management Visakhapatnam|Visakhapatnam|Andhra Pradesh
+S-394|30|Institute of Management Technology, Ghaziabad|Ghaziabad|Uttar Pradesh
+U-1006|31|Indian Institute of Management Bodh Gaya|Gaya|Bihar
+U-0747|32|Chandigarh University|Mohali|Punjab
+S-14875|33|MICA|Ahmedabad|Gujarat
+S-6|34|Indian Institute of Management Sambalpur|Sambalpur|Odisha
+U-1004|35|Indian Institute of Management Jammu|Jammu|Jammu and Kashmir
+U-0564|36|UPES|Dehradun|Uttarakhand
+N-16|37|Great Lakes Institute of Management, Chennai|Chennai|Tamil Nadu
+S-8937|38|Indian Institute of Management Shillong|Shillong|Meghalaya
+S-156|39|T. A. Pai Management Institute Manipal|Manipal|Karnataka
+I-1064|40|IMI Delhi|New Delhi|Delhi
+S-3283|41|Jaipuria Institute of Management, Noida|Noida|Uttar Pradesh
+I-1408|42|IMI Kolkata|Kolkata|West Bengal
+S-87|43|Goa Institute of Management|Sanquelim|Goa
+U-0379|44|Lovely Professional University|Phagwara|Punjab
+U-0715|45|XIM University|Bhubaneswar|Odisha
+U-0012|46|ICFAI Foundation for Higher Education, Hyderabad|Hyderabad|Telangana
+I-1480|46|Thapar Institute of Engineering and Technology|Patiala|Punjab
+U-0205|48|Indian Institute of Technology (Indian School of Mines) Dhanbad|Dhanbad|Jharkhand
+U-0497|49|Amity University|Gautam Budh Nagar|Uttar Pradesh
+S-17295|50|Great Lakes Institute of Management, Gurgaon|Gurugram|Haryana
+S-15911|51|Indian Institute of Management Sirmaur|Sirmaur|Himachal Pradesh
+U-0555|52|Graphic Era University|Dehradun|Uttarakhand
+U-0146|53|Nirma University|Ahmedabad|Gujarat
+S-92|54|Institute of Rural Management Anand|Anand|Gujarat
+S-331|55|Loyola Institute of Business Administration|Chennai|Tamil Nadu
+U-0473|56|S.R.M. Institute of Science and Technology|Chennai|Tamil Nadu
+U-0217|57|Christ University|Bengaluru|Karnataka
+U-0467|57|National Institute of Technology Tiruchirappalli|Tiruchirappalli|Tamil Nadu
+I-1066|59|Fore School of Management|New Delhi|Delhi
+U-0500|60|Banaras Hindu University|Varanasi|Uttar Pradesh
+S-354|61|Birla Institute of Management Technology|Greater Noida|Uttar Pradesh
+U-0410|62|Malaviya National Institute of Technology|Jaipur|Rajasthan
+I-1441|63|Saveetha Institute of Medical and Technical Sciences|Chennai|Tamil Nadu
+S-16881|64|Indian Institute of Management Amritsar|Amritsar|Punjab
+S-220|65|K.J. Somaiya Institute of Management|Mumbai|Maharashtra
+U-0363|66|Siksha 'O' Anusandhan|Bhubaneswar|Odisha
+S-419|67|Jaipuria Institute of Management, Lucknow|Lucknow|Uttar Pradesh
+U-0356|68|Kalinga Institute of Industrial Technology|Bhubaneswar|Odisha
+U-0496|69|Aligarh Muslim University|Aligarh|Uttar Pradesh
+U-0020|70|Koneru Lakshmaiah Education Foundation University|Vaddeswaram|Andhra Pradesh
+U-0213|71|Alliance University|Bengaluru|Karnataka
+I-1132|72|Institute of Management Technology, Hyderabad|Hyderabad|Telangana
+U-0223|73|Jain University, Bangalore|Bengaluru|Karnataka
+S-309|74|Jaipuria Institute of Management, Jaipur|Jaipur|Rajasthan
+S-19472|75|Prin. L.N. Welingkar Institute of Management Development and Research|Mumbai|Maharashtra
+U-0099|76|Guru Gobind Singh Indraprastha University|New Delhi|Delhi
+U-0735|77|BML Munjal University|Gurugram|Haryana
+U-0373|78|Chitkara University|Rajpura|Punjab
+U-0498|79|Babasaheb Bhimrao Ambedkar University|Lucknow|Uttar Pradesh
+C-36557|80|Thiagarajar School of Management|Madurai|Tamil Nadu
+U-0749|81|Manipal University Jaipur|Jaipur|Rajasthan
+U-0253|82|Cochin University of Science and Technology|Kochi|Kerala
+U-0739|83|Madan Mohan Malaviya University of Technology|Gorakhpur|Uttar Pradesh
+C-37013|84|PSG College of Technology|Coimbatore|Tamil Nadu
+U-0263|85|National Institute of Technology Calicut|Kozhikode|Kerala
+S-78|86|New Delhi Institute of Management|New Delhi|Delhi
+U-0107|87|Jamia Hamdard|New Delhi|Delhi
+U-0439|88|Anna University|Chennai|Tamil Nadu
+U-0147|89|Pandit Deendayal Energy University|Gandhinagar|Gujarat
+C-32855|90|Jagan Institute of Management Studies|Delhi|Delhi
+S-164|91|Rajagiri Business School|Kochi|Kerala
+U-0078|92|Panjab University|Chandigarh|Chandigarh
+U-0267|93|Atal Bihari Vajpayee Indian Institute of Information Technology and Management|Gwalior|Madhya Pradesh
+I-1124|94|IMI Bhubaneswar|Bhubaneswar|Odisha
+S-14553|95|National Institute of Agricultural Extension Management|Hyderabad|Telangana
+N-4|96|Bharathidasan Institute of Management|Tiruchirappalli|Tamil Nadu
+U-0202|97|Birla Institute of Technology|Ranchi|Jharkhand
+U-0395|98|Indian Institute of Technology Jodhpur|Jodhpur|Rajasthan
+I-1048|99|Institute of Management Technology, Nagpur|Nagpur|Maharashtra
+U-0524|100|University of Lucknow|Lucknow|Uttar Pradesh

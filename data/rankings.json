@@ -1,0 +1,9664 @@
+{
+ "generated": "2026-12-13T17:44:56.942Z",
+ "source": "NIRF India Rankings 2025, National Institutional Ranking Framework, Ministry of Education, Government of India (https://www.nirfindia.org/Rankings/2025/Ranking.html)",
+ "year": 2025,
+ "rankings": [
+  {
+   "key": "engineering",
+   "label": "NIRF Engineering 2025",
+   "url": "https://www.nirfindia.org/Rankings/2025/EngineeringRanking.html",
+   "count": 300
+  },
+  {
+   "key": "overall",
+   "label": "NIRF Overall 2025",
+   "url": "https://www.nirfindia.org/Rankings/2025/OverallRanking.html",
+   "count": 200
+  },
+  {
+   "key": "university",
+   "label": "NIRF Universities 2025",
+   "url": "https://www.nirfindia.org/Rankings/2025/UniversityRanking.html",
+   "count": 200
+  },
+  {
+   "key": "research",
+   "label": "NIRF Research institutions 2025",
+   "url": "https://www.nirfindia.org/Rankings/2025/ResearchRanking.html",
+   "count": 50
+  },
+  {
+   "key": "innovation",
+   "label": "NIRF Innovation 2025",
+   "url": "https://www.nirfindia.org/Rankings/2025/InnovationRanking.html",
+   "count": 50
+  },
+  {
+   "key": "statepublic",
+   "label": "NIRF State public universities 2025",
+   "url": "https://www.nirfindia.org/Rankings/2025/STATEPUBLICUNIVERSITYRanking.html",
+   "count": 50
+  },
+  {
+   "key": "management",
+   "label": "NIRF Management 2025",
+   "url": "https://www.nirfindia.org/Rankings/2025/ManagementRanking.html",
+   "count": 100
+  },
+  {
+   "key": "medical",
+   "label": "NIRF Medical 2025",
+   "url": "https://www.nirfindia.org/Rankings/2025/MedicalRanking.html",
+   "count": 50
+  },
+  {
+   "key": "dental",
+   "label": "NIRF Dental 2025",
+   "url": "https://www.nirfindia.org/Rankings/2025/DentalRanking.html",
+   "count": 39
+  },
+  {
+   "key": "pharmacy",
+   "label": "NIRF Pharmacy 2025",
+   "url": "https://www.nirfindia.org/Rankings/2025/PharmacyRanking.html",
+   "count": 100
+  },
+  {
+   "key": "law",
+   "label": "NIRF Law 2025",
+   "url": "https://www.nirfindia.org/Rankings/2025/LawRanking.html",
+   "count": 40
+  },
+  {
+   "key": "architecture",
+   "label": "NIRF Architecture and planning 2025",
+   "url": "https://www.nirfindia.org/Rankings/2025/ArchitectureRanking.html",
+   "count": 40
+  },
+  {
+   "key": "agriculture",
+   "label": "NIRF Agriculture and allied sectors 2025",
+   "url": "https://www.nirfindia.org/Rankings/2025/AgricultureRanking.html",
+   "count": 40
+  },
+  {
+   "key": "sdg",
+   "label": "NIRF Sustainable development goals 2025",
+   "url": "https://www.nirfindia.org/Rankings/2025/SDGInstitutionsRanking.html",
+   "count": 10
+  },
+  {
+   "key": "openuniversity",
+   "label": "NIRF Open universities 2025",
+   "url": "https://www.nirfindia.org/Rankings/2025/OPENUNIVERSITYRanking.html",
+   "count": 3
+  },
+  {
+   "key": "skilluniversity",
+   "label": "NIRF Skill universities 2025",
+   "url": "https://www.nirfindia.org/Rankings/2025/SKILLUNIVERSITYRanking.html",
+   "count": 3
+  }
+ ],
+ "ranks": {
+  "Q858662": {
+   "engineering": {
+    "rank": 1
+   },
+   "overall": {
+    "rank": 1
+   },
+   "research": {
+    "rank": 2
+   },
+   "innovation": {
+    "rank": 1
+   },
+   "management": {
+    "rank": 13
+   },
+   "sdg": {
+    "rank": 1
+   }
+  },
+  "Q1194650": {
+   "engineering": {
+    "rank": 2
+   },
+   "overall": {
+    "rank": 4
+   },
+   "research": {
+    "rank": 3
+   },
+   "innovation": {
+    "rank": 7
+   },
+   "management": {
+    "rank": 4
+   },
+   "sdg": {
+    "rank": 8
+   }
+  },
+  "Q1661242": {
+   "engineering": {
+    "rank": 3
+   },
+   "overall": {
+    "rank": 3
+   },
+   "research": {
+    "rank": 4
+   },
+   "innovation": {
+    "rank": 2
+   },
+   "management": {
+    "rank": 14
+   }
+  },
+  "Q782682": {
+   "engineering": {
+    "rank": 4
+   },
+   "overall": {
+    "rank": 5
+   },
+   "research": {
+    "rank": 6
+   },
+   "innovation": {
+    "rank": 5
+   },
+   "management": {
+    "rank": 27
+   }
+  },
+  "Q1661243": {
+   "engineering": {
+    "rank": 5
+   },
+   "overall": {
+    "rank": 6
+   },
+   "research": {
+    "rank": 5
+   },
+   "innovation": {
+    "rank": 4
+   },
+   "management": {
+    "rank": 12
+   },
+   "law": {
+    "rank": 6
+   },
+   "architecture": {
+    "rank": 3
+   }
+  },
+  "Q3366382": {
+   "engineering": {
+    "rank": 6
+   },
+   "overall": {
+    "rank": 7
+   },
+   "research": {
+    "rank": 8
+   },
+   "innovation": {
+    "rank": 8
+   },
+   "management": {
+    "rank": 22
+   },
+   "architecture": {
+    "rank": 1
+   },
+   "sdg": {
+    "rank": 6
+   }
+  },
+  "Q2808676": {
+   "engineering": {
+    "rank": 7
+   },
+   "overall": {
+    "rank": 12
+   },
+   "research": {
+    "rank": 15
+   },
+   "innovation": {
+    "rank": 6
+   }
+  },
+  "Q3518863": {
+   "engineering": {
+    "rank": 8
+   },
+   "overall": {
+    "rank": 11
+   },
+   "research": {
+    "rank": 10
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q3521821": {
+   "engineering": {
+    "rank": 9
+   },
+   "overall": {
+    "rank": 30
+   },
+   "research": {
+    "rank": 33
+   },
+   "management": {
+    "rank": 57
+   },
+   "architecture": {
+    "rank": 9
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q3701750": {
+   "engineering": {
+    "rank": 10
+   },
+   "overall": {
+    "rank": 31
+   },
+   "research": {
+    "rank": 22
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q2648311": {
+   "engineering": {
+    "rank": 11
+   },
+   "overall": {
+    "rank": 16
+   },
+   "university": {
+    "rank": 7
+   },
+   "research": {
+    "rank": 18
+   },
+   "pharmacy": {
+    "rank": 2
+   }
+  },
+  "Q6020729": {
+   "engineering": {
+    "rank": 12
+   },
+   "overall": {
+    "rank": 27
+   },
+   "research": {
+    "rank": 24
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q6973743": {
+   "engineering": {
+    "rank": 13
+   },
+   "overall": {
+    "rank": 34
+   },
+   "research": {
+    "rank": 30
+   },
+   "architecture": {
+    "rank": 7
+   },
+   "sdg": {
+    "rank": 9
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q7392844": {
+   "engineering": {
+    "rank": 14
+   },
+   "overall": {
+    "rank": 22
+   },
+   "university": {
+    "rank": 11
+   },
+   "research": {
+    "rank": 25
+   },
+   "management": {
+    "rank": 56
+   },
+   "medical": {
+    "rank": 18
+   },
+   "pharmacy": {
+    "rank": 10
+   },
+   "law": {
+    "rank": 25
+   },
+   "architecture": {
+    "rank": 18
+   },
+   "agriculture": {
+    "rank": 33
+   },
+   "sdg": {
+    "rank": 4
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q6021557": {
+   "engineering": {
+    "rank": 15
+   },
+   "overall": {
+    "rank": 35
+   },
+   "research": {
+    "rank": 27
+   },
+   "management": {
+    "rank": 48
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q3298919": {
+   "engineering": {
+    "rank": 16
+   },
+   "overall": {
+    "rank": 21
+   },
+   "university": {
+    "rank": 14
+   },
+   "research": {
+    "rank": 14
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q7413": {
+   "engineering": {
+    "rank": 17
+   },
+   "overall": {
+    "rank": 54
+   }
+  },
+  "Q2579702": {
+   "engineering": {
+    "rank": 18
+   },
+   "overall": {
+    "rank": 18
+   },
+   "university": {
+    "rank": 9
+   },
+   "research": {
+    "rank": 23
+   },
+   "statepublic": {
+    "rank": 1
+   },
+   "pharmacy": {
+    "rank": 24
+   },
+   "architecture": {
+    "rank": 16
+   }
+  },
+  "Q3440945": {
+   "engineering": {
+    "rank": 19
+   },
+   "overall": {
+    "rank": 36
+   },
+   "research": {
+    "rank": 39
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q165053": {
+   "engineering": {
+    "rank": 20
+   },
+   "overall": {
+    "rank": 29
+   },
+   "university": {
+    "rank": 20
+   },
+   "research": {
+    "rank": 26
+   },
+   "innovation": {
+    "rank": 9
+   },
+   "statepublic": {
+    "rank": 2
+   },
+   "management": {
+    "rank": 88
+   },
+   "architecture": {
+    "rank": 28
+   }
+  },
+  "Q6973731": {
+   "engineering": {
+    "rank": 21
+   },
+   "overall": {
+    "rank": 45
+   },
+   "management": {
+    "rank": 85
+   },
+   "architecture": {
+    "rank": 2
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q7513963": {
+   "engineering": {
+    "rank": 22
+   },
+   "overall": {
+    "rank": 25
+   },
+   "university": {
+    "rank": 15
+   },
+   "research": {
+    "rank": 49
+   },
+   "management": {
+    "rank": 66
+   },
+   "medical": {
+    "rank": 15
+   },
+   "dental": {
+    "rank": 9
+   },
+   "law": {
+    "rank": 10
+   }
+  },
+  "Q4748684": {
+   "engineering": {
+    "rank": 23
+   },
+   "overall": {
+    "rank": 17
+   },
+   "university": {
+    "rank": 8
+   },
+   "research": {
+    "rank": 31
+   },
+   "management": {
+    "rank": 26
+   },
+   "medical": {
+    "rank": 9
+   },
+   "dental": {
+    "rank": 14
+   },
+   "pharmacy": {
+    "rank": 14
+   }
+  },
+  "Q2340211": {
+   "engineering": {
+    "rank": 24
+   },
+   "overall": {
+    "rank": 13
+   },
+   "university": {
+    "rank": 4
+   },
+   "research": {
+    "rank": 20
+   },
+   "management": {
+    "rank": 28
+   },
+   "dental": {
+    "rank": 17
+   },
+   "law": {
+    "rank": 8
+   },
+   "architecture": {
+    "rank": 5
+   },
+   "sdg": {
+    "rank": 3
+   }
+  },
+  "Q3440920": {
+   "engineering": {
+    "rank": 25
+   },
+   "overall": {
+    "rank": 39
+   },
+   "research": {
+    "rank": 36
+   }
+  },
+  "Q3532713": {
+   "engineering": {
+    "rank": 26
+   },
+   "overall": {
+    "rank": 58
+   },
+   "innovation": {
+    "rank": 10
+   }
+  },
+  "Q1814816": {
+   "engineering": {
+    "rank": 27
+   },
+   "overall": {
+    "rank": 66
+   },
+   "management": {
+    "rank": 98
+   }
+  },
+  "Q6973724": {
+   "engineering": {
+    "rank": 28
+   },
+   "overall": {
+    "rank": 63
+   }
+  },
+  "Q7710683": {
+   "engineering": {
+    "rank": 29
+   },
+   "overall": {
+    "rank": 44
+   },
+   "university": {
+    "rank": 26
+   },
+   "research": {
+    "rank": 42
+   },
+   "management": {
+    "rank": 46
+   }
+  },
+  "Q3630445": {
+   "engineering": {
+    "rank": 30
+   },
+   "overall": {
+    "rank": 62
+   },
+   "university": {
+    "rank": 42
+   },
+   "statepublic": {
+    "rank": 13
+   }
+  },
+  "nirf-U-0747": {
+   "engineering": {
+    "rank": 31
+   },
+   "overall": {
+    "rank": 32
+   },
+   "university": {
+    "rank": 19
+   },
+   "research": {
+    "rank": 34
+   },
+   "management": {
+    "rank": 32
+   },
+   "pharmacy": {
+    "rank": 15
+   },
+   "architecture": {
+    "rank": 14
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q1814795": {
+   "engineering": {
+    "rank": 32
+   },
+   "overall": {
+    "rank": 56
+   },
+   "research": {
+    "rank": 47
+   }
+  },
+  "Q10996442": {
+   "engineering": {
+    "rank": 33
+   },
+   "overall": {
+    "rank": 48
+   },
+   "university": {
+    "rank": 28
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q196544": {
+   "engineering": {
+    "rank": 34
+   },
+   "overall": {
+    "rank": 19
+   },
+   "university": {
+    "rank": 10
+   },
+   "research": {
+    "rank": 28
+   },
+   "management": {
+    "rank": 69
+   },
+   "medical": {
+    "rank": 29
+   },
+   "dental": {
+    "rank": 28
+   },
+   "law": {
+    "rank": 9
+   },
+   "architecture": {
+    "rank": 26
+   }
+  },
+  "Q6342915": {
+   "engineering": {
+    "rank": 35
+   },
+   "overall": {
+    "rank": 46
+   },
+   "university": {
+    "rank": 26
+   },
+   "management": {
+    "rank": 70
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q12060998": {
+   "engineering": {
+    "rank": 36
+   },
+   "overall": {
+    "rank": 27
+   },
+   "university": {
+    "rank": 17
+   },
+   "research": {
+    "rank": 43
+   },
+   "management": {
+    "rank": 68
+   },
+   "medical": {
+    "rank": 24
+   },
+   "dental": {
+    "rank": 26
+   },
+   "law": {
+    "rank": 14
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q4746980": {
+   "engineering": {
+    "rank": 37
+   },
+   "overall": {
+    "rank": 37
+   },
+   "university": {
+    "rank": 22
+   },
+   "research": {
+    "rank": 38
+   },
+   "management": {
+    "rank": 49
+   },
+   "pharmacy": {
+    "rank": 18
+   },
+   "agriculture": {
+    "rank": 15
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q1666653": {
+   "engineering": {
+    "rank": 38
+   },
+   "overall": {
+    "rank": 89
+   },
+   "university": {
+    "rank": 55
+   }
+  },
+  "Q1814765": {
+   "engineering": {
+    "rank": 39
+   },
+   "overall": {
+    "rank": 80
+   }
+  },
+  "Q7488784": {
+   "engineering": {
+    "rank": 40
+   },
+   "overall": {
+    "rank": 51
+   },
+   "university": {
+    "rank": 29
+   },
+   "law": {
+    "rank": 11
+   }
+  },
+  "Q6040089": {
+   "engineering": {
+    "rank": 41
+   },
+   "overall": {
+    "rank": 64
+   },
+   "university": {
+    "rank": 40
+   },
+   "research": {
+    "rank": 41
+   },
+   "pharmacy": {
+    "rank": 6
+   }
+  },
+  "Q12446581": {
+   "engineering": {
+    "rank": 42
+   },
+   "overall": {
+    "rank": 77
+   },
+   "research": {
+    "rank": 50
+   },
+   "management": {
+    "rank": 62
+   },
+   "architecture": {
+    "rank": 12
+   }
+  },
+  "nirf-U-0564": {
+   "engineering": {
+    "rank": 43
+   },
+   "overall": {
+    "rank": 64
+   },
+   "university": {
+    "rank": 45
+   },
+   "research": {
+    "rank": 45
+   },
+   "management": {
+    "rank": 36
+   },
+   "law": {
+    "rank": 18
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q7936655": {
+   "engineering": {
+    "rank": 44
+   },
+   "overall": {
+    "rank": 86
+   },
+   "architecture": {
+    "rank": 10
+   }
+  },
+  "nirf-I-1441": {
+   "engineering": {
+    "rank": 45
+   },
+   "overall": {
+    "rank": 23
+   },
+   "university": {
+    "rank": 13
+   },
+   "research": {
+    "rank": 13
+   },
+   "management": {
+    "rank": 63
+   },
+   "medical": {
+    "rank": 11
+   },
+   "dental": {
+    "rank": 2
+   },
+   "law": {
+    "rank": 19
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "nirf-U-0329": {
+   "engineering": {
+    "rank": 46
+   },
+   "overall": {
+    "rank": 40
+   },
+   "university": {
+    "rank": 24
+   }
+  },
+  "Q7586280": {
+   "engineering": {
+    "rank": 47
+   },
+   "overall": {
+    "rank": 82
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q5756621": {
+   "engineering": {
+    "rank": 48
+   },
+   "overall": {
+    "rank": 49
+   },
+   "university": {
+    "rank": 31
+   },
+   "research": {
+    "rank": 40
+   },
+   "management": {
+    "rank": 44
+   },
+   "pharmacy": {
+    "rank": 13
+   },
+   "law": {
+    "rank": 26
+   },
+   "architecture": {
+    "rank": 24
+   },
+   "agriculture": {
+    "rank": 17
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q6973712": {
+   "engineering": {
+    "rank": 49
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "Q3633984": {
+   "engineering": {
+    "rank": 50
+   },
+   "overall": {
+    "rank": 97
+   }
+  },
+  "Q179781": {
+   "engineering": {
+    "rank": 51
+   },
+   "university": {
+    "rank": 92
+   },
+   "management": {
+    "rank": 97
+   },
+   "pharmacy": {
+    "rank": 28
+   },
+   "architecture": {
+    "rank": 22
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "Q5597140": {
+   "engineering": {
+    "rank": 52
+   },
+   "overall": {
+    "rank": 72
+   },
+   "university": {
+    "rank": 48
+   },
+   "management": {
+    "rank": 52
+   }
+  },
+  "Q6973717": {
+   "engineering": {
+    "rank": 53
+   },
+   "architecture": {
+    "rank": 13
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "Q3348743": {
+   "engineering": {
+    "rank": 54
+   },
+   "architecture": {
+    "rank": 4
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "Q12430577": {
+   "engineering": {
+    "rank": 55
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "Q24896549": {
+   "engineering": {
+    "rank": 56
+   }
+  },
+  "Q20647464": {
+   "engineering": {
+    "rank": 57
+   },
+   "overall": {
+    "band": "151-200"
+   }
+  },
+  "nirf-U-0749": {
+   "engineering": {
+    "rank": 58
+   },
+   "overall": {
+    "rank": 98
+   },
+   "university": {
+    "rank": 58
+   },
+   "management": {
+    "rank": 81
+   },
+   "law": {
+    "rank": 32
+   },
+   "architecture": {
+    "rank": 21
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q6749812": {
+   "engineering": {
+    "rank": 59
+   }
+  },
+  "Q12445070": {
+   "engineering": {
+    "rank": 60
+   },
+   "overall": {
+    "rank": 99
+   },
+   "university": {
+    "rank": 68
+   },
+   "statepublic": {
+    "rank": 23
+   },
+   "management": {
+    "rank": 83
+   }
+  },
+  "Q1339553": {
+   "engineering": {
+    "rank": 61
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "Q2988778": {
+   "engineering": {
+    "rank": 62
+   },
+   "overall": {
+    "band": "151-200"
+   }
+  },
+  "Q17056472": {
+   "engineering": {
+    "rank": 63
+   },
+   "university": {
+    "rank": 100
+   },
+   "statepublic": {
+    "rank": 19
+   },
+   "overall": {
+    "band": "101-150"
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q19512294": {
+   "engineering": {
+    "rank": 64
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "Q17078124": {
+   "engineering": {
+    "rank": 65
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "Q7423738": {
+   "engineering": {
+    "rank": 66
+   }
+  },
+  "Q7120651": {
+   "engineering": {
+    "rank": 67
+   },
+   "management": {
+    "rank": 84
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "Q7426174": {
+   "engineering": {
+    "rank": 67
+   },
+   "overall": {
+    "rank": 93
+   },
+   "university": {
+    "rank": 53
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q1666651": {
+   "engineering": {
+    "rank": 69
+   }
+  },
+  "Q3346318": {
+   "engineering": {
+    "rank": 70
+   },
+   "statepublic": {
+    "rank": 39
+   },
+   "overall": {
+    "band": "101-150"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "Q4853957": {
+   "engineering": {
+    "rank": 71
+   },
+   "university": {
+    "rank": 66
+   },
+   "pharmacy": {
+    "rank": 22
+   },
+   "overall": {
+    "band": "101-150"
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q24884635": {
+   "engineering": {
+    "rank": 72
+   }
+  },
+  "Q6973723": {
+   "engineering": {
+    "rank": 73
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "Q1191166": {
+   "engineering": {
+    "rank": 74
+   },
+   "overall": {
+    "rank": 26
+   },
+   "university": {
+    "rank": 18
+   },
+   "research": {
+    "rank": 32
+   }
+  },
+  "Q6713103": {
+   "engineering": {
+    "rank": 75
+   },
+   "architecture": {
+    "rank": 31
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0217": {
+   "engineering": {
+    "rank": 76
+   },
+   "overall": {
+    "rank": 96
+   },
+   "university": {
+    "rank": 63
+   },
+   "management": {
+    "rank": 57
+   },
+   "law": {
+    "rank": 24
+   },
+   "architecture": {
+    "rank": 34
+   }
+  },
+  "Q24590509": {
+   "engineering": {
+    "rank": 77
+   }
+  },
+  "Q7286204": {
+   "engineering": {
+    "rank": 78
+   }
+  },
+  "Q7419098": {
+   "engineering": {
+    "rank": 79
+   },
+   "university": {
+    "rank": 90
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0043": {
+   "engineering": {
+    "rank": 80
+   },
+   "university": {
+    "rank": 70
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "Q6792425": {
+   "engineering": {
+    "rank": 81
+   },
+   "architecture": {
+    "rank": 17
+   },
+   "overall": {
+    "band": "151-200"
+   }
+  },
+  "Q12062406": {
+   "engineering": {
+    "rank": 82
+   }
+  },
+  "Q6973737": {
+   "engineering": {
+    "rank": 83
+   }
+  },
+  "Q6124019": {
+   "engineering": {
+    "rank": 84
+   },
+   "university": {
+    "rank": 62
+   },
+   "management": {
+    "rank": 73
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "Q6973715": {
+   "engineering": {
+    "rank": 85
+   },
+   "overall": {
+    "band": "151-200"
+   }
+  },
+  "Q12449999": {
+   "engineering": {
+    "rank": 86
+   },
+   "architecture": {
+    "rank": 35
+   },
+   "overall": {
+    "band": "151-200"
+   }
+  },
+  "Q24590282": {
+   "engineering": {
+    "rank": 87
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q4754407": {
+   "engineering": {
+    "rank": 88
+   }
+  },
+  "Q5102255": {
+   "engineering": {
+    "rank": 89
+   },
+   "university": {
+    "rank": 78
+   },
+   "management": {
+    "rank": 78
+   },
+   "pharmacy": {
+    "rank": 16
+   },
+   "architecture": {
+    "rank": 38
+   },
+   "overall": {
+    "band": "101-150"
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q3632682": {
+   "engineering": {
+    "rank": 90
+   },
+   "statepublic": {
+    "rank": 43
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "Q28173944": {
+   "engineering": {
+    "rank": 91
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "Q5251202": {
+   "engineering": {
+    "rank": 92
+   }
+  },
+  "Q567899": {
+   "engineering": {
+    "rank": 93
+   },
+   "overall": {
+    "rank": 57
+   },
+   "university": {
+    "rank": 35
+   },
+   "research": {
+    "rank": 37
+   },
+   "statepublic": {
+    "rank": 3
+   },
+   "management": {
+    "rank": 92
+   },
+   "pharmacy": {
+    "rank": 3
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q6165999": {
+   "engineering": {
+    "rank": 94
+   },
+   "university": {
+    "rank": 81
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-C-30045": {
+   "engineering": {
+    "rank": 95
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "Q6020617": {
+   "engineering": {
+    "rank": 96
+   },
+   "management": {
+    "rank": 93
+   }
+  },
+  "Q783251": {
+   "engineering": {
+    "rank": 97
+   },
+   "architecture": {
+    "rank": 30
+   }
+  },
+  "Q7130652": {
+   "engineering": {
+    "rank": 98
+   },
+   "management": {
+    "rank": 89
+   },
+   "university": {
+    "band": "151-200"
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q6973718": {
+   "engineering": {
+    "rank": 99
+   }
+  },
+  "Q7585862": {
+   "engineering": {
+    "rank": 100
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q948720": {
+   "overall": {
+    "rank": 2
+   },
+   "university": {
+    "rank": 1
+   },
+   "research": {
+    "rank": 1
+   },
+   "innovation": {
+    "rank": 3
+   }
+  },
+  "nirf-N-15": {
+   "overall": {
+    "rank": 8
+   },
+   "research": {
+    "rank": 11
+   },
+   "medical": {
+    "rank": 1
+   },
+   "dental": {
+    "rank": 1
+   }
+  },
+  "nirf-U-0109": {
+   "overall": {
+    "rank": 9
+   },
+   "university": {
+    "rank": 2
+   },
+   "research": {
+    "rank": 21
+   },
+   "sdg": {
+    "rank": 7
+   }
+  },
+  "Q806116": {
+   "overall": {
+    "rank": 10
+   },
+   "university": {
+    "rank": 6
+   },
+   "research": {
+    "rank": 16
+   },
+   "management": {
+    "rank": 60
+   },
+   "medical": {
+    "rank": 6
+   },
+   "dental": {
+    "rank": 15
+   },
+   "agriculture": {
+    "rank": 4
+   },
+   "sdg": {
+    "rank": 10
+   }
+  },
+  "nirf-U-0234": {
+   "overall": {
+    "rank": 14
+   },
+   "university": {
+    "rank": 3
+   },
+   "research": {
+    "rank": 19
+   },
+   "sdg": {
+    "rank": 5
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "nirf-U-0120": {
+   "overall": {
+    "rank": 15
+   },
+   "university": {
+    "rank": 5
+   },
+   "research": {
+    "rank": 12
+   }
+  },
+  "nirf-U-0304": {
+   "overall": {
+    "rank": 20
+   },
+   "university": {
+    "rank": 12
+   },
+   "research": {
+    "rank": 7
+   }
+  },
+  "nirf-U-0101": {
+   "overall": {
+    "rank": 24
+   },
+   "university": {
+    "rank": 16
+   },
+   "research": {
+    "rank": 29
+   },
+   "agriculture": {
+    "rank": 1
+   },
+   "sdg": {
+    "rank": 2
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "nirf-U-0079": {
+   "overall": {
+    "rank": 33
+   },
+   "medical": {
+    "rank": 2
+   }
+  },
+  "nirf-U-0222": {
+   "overall": {
+    "rank": 38
+   },
+   "university": {
+    "rank": 21
+   }
+  },
+  "Q3521052": {
+   "overall": {
+    "rank": 41
+   },
+   "university": {
+    "rank": 23
+   },
+   "statepublic": {
+    "rank": 4
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "nirf-U-0260": {
+   "overall": {
+    "rank": 42
+   },
+   "university": {
+    "rank": 25
+   },
+   "statepublic": {
+    "rank": 5
+   }
+  },
+  "nirf-U-0368": {
+   "overall": {
+    "rank": 43
+   },
+   "medical": {
+    "rank": 4
+   }
+  },
+  "nirf-U-0570": {
+   "overall": {
+    "rank": 47
+   },
+   "university": {
+    "rank": 39
+   },
+   "research": {
+    "rank": 48
+   },
+   "statepublic": {
+    "rank": 15
+   }
+  },
+  "Q3530803": {
+   "overall": {
+    "rank": 50
+   },
+   "university": {
+    "rank": 32
+   },
+   "statepublic": {
+    "rank": 6
+   },
+   "management": {
+    "rank": 82
+   },
+   "law": {
+    "rank": 13
+   }
+  },
+  "nirf-U-0052": {
+   "overall": {
+    "rank": 52
+   },
+   "university": {
+    "rank": 33
+   },
+   "statepublic": {
+    "rank": 9
+   }
+  },
+  "nirf-U-0027": {
+   "overall": {
+    "rank": 53
+   },
+   "university": {
+    "rank": 30
+   },
+   "statepublic": {
+    "rank": 7
+   }
+  },
+  "Q12443996": {
+   "overall": {
+    "rank": 55
+   },
+   "research": {
+    "rank": 35
+   }
+  },
+  "nirf-U-0196": {
+   "overall": {
+    "rank": 59
+   },
+   "university": {
+    "rank": 34
+   },
+   "statepublic": {
+    "rank": 8
+   }
+  },
+  "nirf-U-0236": {
+   "overall": {
+    "rank": 60
+   },
+   "medical": {
+    "rank": 7
+   }
+  },
+  "nirf-U-0448": {
+   "overall": {
+    "rank": 61
+   },
+   "university": {
+    "rank": 36
+   },
+   "statepublic": {
+    "rank": 16
+   }
+  },
+  "Q6020703": {
+   "overall": {
+    "rank": 67
+   },
+   "research": {
+    "rank": 46
+   }
+  },
+  "nirf-I-1357": {
+   "overall": {
+    "rank": 68
+   },
+   "university": {
+    "rank": 38
+   },
+   "statepublic": {
+    "rank": 18
+   }
+  },
+  "nirf-U-0498": {
+   "overall": {
+    "rank": 69
+   },
+   "university": {
+    "rank": 37
+   },
+   "management": {
+    "rank": 79
+   },
+   "pharmacy": {
+    "rank": 23
+   },
+   "law": {
+    "rank": 12
+   },
+   "agriculture": {
+    "rank": 21
+   }
+  },
+  "Q6020706": {
+   "overall": {
+    "rank": 70
+   }
+  },
+  "nirf-I-1110": {
+   "overall": {
+    "rank": 71
+   },
+   "university": {
+    "rank": 41
+   },
+   "medical": {
+    "rank": 12
+   },
+   "dental": {
+    "rank": 4
+   }
+  },
+  "nirf-U-0435": {
+   "overall": {
+    "rank": 73
+   },
+   "university": {
+    "rank": 44
+   },
+   "statepublic": {
+    "rank": 14
+   }
+  },
+  "nirf-U-0107": {
+   "overall": {
+    "rank": 74
+   },
+   "university": {
+    "rank": 47
+   },
+   "management": {
+    "rank": 87
+   },
+   "medical": {
+    "rank": 40
+   },
+   "pharmacy": {
+    "rank": 1
+   },
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q6020697": {
+   "overall": {
+    "rank": 75
+   }
+  },
+  "nirf-U-0447": {
+   "overall": {
+    "rank": 76
+   },
+   "university": {
+    "rank": 46
+   },
+   "statepublic": {
+    "rank": 10
+   }
+  },
+  "nirf-U-0691": {
+   "overall": {
+    "rank": 78
+   },
+   "medical": {
+    "rank": 13
+   }
+  },
+  "nirf-U-0262": {
+   "overall": {
+    "rank": 79
+   },
+   "university": {
+    "rank": 43
+   },
+   "statepublic": {
+    "rank": 17
+   }
+  },
+  "nirf-U-0381": {
+   "overall": {
+    "rank": 81
+   },
+   "university": {
+    "rank": 64
+   },
+   "statepublic": {
+    "rank": 28
+   },
+   "agriculture": {
+    "rank": 3
+   }
+  },
+  "nirf-U-0523": {
+   "overall": {
+    "rank": 83
+   },
+   "university": {
+    "rank": 50
+   },
+   "statepublic": {
+    "rank": 29
+   },
+   "medical": {
+    "rank": 8
+   },
+   "dental": {
+    "rank": 7
+   }
+  },
+  "nirf-U-0295": {
+   "overall": {
+    "rank": 84
+   },
+   "university": {
+    "rank": 49
+   },
+   "medical": {
+    "rank": 20
+   },
+   "dental": {
+    "rank": 36
+   }
+  },
+  "nirf-U-0642": {
+   "overall": {
+    "rank": 85
+   },
+   "university": {
+    "rank": 57
+   }
+  },
+  "nirf-U-0195": {
+   "overall": {
+    "rank": 87
+   },
+   "university": {
+    "rank": 51
+   },
+   "statepublic": {
+    "rank": 21
+   }
+  },
+  "nirf-U-0485": {
+   "overall": {
+    "rank": 88
+   },
+   "university": {
+    "rank": 73
+   },
+   "statepublic": {
+    "rank": 42
+   },
+   "agriculture": {
+    "rank": 6
+   }
+  },
+  "nirf-U-0446": {
+   "overall": {
+    "rank": 90
+   },
+   "university": {
+    "rank": 76
+   }
+  },
+  "nirf-U-0323": {
+   "overall": {
+    "rank": 91
+   },
+   "university": {
+    "rank": 56
+   },
+   "statepublic": {
+    "rank": 11
+   }
+  },
+  "nirf-U-0318": {
+   "overall": {
+    "rank": 92
+   },
+   "university": {
+    "rank": 54
+   },
+   "statepublic": {
+    "rank": 12
+   }
+  },
+  "nirf-U-0200": {
+   "overall": {
+    "rank": 94
+   },
+   "university": {
+    "rank": 75
+   },
+   "statepublic": {
+    "rank": 36
+   },
+   "agriculture": {
+    "rank": 7
+   }
+  },
+  "nirf-N-10": {
+   "overall": {
+    "rank": 95
+   },
+   "university": {
+    "rank": 52
+   },
+   "management": {
+    "rank": 24
+   },
+   "pharmacy": {
+    "rank": 11
+   },
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0688": {
+   "overall": {
+    "rank": 100
+   },
+   "medical": {
+    "rank": 14
+   }
+  },
+  "Q4901212": {
+   "university": {
+    "rank": 59
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-I-1486": {
+   "university": {
+    "rank": 60
+   },
+   "medical": {
+    "rank": 21
+   },
+   "dental": {
+    "rank": 13
+   },
+   "pharmacy": {
+    "rank": 36
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0451": {
+   "university": {
+    "rank": 61
+   },
+   "medical": {
+    "rank": 49
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0215": {
+   "university": {
+    "rank": 65
+   },
+   "statepublic": {
+    "rank": 26
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0370": {
+   "university": {
+    "rank": 67
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0190": {
+   "university": {
+    "rank": 69
+   },
+   "pharmacy": {
+    "rank": 44
+   },
+   "engineering": {
+    "band": "101-150"
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0235": {
+   "university": {
+    "rank": 71
+   },
+   "statepublic": {
+    "rank": 20
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0331": {
+   "university": {
+    "rank": 72
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0136": {
+   "university": {
+    "rank": 74
+   },
+   "statepublic": {
+    "rank": 25
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0372": {
+   "university": {
+    "rank": 77
+   },
+   "pharmacy": {
+    "rank": 20
+   },
+   "law": {
+    "rank": 40
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "Q7708635": {
+   "university": {
+    "rank": 79
+   },
+   "engineering": {
+    "band": "151-200"
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0239": {
+   "university": {
+    "rank": 80
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0345": {
+   "university": {
+    "rank": 82
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0449": {
+   "university": {
+    "rank": 83
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0003": {
+   "university": {
+    "rank": 84
+   },
+   "statepublic": {
+    "rank": 24
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0463": {
+   "university": {
+    "rank": 85
+   },
+   "statepublic": {
+    "rank": 31
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "Q6733405": {
+   "university": {
+    "rank": 85
+   },
+   "medical": {
+    "rank": 33
+   },
+   "pharmacy": {
+    "rank": 26
+   },
+   "engineering": {
+    "band": "101-150"
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0541": {
+   "university": {
+    "rank": 87
+   },
+   "pharmacy": {
+    "rank": 57
+   },
+   "engineering": {
+    "band": "101-150"
+   },
+   "overall": {
+    "band": "101-150"
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "nirf-U-0011": {
+   "university": {
+    "rank": 88
+   },
+   "pharmacy": {
+    "rank": 33
+   },
+   "law": {
+    "rank": 38
+   },
+   "engineering": {
+    "band": "101-150"
+   },
+   "overall": {
+    "band": "101-150"
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "nirf-U-0392": {
+   "university": {
+    "rank": 89
+   },
+   "pharmacy": {
+    "rank": 27
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0321": {
+   "university": {
+    "rank": 91
+   },
+   "engineering": {
+    "band": "201-300"
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "Q2746795": {
+   "university": {
+    "rank": 93
+   },
+   "statepublic": {
+    "rank": 22
+   },
+   "management": {
+    "rank": 76
+   },
+   "law": {
+    "rank": 22
+   },
+   "architecture": {
+    "rank": 36
+   },
+   "engineering": {
+    "band": "101-150"
+   },
+   "overall": {
+    "band": "151-200"
+   }
+  },
+  "nirf-U-0470": {
+   "university": {
+    "rank": 94
+   },
+   "statepublic": {
+    "rank": 40
+   },
+   "overall": {
+    "band": "151-200"
+   }
+  },
+  "nirf-U-0248": {
+   "university": {
+    "rank": 95
+   },
+   "statepublic": {
+    "rank": 37
+   },
+   "agriculture": {
+    "rank": 11
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "Q6747094": {
+   "university": {
+    "rank": 96
+   },
+   "dental": {
+    "rank": 33
+   },
+   "engineering": {
+    "band": "101-150"
+   },
+   "overall": {
+    "band": "151-200"
+   }
+  },
+  "nirf-U-0050": {
+   "university": {
+    "rank": 97
+   },
+   "pharmacy": {
+    "rank": 76
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0524": {
+   "university": {
+    "rank": 98
+   },
+   "statepublic": {
+    "rank": 27
+   },
+   "management": {
+    "rank": 100
+   },
+   "law": {
+    "rank": 29
+   },
+   "overall": {
+    "band": "151-200"
+   }
+  },
+  "nirf-U-0444": {
+   "university": {
+    "rank": 99
+   },
+   "overall": {
+    "band": "151-200"
+   }
+  },
+  "nirf-U-0713": {
+   "research": {
+    "rank": 9
+   }
+  },
+  "nirf-U-0330": {
+   "research": {
+    "rank": 17
+   }
+  },
+  "nirf-U-0224": {
+   "research": {
+    "rank": 44
+   }
+  },
+  "nirf-U-0051": {
+   "statepublic": {
+    "rank": 30
+   },
+   "pharmacy": {
+    "rank": 53
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "Q12423977": {
+   "statepublic": {
+    "rank": 32
+   },
+   "pharmacy": {
+    "rank": 49
+   },
+   "engineering": {
+    "band": "201-300"
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0464": {
+   "statepublic": {
+    "rank": 33
+   },
+   "overall": {
+    "band": "101-150"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "Q3275551": {
+   "statepublic": {
+    "rank": 34
+   },
+   "pharmacy": {
+    "rank": 42
+   },
+   "agriculture": {
+    "rank": 38
+   },
+   "engineering": {
+    "band": "201-300"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "Q6447364": {
+   "statepublic": {
+    "rank": 35
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0251": {
+   "statepublic": {
+    "rank": 38
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0506": {
+   "statepublic": {
+    "rank": 41
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-U-0554": {
+   "statepublic": {
+    "rank": 44
+   },
+   "agriculture": {
+    "rank": 9
+   },
+   "overall": {
+    "band": "101-150"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0325": {
+   "statepublic": {
+    "rank": 45
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "Q1173683": {
+   "statepublic": {
+    "rank": 46
+   },
+   "pharmacy": {
+    "rank": 43
+   },
+   "engineering": {
+    "band": "201-300"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "Q3535426": {
+   "statepublic": {
+    "rank": 47
+   },
+   "engineering": {
+    "band": "201-300"
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0366": {
+   "statepublic": {
+    "rank": 48
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0270": {
+   "statepublic": {
+    "rank": 49
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "Q7936658": {
+   "statepublic": {
+    "rank": 50
+   },
+   "engineering": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-S-8890": {
+   "management": {
+    "rank": 1
+   }
+  },
+  "nirf-S-8903": {
+   "management": {
+    "rank": 2
+   }
+  },
+  "nirf-S-8909": {
+   "management": {
+    "rank": 3
+   }
+  },
+  "nirf-S-8959": {
+   "management": {
+    "rank": 5
+   }
+  },
+  "nirf-S-8931": {
+   "management": {
+    "rank": 6
+   }
+  },
+  "nirf-S-8972": {
+   "management": {
+    "rank": 7
+   }
+  },
+  "nirf-S-8918": {
+   "management": {
+    "rank": 8
+   }
+  },
+  "nirf-I-1170": {
+   "management": {
+    "rank": 9
+   }
+  },
+  "nirf-S-132": {
+   "management": {
+    "rank": 10
+   }
+  },
+  "nirf-C-19343": {
+   "management": {
+    "rank": 11
+   }
+  },
+  "nirf-S-8868": {
+   "management": {
+    "rank": 15
+   }
+  },
+  "nirf-S-8948": {
+   "management": {
+    "rank": 16
+   }
+  },
+  "nirf-U-0102": {
+   "management": {
+    "rank": 17
+   }
+  },
+  "nirf-S-8904": {
+   "management": {
+    "rank": 18
+   }
+  },
+  "nirf-S-8895": {
+   "management": {
+    "rank": 19
+   }
+  },
+  "nirf-I-1044": {
+   "management": {
+    "rank": 20
+   }
+  },
+  "nirf-S-8942": {
+   "management": {
+    "rank": 21
+   }
+  },
+  "nirf-S-8967": {
+   "management": {
+    "rank": 23
+   }
+  },
+  "nirf-S-15962": {
+   "management": {
+    "rank": 25
+   }
+  },
+  "nirf-U-1007": {
+   "management": {
+    "rank": 29
+   }
+  },
+  "nirf-S-394": {
+   "management": {
+    "rank": 30
+   }
+  },
+  "nirf-U-1006": {
+   "management": {
+    "rank": 31
+   }
+  },
+  "nirf-S-14875": {
+   "management": {
+    "rank": 33
+   }
+  },
+  "nirf-S-6": {
+   "management": {
+    "rank": 34
+   }
+  },
+  "nirf-U-1004": {
+   "management": {
+    "rank": 35
+   }
+  },
+  "nirf-N-16": {
+   "management": {
+    "rank": 37
+   }
+  },
+  "nirf-S-8937": {
+   "management": {
+    "rank": 38
+   }
+  },
+  "nirf-S-156": {
+   "management": {
+    "rank": 39
+   }
+  },
+  "nirf-I-1064": {
+   "management": {
+    "rank": 40
+   }
+  },
+  "nirf-S-3283": {
+   "management": {
+    "rank": 41
+   }
+  },
+  "nirf-I-1408": {
+   "management": {
+    "rank": 42
+   }
+  },
+  "nirf-S-87": {
+   "management": {
+    "rank": 43
+   }
+  },
+  "nirf-U-0715": {
+   "management": {
+    "rank": 45
+   }
+  },
+  "nirf-U-0012": {
+   "management": {
+    "rank": 46
+   },
+   "law": {
+    "rank": 31
+   }
+  },
+  "nirf-S-17295": {
+   "management": {
+    "rank": 50
+   }
+  },
+  "nirf-S-15911": {
+   "management": {
+    "rank": 51
+   }
+  },
+  "Q2763240": {
+   "management": {
+    "rank": 53
+   },
+   "pharmacy": {
+    "rank": 32
+   },
+   "law": {
+    "rank": 33
+   },
+   "architecture": {
+    "rank": 29
+   },
+   "engineering": {
+    "band": "101-150"
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-S-92": {
+   "management": {
+    "rank": 54
+   }
+  },
+  "nirf-S-331": {
+   "management": {
+    "rank": 55
+   }
+  },
+  "nirf-I-1066": {
+   "management": {
+    "rank": 59
+   }
+  },
+  "nirf-S-354": {
+   "management": {
+    "rank": 61
+   }
+  },
+  "nirf-S-16881": {
+   "management": {
+    "rank": 64
+   }
+  },
+  "nirf-S-220": {
+   "management": {
+    "rank": 65
+   }
+  },
+  "nirf-S-419": {
+   "management": {
+    "rank": 67
+   }
+  },
+  "nirf-U-0213": {
+   "management": {
+    "rank": 71
+   },
+   "law": {
+    "rank": 20
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-I-1132": {
+   "management": {
+    "rank": 72
+   }
+  },
+  "nirf-S-309": {
+   "management": {
+    "rank": 74
+   }
+  },
+  "nirf-S-19472": {
+   "management": {
+    "rank": 75
+   }
+  },
+  "nirf-U-0735": {
+   "management": {
+    "rank": 77
+   },
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-C-36557": {
+   "management": {
+    "rank": 80
+   }
+  },
+  "nirf-S-78": {
+   "management": {
+    "rank": 86
+   }
+  },
+  "nirf-C-32855": {
+   "management": {
+    "rank": 90
+   }
+  },
+  "nirf-S-164": {
+   "management": {
+    "rank": 91
+   }
+  },
+  "nirf-I-1124": {
+   "management": {
+    "rank": 94
+   }
+  },
+  "nirf-S-14553": {
+   "management": {
+    "rank": 95
+   }
+  },
+  "nirf-N-4": {
+   "management": {
+    "rank": 96
+   }
+  },
+  "nirf-I-1048": {
+   "management": {
+    "rank": 99
+   }
+  },
+  "nirf-C-45654": {
+   "medical": {
+    "rank": 3
+   }
+  },
+  "nirf-N-33": {
+   "medical": {
+    "rank": 5
+   }
+  },
+  "nirf-C-7242": {
+   "medical": {
+    "rank": 10
+   }
+  },
+  "nirf-C-49008": {
+   "medical": {
+    "rank": 16
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0266": {
+   "medical": {
+    "rank": 17
+   }
+  },
+  "nirf-U-0689": {
+   "medical": {
+    "rank": 19
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-C-32922": {
+   "medical": {
+    "rank": 22
+   }
+  },
+  "nirf-C-16428": {
+   "medical": {
+    "rank": 23
+   }
+  },
+  "nirf-U-0687": {
+   "medical": {
+    "rank": 25
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-C-6414": {
+   "medical": {
+    "rank": 26
+   }
+  },
+  "nirf-U-0686": {
+   "medical": {
+    "rank": 27
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0106": {
+   "medical": {
+    "rank": 28
+   }
+  },
+  "nirf-C-40453": {
+   "medical": {
+    "rank": 30
+   }
+  },
+  "nirf-U-0690": {
+   "medical": {
+    "rank": 31
+   },
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-C-22461": {
+   "medical": {
+    "rank": 32
+   }
+  },
+  "nirf-C-29442": {
+   "medical": {
+    "rank": 34
+   }
+  },
+  "nirf-C-7251": {
+   "medical": {
+    "rank": 35
+   }
+  },
+  "nirf-C-29255": {
+   "medical": {
+    "rank": 36
+   }
+  },
+  "nirf-C-35009": {
+   "medical": {
+    "rank": 37
+   }
+  },
+  "nirf-I-1409": {
+   "medical": {
+    "rank": 38
+   },
+   "overall": {
+    "band": "151-200"
+   }
+  },
+  "nirf-N-17": {
+   "medical": {
+    "rank": 39
+   },
+   "overall": {
+    "band": "151-200"
+   }
+  },
+  "nirf-C-16424": {
+   "medical": {
+    "rank": 41
+   }
+  },
+  "nirf-C-47762": {
+   "medical": {
+    "rank": 42
+   }
+  },
+  "nirf-C-45515": {
+   "medical": {
+    "rank": 43
+   }
+  },
+  "nirf-C-5838": {
+   "medical": {
+    "rank": 44
+   }
+  },
+  "nirf-C-6051": {
+   "medical": {
+    "rank": 45
+   }
+  },
+  "nirf-C-24503": {
+   "medical": {
+    "rank": 46
+   }
+  },
+  "nirf-C-29209": {
+   "medical": {
+    "rank": 47
+   }
+  },
+  "nirf-C-30588": {
+   "medical": {
+    "rank": 48
+   }
+  },
+  "nirf-C-40345": {
+   "medical": {
+    "rank": 50
+   }
+  },
+  "nirf-C-28507": {
+   "dental": {
+    "rank": 3
+   }
+  },
+  "nirf-C-7254": {
+   "dental": {
+    "rank": 5
+   }
+  },
+  "nirf-C-19320": {
+   "dental": {
+    "rank": 6
+   }
+  },
+  "nirf-N-352": {
+   "dental": {
+    "rank": 8
+   }
+  },
+  "nirf-C-35008": {
+   "dental": {
+    "rank": 10
+   }
+  },
+  "nirf-C-7240": {
+   "dental": {
+    "rank": 11
+   }
+  },
+  "nirf-C-30756": {
+   "dental": {
+    "rank": 12
+   }
+  },
+  "nirf-U-0465": {
+   "dental": {
+    "rank": 16
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-N-153": {
+   "dental": {
+    "rank": 19
+   }
+  },
+  "nirf-C-14033": {
+   "dental": {
+    "rank": 20
+   }
+  },
+  "nirf-C-13829": {
+   "dental": {
+    "rank": 21
+   }
+  },
+  "nirf-U-0724": {
+   "dental": {
+    "rank": 22
+   },
+   "pharmacy": {
+    "rank": 56
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-C-6548": {
+   "dental": {
+    "rank": 23
+   }
+  },
+  "nirf-C-29150": {
+   "dental": {
+    "rank": 24
+   }
+  },
+  "nirf-N-238": {
+   "dental": {
+    "rank": 25
+   }
+  },
+  "nirf-N-91": {
+   "dental": {
+    "rank": 27
+   }
+  },
+  "nirf-C-24504": {
+   "dental": {
+    "rank": 29
+   }
+  },
+  "nirf-U-0461": {
+   "dental": {
+    "rank": 30
+   },
+   "architecture": {
+    "rank": 32
+   },
+   "engineering": {
+    "band": "151-200"
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-C-8528": {
+   "dental": {
+    "rank": 31
+   }
+  },
+  "nirf-C-45605": {
+   "dental": {
+    "rank": 32
+   }
+  },
+  "nirf-C-40178": {
+   "dental": {
+    "rank": 34
+   }
+  },
+  "nirf-C-48122": {
+   "dental": {
+    "rank": 35
+   }
+  },
+  "nirf-C-5910": {
+   "dental": {
+    "rank": 37
+   }
+  },
+  "nirf-C-8121": {
+   "dental": {
+    "rank": 38
+   }
+  },
+  "nirf-N-353": {
+   "dental": {
+    "rank": 39
+   }
+  },
+  "nirf-C-40342": {
+   "dental": {
+    "rank": 40
+   }
+  },
+  "nirf-C-35006": {
+   "pharmacy": {
+    "rank": 4
+   }
+  },
+  "nirf-I-1077": {
+   "pharmacy": {
+    "rank": 5
+   }
+  },
+  "nirf-C-35007": {
+   "pharmacy": {
+    "rank": 7
+   }
+  },
+  "nirf-C-7249": {
+   "pharmacy": {
+    "rank": 8
+   }
+  },
+  "nirf-U-0380": {
+   "pharmacy": {
+    "rank": 9
+   }
+  },
+  "nirf-I-1073": {
+   "pharmacy": {
+    "rank": 12
+   }
+  },
+  "nirf-N-26": {
+   "pharmacy": {
+    "rank": 17
+   }
+  },
+  "nirf-U-0853": {
+   "pharmacy": {
+    "rank": 19
+   }
+  },
+  "nirf-N-14": {
+   "pharmacy": {
+    "rank": 21
+   }
+  },
+  "nirf-C-10398": {
+   "pharmacy": {
+    "rank": 25
+   }
+  },
+  "nirf-I-1072": {
+   "pharmacy": {
+    "rank": 29
+   }
+  },
+  "nirf-S-58036": {
+   "pharmacy": {
+    "rank": 30
+   }
+  },
+  "nirf-I-1450": {
+   "pharmacy": {
+    "rank": 31
+   }
+  },
+  "nirf-C-35430": {
+   "pharmacy": {
+    "rank": 34
+   }
+  },
+  "nirf-I-1335": {
+   "pharmacy": {
+    "rank": 35
+   }
+  },
+  "nirf-I-1256": {
+   "pharmacy": {
+    "rank": 37
+   },
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "nirf-C-33877": {
+   "pharmacy": {
+    "rank": 38
+   }
+  },
+  "nirf-U-0427": {
+   "pharmacy": {
+    "rank": 39
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "Q6042679": {
+   "pharmacy": {
+    "rank": 40
+   },
+   "engineering": {
+    "band": "151-200"
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0763": {
+   "pharmacy": {
+    "rank": 41
+   },
+   "university": {
+    "band": "101-150"
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "nirf-C-409": {
+   "pharmacy": {
+    "rank": 45
+   }
+  },
+  "Q1747272": {
+   "pharmacy": {
+    "rank": 46
+   },
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-U-0085": {
+   "pharmacy": {
+    "rank": 47
+   },
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q16979726": {
+   "pharmacy": {
+    "rank": 48
+   },
+   "engineering": {
+    "band": "151-200"
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-C-24505": {
+   "pharmacy": {
+    "rank": 50
+   }
+  },
+  "nirf-C-19322": {
+   "pharmacy": {
+    "rank": 51
+   }
+  },
+  "nirf-I-1045": {
+   "pharmacy": {
+    "rank": 52
+   }
+  },
+  "nirf-U-0332": {
+   "pharmacy": {
+    "rank": 54
+   }
+  },
+  "nirf-U-0643": {
+   "pharmacy": {
+    "rank": 55
+   },
+   "law": {
+    "rank": 36
+   },
+   "engineering": {
+    "band": "101-150"
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "nirf-U-0135": {
+   "pharmacy": {
+    "rank": 58
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "nirf-U-0383": {
+   "pharmacy": {
+    "rank": 59
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-U-0034": {
+   "pharmacy": {
+    "rank": 60
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-U-0491": {
+   "pharmacy": {
+    "rank": 61
+   },
+   "engineering": {
+    "band": "151-200"
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0155": {
+   "pharmacy": {
+    "rank": 62
+   },
+   "law": {
+    "rank": 39
+   },
+   "engineering": {
+    "band": "101-150"
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0062": {
+   "pharmacy": {
+    "rank": 63
+   },
+   "law": {
+    "rank": 23
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-U-0413": {
+   "pharmacy": {
+    "rank": 64
+   }
+  },
+  "nirf-C-45540": {
+   "pharmacy": {
+    "rank": 65
+   }
+  },
+  "nirf-C-18900": {
+   "pharmacy": {
+    "rank": 66
+   }
+  },
+  "nirf-I-1289": {
+   "pharmacy": {
+    "rank": 67
+   }
+  },
+  "nirf-U-0502": {
+   "pharmacy": {
+    "rank": 68
+   }
+  },
+  "nirf-C-10283": {
+   "pharmacy": {
+    "rank": 69
+   }
+  },
+  "Q12061441": {
+   "pharmacy": {
+    "rank": 70
+   },
+   "engineering": {
+    "band": "101-150"
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-C-46111": {
+   "pharmacy": {
+    "rank": 71
+   },
+   "engineering": {
+    "band": "151-200"
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q104902909": {
+   "pharmacy": {
+    "rank": 72
+   },
+   "engineering": {
+    "band": "101-150"
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-U-0562": {
+   "pharmacy": {
+    "rank": 73
+   }
+  },
+  "nirf-C-26904": {
+   "pharmacy": {
+    "rank": 74
+   }
+  },
+  "nirf-U-0750": {
+   "pharmacy": {
+    "rank": 75
+   },
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-C-45585": {
+   "pharmacy": {
+    "rank": 77
+   }
+  },
+  "nirf-C-11091": {
+   "pharmacy": {
+    "rank": 78
+   }
+  },
+  "nirf-U-0415": {
+   "pharmacy": {
+    "rank": 79
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-C-40080": {
+   "pharmacy": {
+    "rank": 80
+   }
+  },
+  "nirf-C-10250": {
+   "pharmacy": {
+    "rank": 81
+   }
+  },
+  "nirf-C-40354": {
+   "pharmacy": {
+    "rank": 82
+   }
+  },
+  "Q3633128": {
+   "pharmacy": {
+    "rank": 83
+   }
+  },
+  "Q3347298": {
+   "pharmacy": {
+    "rank": 83
+   },
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "nirf-S-10906": {
+   "pharmacy": {
+    "rank": 85
+   }
+  },
+  "nirf-U-0525": {
+   "pharmacy": {
+    "rank": 86
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0536": {
+   "pharmacy": {
+    "rank": 87
+   }
+  },
+  "nirf-C-34531": {
+   "pharmacy": {
+    "rank": 88
+   }
+  },
+  "nirf-C-30858": {
+   "pharmacy": {
+    "rank": 89
+   }
+  },
+  "nirf-U-0720": {
+   "pharmacy": {
+    "rank": 90
+   }
+  },
+  "nirf-C-40235": {
+   "pharmacy": {
+    "rank": 91
+   }
+  },
+  "nirf-C-42167": {
+   "pharmacy": {
+    "rank": 92
+   }
+  },
+  "nirf-U-0515": {
+   "pharmacy": {
+    "rank": 93
+   }
+  },
+  "nirf-I-1243": {
+   "pharmacy": {
+    "rank": 94
+   }
+  },
+  "nirf-C-58318": {
+   "pharmacy": {
+    "rank": 95
+   }
+  },
+  "nirf-C-45757": {
+   "pharmacy": {
+    "rank": 96
+   }
+  },
+  "nirf-U-0861": {
+   "pharmacy": {
+    "rank": 97
+   }
+  },
+  "nirf-C-16179": {
+   "pharmacy": {
+    "rank": 98
+   }
+  },
+  "nirf-U-0492": {
+   "pharmacy": {
+    "rank": 99
+   }
+  },
+  "nirf-U-0702": {
+   "pharmacy": {
+    "rank": 100
+   }
+  },
+  "nirf-U-0238": {
+   "law": {
+    "rank": 1
+   }
+  },
+  "nirf-U-0111": {
+   "law": {
+    "rank": 2
+   }
+  },
+  "nirf-N-18": {
+   "law": {
+    "rank": 3
+   }
+  },
+  "nirf-U-0585": {
+   "law": {
+    "rank": 4
+   }
+  },
+  "nirf-U-0134": {
+   "law": {
+    "rank": 5
+   }
+  },
+  "nirf-C-19328": {
+   "law": {
+    "rank": 7
+   }
+  },
+  "nirf-U-0358": {
+   "law": {
+    "rank": 15
+   }
+  },
+  "nirf-C-23907": {
+   "law": {
+    "rank": 16
+   }
+  },
+  "nirf-U-0063": {
+   "law": {
+    "rank": 17
+   }
+  },
+  "nirf-U-0511": {
+   "law": {
+    "rank": 21
+   }
+  },
+  "nirf-U-0285": {
+   "law": {
+    "rank": 27
+   }
+  },
+  "nirf-U-0880": {
+   "law": {
+    "rank": 28
+   }
+  },
+  "nirf-U-0600": {
+   "law": {
+    "rank": 30
+   }
+  },
+  "nirf-U-1035": {
+   "law": {
+    "rank": 34
+   }
+  },
+  "nirf-U-0677": {
+   "law": {
+    "rank": 35
+   }
+  },
+  "nirf-C-22215": {
+   "law": {
+    "rank": 37
+   }
+  },
+  "nirf-U-0127": {
+   "architecture": {
+    "rank": 6
+   }
+  },
+  "nirf-U-0116": {
+   "architecture": {
+    "rank": 8
+   }
+  },
+  "nirf-U-0626": {
+   "architecture": {
+    "rank": 11
+   }
+  },
+  "nirf-C-43708": {
+   "architecture": {
+    "rank": 15
+   },
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0627": {
+   "architecture": {
+    "rank": 19
+   }
+  },
+  "nirf-C-57952": {
+   "architecture": {
+    "rank": 20
+   }
+  },
+  "Q7503828": {
+   "architecture": {
+    "rank": 23
+   },
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "nirf-U-0779": {
+   "architecture": {
+    "rank": 25
+   },
+   "engineering": {
+    "band": "101-150"
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-C-46330": {
+   "architecture": {
+    "rank": 27
+   }
+  },
+  "Q7783820": {
+   "architecture": {
+    "rank": 33
+   },
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "nirf-C-47256": {
+   "architecture": {
+    "rank": 37
+   }
+  },
+  "nirf-C-46873": {
+   "architecture": {
+    "rank": 39
+   }
+  },
+  "nirf-U-0830": {
+   "architecture": {
+    "rank": 40
+   }
+  },
+  "nirf-U-0171": {
+   "agriculture": {
+    "rank": 2
+   }
+  },
+  "nirf-U-0518": {
+   "agriculture": {
+    "rank": 5
+   }
+  },
+  "nirf-U-0293": {
+   "agriculture": {
+    "rank": 8
+   }
+  },
+  "nirf-U-0159": {
+   "agriculture": {
+    "rank": 10
+   },
+   "overall": {
+    "band": "101-150"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0257": {
+   "agriculture": {
+    "rank": 12
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "Q6020591": {
+   "agriculture": {
+    "rank": 13
+   },
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0075": {
+   "agriculture": {
+    "rank": 14
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0568": {
+   "agriculture": {
+    "rank": 16
+   }
+  },
+  "nirf-U-0048": {
+   "agriculture": {
+    "rank": 18
+   }
+  },
+  "nirf-U-0360": {
+   "agriculture": {
+    "rank": 19
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0181": {
+   "agriculture": {
+    "rank": 20
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "Q6973651": {
+   "agriculture": {
+    "rank": 22
+   },
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "nirf-U-0199": {
+   "agriculture": {
+    "rank": 23
+   }
+  },
+  "nirf-U-0784": {
+   "agriculture": {
+    "rank": 24
+   }
+  },
+  "nirf-U-0336": {
+   "agriculture": {
+    "rank": 24
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-U-0487": {
+   "agriculture": {
+    "rank": 26
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-U-0123": {
+   "agriculture": {
+    "rank": 27
+   }
+  },
+  "nirf-U-0087": {
+   "agriculture": {
+    "rank": 28
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-U-0179": {
+   "agriculture": {
+    "rank": 29
+   }
+  },
+  "nirf-U-0375": {
+   "agriculture": {
+    "rank": 30
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-U-0004": {
+   "agriculture": {
+    "rank": 31
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-U-0259": {
+   "agriculture": {
+    "rank": 31
+   }
+  },
+  "nirf-U-0145": {
+   "agriculture": {
+    "rank": 34
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-U-0246": {
+   "agriculture": {
+    "rank": 35
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-U-0060": {
+   "agriculture": {
+    "rank": 36
+   }
+  },
+  "nirf-U-0165": {
+   "agriculture": {
+    "rank": 37
+   }
+  },
+  "nirf-U-0591": {
+   "agriculture": {
+    "rank": 39
+   }
+  },
+  "nirf-U-0001": {
+   "agriculture": {
+    "rank": 40
+   }
+  },
+  "nirf-U-0104": {
+   "openuniversity": {
+    "rank": 1
+   }
+  },
+  "nirf-U-0228": {
+   "openuniversity": {
+    "rank": 2
+   }
+  },
+  "nirf-U-0546": {
+   "openuniversity": {
+    "rank": 3
+   }
+  },
+  "nirf-U-0979": {
+   "skilluniversity": {
+    "rank": 1
+   }
+  },
+  "nirf-U-0921": {
+   "skilluniversity": {
+    "rank": 2
+   }
+  },
+  "nirf-U-1048": {
+   "skilluniversity": {
+    "rank": 3
+   }
+  },
+  "Q7936047": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "nirf-chandigarh-engineering-college-cgc-landran-mohali-punjab": {
+   "engineering": {
+    "band": "101-150"
+   },
+   "overall": {
+    "band": "151-200"
+   }
+  },
+  "Q16257923": {
+   "engineering": {
+    "band": "101-150"
+   },
+   "overall": {
+    "band": "151-200"
+   }
+  },
+  "Q5141504": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "Q5331052": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "Q15262325": {
+   "engineering": {
+    "band": "101-150"
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "Q2713385": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "Q24884248": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "Q6166000": {
+   "engineering": {
+    "band": "101-150"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "Q6167945": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "Q6373705": {
+   "engineering": {
+    "band": "101-150"
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "Q6429263": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "Q39057033": {
+   "engineering": {
+    "band": "101-150"
+   },
+   "overall": {
+    "band": "151-200"
+   }
+  },
+  "nirf-mahindra-university-telangana": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "nirf-maulana-azad-national-urdu-university-telangana": {
+   "engineering": {
+    "band": "101-150"
+   },
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "Q6973730": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "Q10983460": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "Q6973732": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "Q6973735": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "Q6973739": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "nirf-nitte-meenakshi-institute-technology-karnataka": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "Q6020614": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "Q17082766": {
+   "engineering": {
+    "band": "101-150"
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-psg-institute-technology-and-applied-research-tamil-nadu": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "Q7118905": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "Q7273419": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "Q955176": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "nirf-siddaganga-institute-technology-karnataka": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "Q5974867": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "Q7894649": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "Q2005647": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "Q7918222": {
+   "engineering": {
+    "band": "101-150"
+   }
+  },
+  "nirf-amity-university-rajasthan-jaipur-rajasthan": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q4834194": {
+   "engineering": {
+    "band": "151-200"
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q4833841": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "nirf-bharati-vidyapeeth-deemed-university-college-engineering-maharashtra": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q5012995": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "nirf-cgc-college-engineering-landran-punjab": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q5068125": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "nirf-cvr-college-engineering-telangana": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "nirf-dayalbagh-educational-institute-uttar-pradesh": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "nirf-dr-dy-patil-institute-technology-maharashtra": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "nirf-gl-bajaj-institute-technology-and-management-uttar-pradesh": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "nirf-goka-raju-ranga-raju-institute-engineering-and-technology-telangana": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q6020615": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q29025147": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q6040275": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "nirf-islamic-university-science-and-technology-pulwama-jammu-and-kashmir": {
+   "engineering": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "Q8045956": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "nirf-jawaharlal-nehru-technological-university-andhra-pradesh": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "nirf-jspm-s-rajarshi-shahu-college-engineering-maharashtra": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q22080478": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q6443532": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q17071424": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q17078135": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q15261132": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q17078114": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "nirf-new-horizon-college-engineering-karnataka": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "nirf-nmam-institute-technology-karnataka": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q7055282": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q7277040": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q7503849": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "nirf-sona-college-technology-tamil-nadu": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q7586207": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "nirf-sri-sai-ram-institute-technology-tamil-nadu": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "nirf-sri-sairam-engineering-college-tamil-nadu": {
+   "engineering": {
+    "band": "151-200"
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q6973643": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q7907349": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "nirf-vardhaman-college-engineering-telangana": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q7918113": {
+   "engineering": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-velagapudi-ramakrishna-siddhartha-engineering-college-andhra-pradesh": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "nirf-vignan-institute-technology-and-science-telangana": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q8052911": {
+   "engineering": {
+    "band": "151-200"
+   }
+  },
+  "Q92387913": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-aditya-university-andhra-pradesh": {
+   "engineering": {
+    "band": "201-300"
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-ajeenkya-dy-patil-university-maharashtra": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-amity-university-patna-bihar": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-amity-university-gwalior-madhya-pradesh": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-amity-university-jharkhand-jharkhand": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q4794163": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q4916968": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-bms-institute-technology-and-management-karnataka": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q5063087": {
+   "engineering": {
+    "band": "201-300"
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-chandigarh-engineering-college-jhanjeri-punjab": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-cmr-college-engineering-and-technology-telangana": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-cmr-technical-campus-telangana": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-college-engineering-and-technology-bhubaneswar-odisha": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q5243051": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-dhirubhai-ambani-institute-information-and-communication-technology-gujarat": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q29467470": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-egs-pillay-engineering-college-tamil-nadu": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q28173368": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q115179232": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-galgotias-college-engineering-and-technology-uttar-pradesh": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-gandhi-engieering-college-odisha": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-gandhi-institute-for-technological-advancement-bhubaneswar-odisha": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q5520695": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q5513788": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-godavari-institute-engineering-and-technology-andhra-pradesh": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q5655014": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-hindusthan-college-engineering-and-technology-tamil-nadu": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-ies-college-technology-bhopal-madhya-pradesh": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q14956998": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q28172354": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q15228657": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q6167953": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q16973388": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-jss-academy-technical-education-noida-uttar-pradesh": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-jss-science-and-technology-university-karnataka": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-k-ramakrishnan-college-engineering-tamil-nadu": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-k-ramakrishnan-college-technology-tamil-nadu": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-kakatiya-institute-technology-and-science-telangana": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-kalaignar-karunanidhi-institute-technology-tamil-nadu": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q24590301": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-lakshmi-narain-college-technology-madhya-pradesh": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q17071776": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q17070624": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-maharshi-karve-stree-shikshan-samstha-s-cummins-college-engineering-for-women-maharashtra": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-mahatama-jyotiba-phule-rohikhand-university-bareilly-uttar-pradesh": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-malla-reddy-engineering-college-telangana": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-malla-reddy-engineering-college-for-women-telangana": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-manav-rachna-university-haryana": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-marwadi-university-gujarat": {
+   "engineering": {
+    "band": "201-300"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-mit-art-design-and-technology-university-pune-maharashtra": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q6716619": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q6966447": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-national-engineering-college-tamil-nadu": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q6973652": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q21015848": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q7116992": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-panimalar-engineering-college-tamil-nadu": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q7194722": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-prasad-v-potluri-siddhartha-institue-technology-andhra-pradesh": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-presidency-university-bengaluru-karnataka": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-prince-shri-venkateshwara-padmavathy-engineering-college-tamil-nadu": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q7120735": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q7227727": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q7265463": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-rmk-college-engineering-and-technology-tamil-nadu": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-rmd-engineering-college-tamil-nadu": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q18109451": {
+   "engineering": {
+    "band": "201-300"
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-rajalakshmi-institute-technology-tamil-nadu": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-rajeev-gandhi-memorial-college-engineering-and-technology-andhra-pradesh": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-rathinam-technical-campus-tamil-nadu": {
+   "engineering": {
+    "band": "201-300"
+   },
+   "innovation": {
+    "band": "11-50"
+   }
+  },
+  "Q22080528": {
+   "engineering": {
+    "band": "201-300"
+   },
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "Q7428151": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-shri-vile-parle-kelavani-mandal-s-dwarkadas-j-sanghvi-college-engineering-maharashtra": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q24905928": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-silicon-university-odisha-bhubaneswar-odisha": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q7391905": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-sree-vidyanikethan-engineering-college-andhra-pradesh": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-sri-eshwar-college-engineering-tamil-nadu": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-sri-manakula-vinayagar-engineering-college-puducherry": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q7586320": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-sri-venkateswara-college-engineering-and-technology-andhra-pradesh": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-sri-venkateswara-college-engineering-tirupati-andhra-pradesh": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-st-joseph-s-institute-technology-tamil-nadu": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-st-josephs-college-engineering-tamil-nadu": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-teerthanker-mahaveer-university-uttar-pradesh": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q6459368": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q12072149": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q39056170": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "Q7961321": {
+   "engineering": {
+    "band": "201-300"
+   }
+  },
+  "nirf-indian-statistical-institute-kolkata-west-bengal": {
+   "overall": {
+    "band": "101-150"
+   }
+  },
+  "nirf-ashoka-university-haryana": {
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-central-university-kerala-kerala": {
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "Q6020720": {
+   "overall": {
+    "band": "151-200"
+   }
+  },
+  "nirf-kalinga-university-raipur-chhattisgarh": {
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-kle-academy-higher-education-and-research-karnataka": {
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-krishna-vishwa-vidyapeeth-karad-maharashtra-maharashtra": {
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-pondicherry-university-puducherry": {
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-pt-bhagwat-dayal-sharma-university-health-sciences-haryana": {
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-swami-rama-himalayan-university-uttarakhand": {
+   "overall": {
+    "band": "151-200"
+   },
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-dy-patil-educational-society-maharashtra": {
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-karpagam-academy-higher-education-tamil-nadu": {
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-manipur-university-manipur": {
+   "university": {
+    "band": "101-150"
+   }
+  },
+  "nirf-acharya-narendra-deva-university-agriculture-and-technology-kumarganj-ayodhya-uttar-pradesh": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-blde-karnataka": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-central-university-karnataka-karnataka": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-deen-dayal-upadhyay-gorakhpur-university-uttar-pradesh": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-dr-babasaheb-ambedkar-marathwada-university-maharashtra": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-glocal-university-uttar-pradesh": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-lnct-university-madhya-pradesh": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-mahatma-gandhi-university-medical-sciences-and-technology-jaipur-rajasthan": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-mahatma-phule-krishi-vidyapeeth-rahuri-maharashtra": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-mangalore-university-karnataka": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-nagaland-university-nagaland": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-north-eastern-hill-university-meghalaya": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-presidency-university-west-bengal": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-rajiv-gandhi-university-arunachal-pradesh": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-sambalpur-university-sambalpur-odisha": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-sher-e-kashmir-university-agricultural-science-and-technology-jammu-jammu-and-kashmir": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-sikkim-manipal-university-sikkim": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-sri-sathya-sai-institute-higher-learning-andhra-pradesh": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-sumandeep-vidyapeeth-vadodara-gujarat": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-university-burdwan-west-bengal": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-university-science-and-technology-meghalaya-meghalaya": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-vidyasagar-university-west-bengal": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-visva-bharati-west-bengal": {
+   "university": {
+    "band": "151-200"
+   }
+  },
+  "nirf-yenepoya-university-karnataka": {
+   "university": {
+    "band": "151-200"
+   }
+  }
+ },
+ "added": [
+  {
+   "id": "nirf-U-0747",
+   "name": "Chandigarh University",
+   "category": "University",
+   "city": "Mohali",
+   "state": "Punjab",
+   "nirfIds": [
+    "U-0747"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0564",
+   "name": "UPES",
+   "category": "University",
+   "city": "Dehradun",
+   "state": "Uttarakhand",
+   "nirfIds": [
+    "U-0564"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1441",
+   "name": "Saveetha Institute of Medical and Technical Sciences",
+   "category": "University",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "I-1441"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0329",
+   "name": "Symbiosis International",
+   "category": "University",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "U-0329"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0749",
+   "name": "Manipal University Jaipur",
+   "category": "University",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "nirfIds": [
+    "U-0749"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0217",
+   "name": "Christ University",
+   "category": "University",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "U-0217"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0043",
+   "name": "Vignan's Foundation for Science, Technology and Research",
+   "category": "University",
+   "city": "Guntur",
+   "state": "Andhra Pradesh",
+   "nirfIds": [
+    "U-0043"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-30045",
+   "name": "C.V. Raman Global University, Odisha",
+   "category": "University",
+   "city": "Bhubaneswar",
+   "state": "Odisha",
+   "nirfIds": [
+    "C-30045"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-N-15",
+   "name": "All India Institute of Medical Sciences, Delhi",
+   "category": "Medical",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "N-15"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0109",
+   "name": "Jawaharlal Nehru University",
+   "category": "University",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "U-0109"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0234",
+   "name": "Manipal Academy of Higher Education-Manipal",
+   "category": "University",
+   "city": "Manipal",
+   "state": "Karnataka",
+   "nirfIds": [
+    "U-0234"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0120",
+   "name": "University of Delhi",
+   "category": "University",
+   "city": "Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "U-0120"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0304",
+   "name": "Homi Bhabha National Institute",
+   "category": "University",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "U-0304"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0101",
+   "name": "Indian Agricultural Research Institute",
+   "category": "University",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "U-0101"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0079",
+   "name": "Post Graduate Institute of Medical Education and Research",
+   "category": "Medical",
+   "city": "Chandigarh",
+   "state": "Chandigarh",
+   "nirfIds": [
+    "U-0079"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0222",
+   "name": "JSS Academy of Higher Education and Research",
+   "category": "University",
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "U-0222"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0260",
+   "name": "Kerala University",
+   "category": "University",
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "nirfIds": [
+    "U-0260"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0368",
+   "name": "Jawaharlal Institute of Post Graduate Medical Education & Research",
+   "category": "Medical",
+   "city": "Puducherry",
+   "state": "Puducherry",
+   "nirfIds": [
+    "U-0368"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0570",
+   "name": "Calcutta University",
+   "category": "University",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "nirfIds": [
+    "U-0570"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0052",
+   "name": "Gauhati University",
+   "category": "University",
+   "city": "Guwahati",
+   "state": "Assam",
+   "nirfIds": [
+    "U-0052"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0027",
+   "name": "Osmania University",
+   "category": "University",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "nirfIds": [
+    "U-0027"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0196",
+   "name": "University of Kashmir",
+   "category": "University",
+   "city": "Srinagar",
+   "state": "Jammu and Kashmir",
+   "nirfIds": [
+    "U-0196"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0236",
+   "name": "National Institute of Mental Health & Neuro Sciences, Bangalore",
+   "category": "Medical",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "U-0236"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0448",
+   "name": "Bharathidasan University",
+   "category": "University",
+   "city": "Tiruchirappalli",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "U-0448"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1357",
+   "name": "University of Madras",
+   "category": "University",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "I-1357"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0498",
+   "name": "Babasheb Bhimrao Ambedkar University",
+   "category": "University",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "U-0498"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1110",
+   "name": "Dr. D. Y. Patil Vidyapeeth",
+   "category": "University",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "I-1110"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0435",
+   "name": "Alagappa University",
+   "category": "University",
+   "city": "Karaikudi",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "U-0435"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0107",
+   "name": "Jamia Hamdard",
+   "category": "University",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "U-0107"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0447",
+   "name": "Bharathiar University",
+   "category": "University",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "U-0447"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0691",
+   "name": "All India Institute of Medical Sciences Rishikesh",
+   "category": "Medical",
+   "city": "Rishikesh",
+   "state": "Uttarakhand",
+   "nirfIds": [
+    "U-0691"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0262",
+   "name": "Mahatma Gandhi University, Kottayam",
+   "category": "University",
+   "city": "Kottayam",
+   "state": "Kerala",
+   "nirfIds": [
+    "U-0262"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0381",
+   "name": "Punjab Agricultural University",
+   "category": "University",
+   "city": "Ludhiana",
+   "state": "Punjab",
+   "nirfIds": [
+    "U-0381"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0523",
+   "name": "King George's Medical University",
+   "category": "University",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "U-0523"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0295",
+   "name": "Datta Meghe Institute of Higher Education and Research",
+   "category": "University",
+   "city": "Wardha",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "U-0295"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0642",
+   "name": "Shiv Nadar University",
+   "category": "University",
+   "city": "Gautam Buddha Nagar",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "U-0642"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0195",
+   "name": "University of Jammu",
+   "category": "University",
+   "city": "Jammu",
+   "state": "Jammu and Kashmir",
+   "nirfIds": [
+    "U-0195"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0485",
+   "name": "Tamil Nadu Agricultural University",
+   "category": "University",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "U-0485"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0446",
+   "name": "Bharath Institute of Higher Education & Research",
+   "category": "University",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "U-0446"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0323",
+   "name": "Savitribai Phule Pune University",
+   "category": "University",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "U-0323"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0318",
+   "name": "Mumbai University",
+   "category": "University",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "U-0318"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0200",
+   "name": "Sher-e-Kashmir University of Agricultural Science and Technology of Kashmir",
+   "category": "University",
+   "city": "Srinagar",
+   "state": "Jammu and Kashmir",
+   "nirfIds": [
+    "U-0200"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-N-10",
+   "name": "SVKM's Narsee Monjee Institute of Management Studies",
+   "category": "University",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "N-10"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0688",
+   "name": "All India Institute of Medical Sciences Bhubaneswar",
+   "category": "Medical",
+   "city": "Khordha",
+   "state": "Odisha",
+   "nirfIds": [
+    "U-0688"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1486",
+   "name": "Sri Ramachandra Institute of Higher Education and Research",
+   "category": "University",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "I-1486"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0451",
+   "name": "Chettinad Academy of Research and Education",
+   "category": "University",
+   "city": "Kelambakkam, Chengalpattu District",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "U-0451"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0215",
+   "name": "Bangalore University",
+   "category": "University",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "U-0215"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0370",
+   "name": "Sri Balaji Vidyapeeth Mahatma Gandhi Medical College Campus",
+   "category": "University",
+   "city": "Puducherry",
+   "state": "Puducherry",
+   "nirfIds": [
+    "U-0370"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0190",
+   "name": "Shoolini University of Biotechnology and Management Sciences",
+   "category": "University",
+   "city": "Solan",
+   "state": "Himachal Pradesh",
+   "nirfIds": [
+    "U-0190"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0235",
+   "name": "Mysore University",
+   "category": "University",
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "U-0235"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0331",
+   "name": "Tata Institute of Social Sciences",
+   "category": "University",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "U-0331"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0136",
+   "name": "Gujarat University",
+   "category": "University",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "nirfIds": [
+    "U-0136"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0372",
+   "name": "Central University of Punjab",
+   "category": "University",
+   "city": "Bathinda",
+   "state": "Punjab",
+   "nirfIds": [
+    "U-0372"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0239",
+   "name": "NITTE",
+   "category": "University",
+   "city": "Mangaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "U-0239"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0345",
+   "name": "Mizoram University",
+   "category": "University",
+   "city": "Aizawl",
+   "state": "Mizoram",
+   "nirfIds": [
+    "U-0345"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0449",
+   "name": "Central University of Tamil Nadu",
+   "category": "University",
+   "city": "Tiruvarur",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "U-0449"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0003",
+   "name": "Acharya Nagarjuna University",
+   "category": "University",
+   "city": "Guntur",
+   "state": "Andhra Pradesh",
+   "nirfIds": [
+    "U-0003"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0463",
+   "name": "Madurai Kamaraj University",
+   "category": "University",
+   "city": "Madurai",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "U-0463"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0541",
+   "name": "Sharda University",
+   "category": "University",
+   "city": "Greater Noida",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "U-0541"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0011",
+   "name": "Gandhi Institute of Technology And Management (GITAM)",
+   "category": "University",
+   "city": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "nirfIds": [
+    "U-0011"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0392",
+   "name": "Central University of Rajasthan",
+   "category": "University",
+   "city": "Kishangarh",
+   "state": "Rajasthan",
+   "nirfIds": [
+    "U-0392"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0321",
+   "name": "Padmashree Dr. D. Y. Patil Vidyapeeth, Mumbai",
+   "category": "University",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "U-0321"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0470",
+   "name": "Periyar University",
+   "category": "University",
+   "city": "Salem",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "U-0470"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0248",
+   "name": "University of Agricultural Sciences, Bangalore",
+   "category": "University",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "U-0248"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0050",
+   "name": "Assam University-Silchar",
+   "category": "University",
+   "city": "Silchar",
+   "state": "Assam",
+   "nirfIds": [
+    "U-0050"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0524",
+   "name": "University of Lucknow",
+   "category": "University",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "U-0524"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0444",
+   "name": "Avinashilingam Institute for Home Science & Higher Education for Women",
+   "category": "University",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "U-0444"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0713",
+   "name": "Academy of Scientific and Innovative Research",
+   "category": "Other",
+   "city": "Ghaziabad",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "U-0713"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0330",
+   "name": "Tata Institute of Fundamental Research",
+   "category": "Other",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "U-0330"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0224",
+   "name": "Jawaharlal Nehru Centre for Advanced Scientific Research",
+   "category": "Other",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "U-0224"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0051",
+   "name": "Dibrugarh University",
+   "category": "University",
+   "city": "Dibrugarh",
+   "state": "Assam",
+   "nirfIds": [
+    "U-0051"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0464",
+   "name": "Manonmaniam Sundaranar University, Tirunelveli",
+   "category": "University",
+   "city": "Tirunelveli",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "U-0464"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0251",
+   "name": "Calicut University, Thenhipalem, Malapuram",
+   "category": "University",
+   "city": "Malappuram",
+   "state": "Kerala",
+   "nirfIds": [
+    "U-0251"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0506",
+   "name": "Chaudhary Charan Singh University Meerut",
+   "category": "University",
+   "city": "Meerut",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "U-0506"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0554",
+   "name": "G.B. Pant University of Agriculture and Technology, Pantnagar",
+   "category": "University",
+   "city": "Pantnagar",
+   "state": "Uttarakhand",
+   "nirfIds": [
+    "U-0554"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0325",
+   "name": "Shivaji University",
+   "category": "University",
+   "city": "Kolhapur",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "U-0325"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0366",
+   "name": "Utkal University",
+   "category": "University",
+   "city": "Bhubaneswar",
+   "state": "Odisha",
+   "nirfIds": [
+    "U-0366"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0270",
+   "name": "Devi Ahilya Vishwavidyalaya",
+   "category": "University",
+   "city": "Indore",
+   "state": "Madhya Pradesh",
+   "nirfIds": [
+    "U-0270"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-8890",
+   "name": "Indian Institute of Management Ahmedabad",
+   "category": "Management",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "nirfIds": [
+    "S-8890"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-8903",
+   "name": "Indian Institute of Management Bangalore",
+   "category": "Management",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "S-8903"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-8909",
+   "name": "Indian Institute of Management Kozhikode",
+   "category": "Management",
+   "city": "Kozhikode",
+   "state": "Kerala",
+   "nirfIds": [
+    "S-8909"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-8959",
+   "name": "Indian Institute of Management Lucknow",
+   "category": "Management",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "S-8959"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-8931",
+   "name": "Indian Institute of Management Mumbai",
+   "category": "Management",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "S-8931"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-8972",
+   "name": "Indian Institute of Management Calcutta",
+   "category": "Management",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "nirfIds": [
+    "S-8972"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-8918",
+   "name": "Indian Institute of Management Indore",
+   "category": "Management",
+   "city": "Indore",
+   "state": "Madhya Pradesh",
+   "nirfIds": [
+    "S-8918"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1170",
+   "name": "Management Development Institute",
+   "category": "Management",
+   "city": "Gurugram",
+   "state": "Haryana",
+   "nirfIds": [
+    "I-1170"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-132",
+   "name": "XLRI - Xavier School of Management",
+   "category": "Management",
+   "city": "Jamshedpur",
+   "state": "Jharkhand",
+   "nirfIds": [
+    "S-132"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-19343",
+   "name": "Symbiosis Institute of Business Management",
+   "category": "Management",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "C-19343"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-8868",
+   "name": "Indian Institute of Management Raipur",
+   "category": "Management",
+   "city": "Raipur",
+   "state": "Chhattisgarh",
+   "nirfIds": [
+    "S-8868"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-8948",
+   "name": "Indian Institute of Management Tiruchirappalli",
+   "category": "Management",
+   "city": "Tiruchirappalli",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "S-8948"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0102",
+   "name": "Indian Institute of Foreign Trade",
+   "category": "Management",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "U-0102"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-8904",
+   "name": "Indian Institute of Management Ranchi",
+   "category": "Management",
+   "city": "Ranchi",
+   "state": "Jharkhand",
+   "nirfIds": [
+    "S-8904"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-8895",
+   "name": "Indian Institute of Management Rohtak",
+   "category": "Management",
+   "city": "Rohtak",
+   "state": "Haryana",
+   "nirfIds": [
+    "S-8895"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1044",
+   "name": "S. P. Jain Institute of Management and Research",
+   "category": "Management",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "I-1044"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-8942",
+   "name": "Indian Institute of Management Udaipur",
+   "category": "Management",
+   "city": "Udaipur",
+   "state": "Rajasthan",
+   "nirfIds": [
+    "S-8942"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-8967",
+   "name": "Indian Institute of Management Kashipur",
+   "category": "Management",
+   "city": "Kashipur",
+   "state": "Uttarakhand",
+   "nirfIds": [
+    "S-8967"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-15962",
+   "name": "Indian Institute of Management Nagpur",
+   "category": "Management",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "S-15962"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-1007",
+   "name": "Indian Institute of Management Visakhapatnam",
+   "category": "Management",
+   "city": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "nirfIds": [
+    "U-1007"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-394",
+   "name": "Institute of Management Technology, Ghaziabad",
+   "category": "Management",
+   "city": "Ghaziabad",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "S-394"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-1006",
+   "name": "Indian Institute of Management Bodh Gaya",
+   "category": "Management",
+   "city": "Gaya",
+   "state": "Bihar",
+   "nirfIds": [
+    "U-1006"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-14875",
+   "name": "MICA",
+   "category": "Management",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "nirfIds": [
+    "S-14875"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-6",
+   "name": "Indian Institute of Management Sambalpur",
+   "category": "Management",
+   "city": "Sambalpur",
+   "state": "Odisha",
+   "nirfIds": [
+    "S-6"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-1004",
+   "name": "Indian Institute of Management Jammu",
+   "category": "Management",
+   "city": "Jammu",
+   "state": "Jammu and Kashmir",
+   "nirfIds": [
+    "U-1004"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-N-16",
+   "name": "Great Lakes Institute of Management, Chennai",
+   "category": "Management",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "N-16"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-8937",
+   "name": "Indian Institute of Management Shillong",
+   "category": "Management",
+   "city": "Shillong",
+   "state": "Meghalaya",
+   "nirfIds": [
+    "S-8937"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-156",
+   "name": "T. A. Pai Management Institute Manipal",
+   "category": "Management",
+   "city": "Manipal",
+   "state": "Karnataka",
+   "nirfIds": [
+    "S-156"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1064",
+   "name": "IMI Delhi",
+   "category": "Management",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "I-1064"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-3283",
+   "name": "Jaipuria Institute of Management, Noida",
+   "category": "Management",
+   "city": "Noida",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "S-3283"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1408",
+   "name": "IMI Kolkata",
+   "category": "Management",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "nirfIds": [
+    "I-1408"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-87",
+   "name": "Goa Institute of Management",
+   "category": "Management",
+   "city": "Sanquelim",
+   "state": "Goa",
+   "nirfIds": [
+    "S-87"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0715",
+   "name": "XIM University",
+   "category": "Management",
+   "city": "Bhubaneswar",
+   "state": "Odisha",
+   "nirfIds": [
+    "U-0715"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0012",
+   "name": "ICFAI Foundation for Higher Education, Hyderabad",
+   "category": "Management",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "nirfIds": [
+    "U-0012"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-17295",
+   "name": "Great Lakes Institute of Management, Gurgaon",
+   "category": "Management",
+   "city": "Gurugram",
+   "state": "Haryana",
+   "nirfIds": [
+    "S-17295"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-15911",
+   "name": "Indian Institute of Management Sirmaur",
+   "category": "Management",
+   "city": "Sirmaur",
+   "state": "Himachal Pradesh",
+   "nirfIds": [
+    "S-15911"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-92",
+   "name": "Institute of Rural Management Anand",
+   "category": "Management",
+   "city": "Anand",
+   "state": "Gujarat",
+   "nirfIds": [
+    "S-92"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-331",
+   "name": "Loyola Institute of Business Administration",
+   "category": "Management",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "S-331"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1066",
+   "name": "Fore School of Management",
+   "category": "Management",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "I-1066"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-354",
+   "name": "Birla Institute of Management Technology",
+   "category": "Management",
+   "city": "Greater Noida",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "S-354"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-16881",
+   "name": "Indian Institute of Management Amritsar",
+   "category": "Management",
+   "city": "Amritsar",
+   "state": "Punjab",
+   "nirfIds": [
+    "S-16881"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-220",
+   "name": "K.J. Somaiya Institute of Management",
+   "category": "Management",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "S-220"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-419",
+   "name": "Jaipuria Institute of Management, Lucknow",
+   "category": "Management",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "S-419"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0213",
+   "name": "Alliance University",
+   "category": "University",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "U-0213"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1132",
+   "name": "Institute of Management Technology, Hyderabad",
+   "category": "Management",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "nirfIds": [
+    "I-1132"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-309",
+   "name": "Jaipuria Institute of Management, Jaipur",
+   "category": "Management",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "nirfIds": [
+    "S-309"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-19472",
+   "name": "Prin. L.N. Welingkar Institute of Management Development and Research",
+   "category": "Management",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "S-19472"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0735",
+   "name": "BML Munjal University",
+   "category": "Management",
+   "city": "Gurugram",
+   "state": "Haryana",
+   "nirfIds": [
+    "U-0735"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-36557",
+   "name": "Thiagarajar School of Management",
+   "category": "Management",
+   "city": "Madurai",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "C-36557"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-78",
+   "name": "New Delhi Institute of Management",
+   "category": "Management",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "S-78"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-32855",
+   "name": "Jagan Institute of Management Studies",
+   "category": "Management",
+   "city": "Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "C-32855"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-164",
+   "name": "Rajagiri Business School",
+   "category": "Management",
+   "city": "Kochi",
+   "state": "Kerala",
+   "nirfIds": [
+    "S-164"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1124",
+   "name": "IMI Bhubaneswar",
+   "category": "Management",
+   "city": "Bhubaneswar",
+   "state": "Odisha",
+   "nirfIds": [
+    "I-1124"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-14553",
+   "name": "National Institute of Agricultural Extension Management",
+   "category": "Management",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "nirfIds": [
+    "S-14553"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-N-4",
+   "name": "Bharathidasan Institute of Management",
+   "category": "Management",
+   "city": "Tiruchirappalli",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "N-4"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1048",
+   "name": "Institute of Management Technology, Nagpur",
+   "category": "Management",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "I-1048"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-45654",
+   "name": "Christian Medical College, Vellore",
+   "category": "Medical",
+   "city": "Vellore",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "C-45654"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-N-33",
+   "name": "Sanjay Gandhi Postgraduate Institute of Medical Sciences",
+   "category": "Medical",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "N-33"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-7242",
+   "name": "Kasturba Medical College, Manipal",
+   "category": "Medical",
+   "city": "Manipal",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-7242"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-49008",
+   "name": "Madras Medical College and Government General Hospital, Chennai",
+   "category": "Medical",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "C-49008"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0266",
+   "name": "Sree Chitra Tirunal Institute for Medical Sciences and Technology",
+   "category": "Medical",
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "nirfIds": [
+    "U-0266"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0689",
+   "name": "All India Institute of Medical Sciences Jodhpur",
+   "category": "Medical",
+   "city": "Jodhpur",
+   "state": "Rajasthan",
+   "nirfIds": [
+    "U-0689"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-32922",
+   "name": "Vardhman Mahavir Medical College and Safdarjung Hospital",
+   "category": "Medical",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "C-32922"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-16428",
+   "name": "Institute of Post Graduate Medical Education and Research, Kolkata",
+   "category": "Medical",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "nirfIds": [
+    "C-16428"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0687",
+   "name": "All India Institute of Medical Sciences Bhopal",
+   "category": "Medical",
+   "city": "Bhopal",
+   "state": "Madhya Pradesh",
+   "nirfIds": [
+    "U-0687"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-6414",
+   "name": "Maulana Azad Medical College",
+   "category": "Medical",
+   "city": "Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "C-6414"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0686",
+   "name": "All India Institute of Medical Sciences Patna",
+   "category": "Medical",
+   "city": "Patna",
+   "state": "Bihar",
+   "nirfIds": [
+    "U-0686"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0106",
+   "name": "Institute of Liver and Biliary Sciences",
+   "category": "Medical",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "U-0106"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-40453",
+   "name": "St. John's Medical College",
+   "category": "Medical",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-40453"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0690",
+   "name": "All India Institute of Medical Sciences Raipur",
+   "category": "Medical",
+   "city": "Raipur",
+   "state": "Chhattisgarh",
+   "nirfIds": [
+    "U-0690"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-22461",
+   "name": "Lady Hardinge Medical College",
+   "category": "Medical",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "C-22461"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-29442",
+   "name": "Government Medical College and Hospital, Chandigarh",
+   "category": "Medical",
+   "city": "Chandigarh",
+   "state": "Chandigarh",
+   "nirfIds": [
+    "C-29442"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-7251",
+   "name": "Kasturba Medical College, Mangalore",
+   "category": "Medical",
+   "city": "Mangaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-7251"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-29255",
+   "name": "Dayanand Medical College",
+   "category": "Medical",
+   "city": "Ludhiana",
+   "state": "Punjab",
+   "nirfIds": [
+    "C-29255"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-35009",
+   "name": "JSS Medical College, Mysore",
+   "category": "Medical",
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-35009"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1409",
+   "name": "University College of Medical Sciences",
+   "category": "Medical",
+   "city": "Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "I-1409"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-N-17",
+   "name": "Sawai Man Singh Medical College",
+   "category": "Medical",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "nirfIds": [
+    "N-17"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-16424",
+   "name": "Medical College, Kolkata",
+   "category": "Medical",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "nirfIds": [
+    "C-16424"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-47762",
+   "name": "Mahatma Gandhi Medical College and Research Institute",
+   "category": "Medical",
+   "city": "Puducherry",
+   "state": "Puducherry",
+   "nirfIds": [
+    "C-47762"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-45515",
+   "name": "PSG Institute of Medical Sciences and Research",
+   "category": "Medical",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "C-45515"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-5838",
+   "name": "Gujarat Cancer and Research Institute",
+   "category": "Medical",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "nirfIds": [
+    "C-5838"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-6051",
+   "name": "B. J. Medical College",
+   "category": "Medical",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "nirfIds": [
+    "C-6051"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-24503",
+   "name": "Jawaharlal Nehru Medical College",
+   "category": "Medical",
+   "city": "Belagavi",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-24503"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-29209",
+   "name": "Christian Medical College, Ludhiana",
+   "category": "Medical",
+   "city": "Ludhiana",
+   "state": "Punjab",
+   "nirfIds": [
+    "C-29209"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-30588",
+   "name": "Osmania Medical College",
+   "category": "Medical",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "nirfIds": [
+    "C-30588"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-40345",
+   "name": "M. S. Ramaiah Medical College",
+   "category": "Medical",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-40345"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-28507",
+   "name": "Maulana Azad Institute of Dental Sciences",
+   "category": "Medical",
+   "city": "Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "C-28507"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-7254",
+   "name": "Manipal College of Dental Sciences, Manipal",
+   "category": "Medical",
+   "city": "Manipal",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-7254"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-19320",
+   "name": "A.B. Shetty Memorial Institute of Dental Sciences",
+   "category": "Medical",
+   "city": "Mangaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-19320"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-N-352",
+   "name": "SRM Dental College",
+   "category": "Medical",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "N-352"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-35008",
+   "name": "JSS Dental College and Hospital",
+   "category": "Medical",
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-35008"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-7240",
+   "name": "Manipal College of Dental Sciences, Mangalore",
+   "category": "Medical",
+   "city": "Mangaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-7240"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-30756",
+   "name": "Postgraduate Institute of Dental Sciences, Rohtak",
+   "category": "Medical",
+   "city": "Rohtak",
+   "state": "Haryana",
+   "nirfIds": [
+    "C-30756"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0465",
+   "name": "Meenakshi Academy of Higher Education and Research",
+   "category": "University",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "U-0465"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-N-153",
+   "name": "Nair Hospital Dental College",
+   "category": "Medical",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "N-153"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-14033",
+   "name": "Government Dental College, Nagpur",
+   "category": "Medical",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "C-14033"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-13829",
+   "name": "Government Dental College, Mumbai",
+   "category": "Medical",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "C-13829"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0724",
+   "name": "M.S. Ramaiah University of Applied Sciences",
+   "category": "University",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "U-0724"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-6548",
+   "name": "Mahatma Gandhi Postgraduate Institute of Dental Sciences",
+   "category": "Medical",
+   "city": "Puducherry",
+   "state": "Puducherry",
+   "nirfIds": [
+    "C-6548"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-29150",
+   "name": "Christian Dental College",
+   "category": "Medical",
+   "city": "Ludhiana",
+   "state": "Punjab",
+   "nirfIds": [
+    "C-29150"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-N-238",
+   "name": "SDM College of Dental Sciences and Hospital",
+   "category": "Medical",
+   "city": "Dharwad",
+   "state": "Karnataka",
+   "nirfIds": [
+    "N-238"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-N-91",
+   "name": "Sree Balaji Dental College and Hospital",
+   "category": "Medical",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "N-91"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-24504",
+   "name": "KLE Vishwanath Katti Institute of Dental Sciences",
+   "category": "Medical",
+   "city": "Belagavi",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-24504"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0461",
+   "name": "Dr. M. G. R. Educational and Research Institute",
+   "category": "University",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "U-0461"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-8528",
+   "name": "Yenepoya Dental College",
+   "category": "Medical",
+   "city": "Mangaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-8528"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-45605",
+   "name": "Chettinad Dental College and Research Institute",
+   "category": "Medical",
+   "city": "Kelambakkam",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "C-45605"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-40178",
+   "name": "Government Dental College, Bengaluru",
+   "category": "Medical",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-40178"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-48122",
+   "name": "Government Dental College, Thiruvananthapuram",
+   "category": "Medical",
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "nirfIds": [
+    "C-48122"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-5910",
+   "name": "Government Dental College, Ahmedabad",
+   "category": "Medical",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "nirfIds": [
+    "C-5910"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-8121",
+   "name": "Government Dental College, Kozhikode",
+   "category": "Medical",
+   "city": "Kozhikode",
+   "state": "Kerala",
+   "nirfIds": [
+    "C-8121"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-N-353",
+   "name": "SRM Kattankulathur Dental College",
+   "category": "Medical",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "N-353"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-40342",
+   "name": "K L E Society's Institute of Dental Sciences",
+   "category": "Medical",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-40342"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-35006",
+   "name": "JSS College of Pharmacy, Ooty",
+   "category": "Pharmacy",
+   "city": "Ooty",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "C-35006"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1077",
+   "name": "National Institute of Pharmaceutical Education and Research Hyderabad",
+   "category": "Pharmacy",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "nirfIds": [
+    "I-1077"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-35007",
+   "name": "JSS College of Pharmacy, Mysore",
+   "category": "Pharmacy",
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-35007"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-7249",
+   "name": "Manipal College of Pharmaceutical Sciences, Manipal",
+   "category": "Pharmacy",
+   "city": "Udupi",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-7249"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0380",
+   "name": "National Institute of Pharmaceutical Education and Research, Mohali",
+   "category": "Pharmacy",
+   "city": "Mohali",
+   "state": "Punjab",
+   "nirfIds": [
+    "U-0380"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1073",
+   "name": "National Institute of Pharmaceutical Education and Research Guwahati",
+   "category": "Pharmacy",
+   "city": "Guwahati",
+   "state": "Assam",
+   "nirfIds": [
+    "I-1073"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-N-26",
+   "name": "National Institute of Pharmaceutical Education and Research Raebareli",
+   "category": "Pharmacy",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "N-26"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0853",
+   "name": "Delhi Pharmaceutical Sciences and Research University",
+   "category": "Pharmacy",
+   "city": "Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "U-0853"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-N-14",
+   "name": "National Institute of Pharmaceutical Education and Research Ahmedabad",
+   "category": "Pharmacy",
+   "city": "Gandhinagar",
+   "state": "Gujarat",
+   "nirfIds": [
+    "N-14"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-10398",
+   "name": "I. S. F. College of Pharmacy",
+   "category": "Pharmacy",
+   "city": "Moga",
+   "state": "Punjab",
+   "nirfIds": [
+    "C-10398"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1072",
+   "name": "National Institute of Pharmaceutical Education and Research Kolkata",
+   "category": "Pharmacy",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "nirfIds": [
+    "I-1072"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-58036",
+   "name": "National Institute of Pharmaceutical Education and Research Hajipur",
+   "category": "Pharmacy",
+   "city": "Hajipur",
+   "state": "Bihar",
+   "nirfIds": [
+    "S-58036"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1450",
+   "name": "AU College of Pharmaceutical Sciences, Andhra University",
+   "category": "Pharmacy",
+   "city": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "nirfIds": [
+    "I-1450"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-35430",
+   "name": "Poona College of Pharmacy, Pune",
+   "category": "Pharmacy",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "C-35430"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1335",
+   "name": "Dr D Y Patil Institute of Pharmaceutical Sciences and Research",
+   "category": "Pharmacy",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "I-1335"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1256",
+   "name": "Noida Institute of Engineering and Technology (Pharmacy Institute)",
+   "category": "Pharmacy",
+   "city": "Greater Noida",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "I-1256"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-33877",
+   "name": "SVKM's Dr. Bhanuben Nanavati College of Pharmacy",
+   "category": "Pharmacy",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "C-33877"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0427",
+   "name": "Suresh Gyan Vihar University",
+   "category": "University",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "nirfIds": [
+    "U-0427"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0763",
+   "name": "Parul University",
+   "category": "University",
+   "city": "Vadodara",
+   "state": "Gujarat",
+   "nirfIds": [
+    "U-0763"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-409",
+   "name": "L. M. College of Pharmacy",
+   "category": "Pharmacy",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "nirfIds": [
+    "C-409"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0085",
+   "name": "Guru Ghasidas Vishwavidyalaya",
+   "category": "Pharmacy",
+   "city": "Bilaspur",
+   "state": "Chhattisgarh",
+   "nirfIds": [
+    "U-0085"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-24505",
+   "name": "KLE College of Pharmacy, Belgaum",
+   "category": "Pharmacy",
+   "city": "Belagavi",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-24505"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-19322",
+   "name": "N.G.S.M. Institute of Pharmaceutical Sciences",
+   "category": "Pharmacy",
+   "city": "Mangaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-19322"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1045",
+   "name": "R. C. Patel Institute of Pharmaceutical Education and Research",
+   "category": "Pharmacy",
+   "city": "Shirpur",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "I-1045"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0332",
+   "name": "Rashtrasant Tukadoji Maharaj Nagpur University",
+   "category": "Pharmacy",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "U-0332"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0643",
+   "name": "Galgotias University",
+   "category": "University",
+   "city": "Gautam Budh Nagar",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "U-0643"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0135",
+   "name": "Gujarat Technological University",
+   "category": "Pharmacy",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "nirfIds": [
+    "U-0135"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0383",
+   "name": "Punjabi University, Patiala",
+   "category": "University",
+   "city": "Patiala",
+   "state": "Punjab",
+   "nirfIds": [
+    "U-0383"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0034",
+   "name": "Sri Padmavathi Mahila Visvavidyalayam",
+   "category": "University",
+   "city": "Tirupati",
+   "state": "Andhra Pradesh",
+   "nirfIds": [
+    "U-0034"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0491",
+   "name": "Vels Institute of Science Technology and Advanced Studies (VISTAS)",
+   "category": "University",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "U-0491"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0155",
+   "name": "Amity University Haryana, Gurgaon",
+   "category": "University",
+   "city": "Gurugram",
+   "state": "Haryana",
+   "nirfIds": [
+    "U-0155"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0062",
+   "name": "Central University of South Bihar",
+   "category": "University",
+   "city": "Gaya",
+   "state": "Bihar",
+   "nirfIds": [
+    "U-0062"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0413",
+   "name": "Mohan Lal Sukhadia University",
+   "category": "Pharmacy",
+   "city": "Udaipur",
+   "state": "Rajasthan",
+   "nirfIds": [
+    "U-0413"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-45540",
+   "name": "PSG College of Pharmacy",
+   "category": "Pharmacy",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "C-45540"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-18900",
+   "name": "Smt. Kishoritai Bhoyar College of Pharmacy",
+   "category": "Pharmacy",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "C-18900"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1289",
+   "name": "Acharya Nagarjuna University College of Pharmaceutical Sciences",
+   "category": "Pharmacy",
+   "city": "Guntur",
+   "state": "Andhra Pradesh",
+   "nirfIds": [
+    "I-1289"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0502",
+   "name": "Bundelkhand University",
+   "category": "Pharmacy",
+   "city": "Jhansi",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "U-0502"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-10283",
+   "name": "Chandigarh College of Pharmacy, Landran",
+   "category": "Pharmacy",
+   "city": "Landran",
+   "state": "Punjab",
+   "nirfIds": [
+    "C-10283"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-46111",
+   "name": "KIET Group of Institutions",
+   "category": "Pharmacy",
+   "city": "Ghaziabad",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "C-46111"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0562",
+   "name": "Kumaun University, Nainital",
+   "category": "Pharmacy",
+   "city": "Nainital",
+   "state": "Uttarakhand",
+   "nirfIds": [
+    "U-0562"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-26904",
+   "name": "Sri Venkateswara College of Pharmacy",
+   "category": "Pharmacy",
+   "city": "Chittoor",
+   "state": "Andhra Pradesh",
+   "nirfIds": [
+    "C-26904"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0750",
+   "name": "Uttaranchal University",
+   "category": "Pharmacy",
+   "city": "Dehradun",
+   "state": "Uttarakhand",
+   "nirfIds": [
+    "U-0750"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-45585",
+   "name": "Nandha College of Pharmacy",
+   "category": "Pharmacy",
+   "city": "Erode",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "C-45585"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-11091",
+   "name": "Bharati Vidyapeeth College of Pharmacy, Kolhapur",
+   "category": "Pharmacy",
+   "city": "Kolhapur",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "C-11091"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0415",
+   "name": "NIMS University, Jaipur",
+   "category": "University",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "nirfIds": [
+    "U-0415"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-40080",
+   "name": "Sri Adichunchanagiri College of Pharmacy",
+   "category": "Pharmacy",
+   "city": "B G Nagar",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-40080"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-10250",
+   "name": "Amar Shaheed Baba Ajit Singh Jujhar Singh Memorial College of Pharmacy, Bela",
+   "category": "Pharmacy",
+   "city": "Bela",
+   "state": "Punjab",
+   "nirfIds": [
+    "C-10250"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-40354",
+   "name": "Acharya and B M Reddy College of Pharmacy",
+   "category": "Pharmacy",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-40354"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-S-10906",
+   "name": "Guru Nanak Institute of Pharmaceutical Science and Technology",
+   "category": "Pharmacy",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "nirfIds": [
+    "S-10906"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0525",
+   "name": "Mahatma Jyotiba Phule Rohilkhand University, Bareilly",
+   "category": "University",
+   "city": "Bareilly",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "U-0525"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0536",
+   "name": "Sam Higginbottom Institute of Agriculture, Technology and Sciences",
+   "category": "Pharmacy",
+   "city": "Prayagraj",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "U-0536"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-34531",
+   "name": "Y. B. Chavan College of Pharmacy",
+   "category": "Pharmacy",
+   "city": "Aurangabad",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "C-34531"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-30858",
+   "name": "Goa College of Pharmacy",
+   "category": "Pharmacy",
+   "city": "Panaji",
+   "state": "Goa",
+   "nirfIds": [
+    "C-30858"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0720",
+   "name": "G. D. Goenka University",
+   "category": "Pharmacy",
+   "city": "Gurugram",
+   "state": "Haryana",
+   "nirfIds": [
+    "U-0720"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-40235",
+   "name": "Krupanidhi College of Pharmacy",
+   "category": "Pharmacy",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-40235"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-42167",
+   "name": "P. E. Society's Modern College of Pharmacy",
+   "category": "Pharmacy",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "C-42167"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0515",
+   "name": "IFTM University",
+   "category": "Pharmacy",
+   "city": "Moradabad",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "U-0515"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-I-1243",
+   "name": "College of Pharmacy, Madras Medical College",
+   "category": "Pharmacy",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "I-1243"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-58318",
+   "name": "IES Institute of Pharmacy",
+   "category": "Pharmacy",
+   "city": "Bhopal",
+   "state": "Madhya Pradesh",
+   "nirfIds": [
+    "C-58318"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-45757",
+   "name": "Arulmigu Kalasalingam College of Pharmacy",
+   "category": "Pharmacy",
+   "city": "Srivilliputtur",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "C-45757"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0861",
+   "name": "JIS University",
+   "category": "Pharmacy",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "nirfIds": [
+    "U-0861"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-16179",
+   "name": "Ramanbhai Patel College of Pharmacy",
+   "category": "Pharmacy",
+   "city": "Anand",
+   "state": "Gujarat",
+   "nirfIds": [
+    "C-16179"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0492",
+   "name": "Vinayaka Mission's Research Foundation",
+   "category": "Pharmacy",
+   "city": "Salem",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "U-0492"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0702",
+   "name": "Shree Guru Gobind Singh Tricentenary University",
+   "category": "Pharmacy",
+   "city": "Gurugram",
+   "state": "Haryana",
+   "nirfIds": [
+    "U-0702"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0238",
+   "name": "National Law School of India University",
+   "category": "Law",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "U-0238"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0111",
+   "name": "National Law University Delhi",
+   "category": "Law",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "U-0111"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-N-18",
+   "name": "NALSAR University of Law",
+   "category": "Law",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "nirfIds": [
+    "N-18"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0585",
+   "name": "The West Bengal National University of Juridical Sciences",
+   "category": "Law",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "nirfIds": [
+    "U-0585"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0134",
+   "name": "Gujarat National Law University",
+   "category": "Law",
+   "city": "Gandhinagar",
+   "state": "Gujarat",
+   "nirfIds": [
+    "U-0134"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-19328",
+   "name": "Symbiosis Law School, Pune",
+   "category": "Law",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "C-19328"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0358",
+   "name": "National Law University Odisha",
+   "category": "Law",
+   "city": "Cuttack",
+   "state": "Odisha",
+   "nirfIds": [
+    "U-0358"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-23907",
+   "name": "Dr. B. R. Ambedkar College of Law",
+   "category": "Law",
+   "city": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "nirfIds": [
+    "C-23907"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0063",
+   "name": "Chanakya National Law University",
+   "category": "Law",
+   "city": "Patna",
+   "state": "Bihar",
+   "nirfIds": [
+    "U-0063"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0511",
+   "name": "Dr. Ram Manohar Lohiya National Law University, Lucknow",
+   "category": "Law",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "U-0511"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0285",
+   "name": "National Law Institute University, Bhopal",
+   "category": "Law",
+   "city": "Bhopal",
+   "state": "Madhya Pradesh",
+   "nirfIds": [
+    "U-0285"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0880",
+   "name": "Maharashtra National Law University, Nagpur",
+   "category": "Law",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "U-0880"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0600",
+   "name": "National University of Study and Research in Law, Ranchi",
+   "category": "Law",
+   "city": "Ranchi",
+   "state": "Jharkhand",
+   "nirfIds": [
+    "U-0600"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-1035",
+   "name": "Himachal Pradesh National Law University, Shimla",
+   "category": "Law",
+   "city": "Shimla",
+   "state": "Himachal Pradesh",
+   "nirfIds": [
+    "U-1035"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0677",
+   "name": "National Law University and Judicial Academy, Assam",
+   "category": "Law",
+   "city": "Kamrup",
+   "state": "Assam",
+   "nirfIds": [
+    "U-0677"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-22215",
+   "name": "Army Institute of Law",
+   "category": "Law",
+   "city": "Mohali",
+   "state": "Punjab",
+   "nirfIds": [
+    "C-22215"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0127",
+   "name": "CEPT University",
+   "category": "Other",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "nirfIds": [
+    "U-0127"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0116",
+   "name": "School of Planning and Architecture, New Delhi",
+   "category": "Other",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "U-0116"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0626",
+   "name": "School of Planning and Architecture, Bhopal",
+   "category": "Other",
+   "city": "Bhopal",
+   "state": "Madhya Pradesh",
+   "nirfIds": [
+    "U-0626"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-43708",
+   "name": "College of Engineering Trivandrum",
+   "category": "Other",
+   "city": "Thiruvananthapuram",
+   "state": "Kerala",
+   "nirfIds": [
+    "C-43708"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0627",
+   "name": "School of Planning and Architecture, Vijayawada",
+   "category": "Other",
+   "city": "Vijayawada",
+   "state": "Andhra Pradesh",
+   "nirfIds": [
+    "U-0627"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-57952",
+   "name": "BMS College of Architecture",
+   "category": "Other",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-57952"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0779",
+   "name": "Amity University, Kolkata",
+   "category": "University",
+   "city": "North Twenty Four Parganas",
+   "state": "West Bengal",
+   "nirfIds": [
+    "U-0779"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-46330",
+   "name": "Manipal School of Architecture and Planning, MAHE",
+   "category": "Other",
+   "city": "Udupi",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-46330"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-47256",
+   "name": "BMS School of Architecture, Yelahanka",
+   "category": "Other",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "C-47256"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-C-46873",
+   "name": "Faculty of Architecture and Planning, Dr APJ Abdul Kalam Technical University",
+   "category": "Other",
+   "city": "Lucknow",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "C-46873"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0830",
+   "name": "Anant National University",
+   "category": "Other",
+   "city": "Ahmedabad",
+   "state": "Gujarat",
+   "nirfIds": [
+    "U-0830"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0171",
+   "name": "ICAR National Dairy Research Institute",
+   "category": "Agriculture",
+   "city": "Karnal",
+   "state": "Haryana",
+   "nirfIds": [
+    "U-0171"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0518",
+   "name": "Indian Veterinary Research Institute, Izatnagar",
+   "category": "Agriculture",
+   "city": "Bareilly",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "U-0518"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0293",
+   "name": "Central Institute of Fisheries Education",
+   "category": "Agriculture",
+   "city": "Mumbai",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "U-0293"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0159",
+   "name": "Chaudhary Charan Singh Haryana Agricultural University",
+   "category": "University",
+   "city": "Hisar",
+   "state": "Haryana",
+   "nirfIds": [
+    "U-0159"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0257",
+   "name": "Kerala Agricultural University",
+   "category": "University",
+   "city": "Thrissur",
+   "state": "Kerala",
+   "nirfIds": [
+    "U-0257"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0075",
+   "name": "Dr Rajendra Prasad Central Agricultural University",
+   "category": "University",
+   "city": "Samastipur",
+   "state": "Bihar",
+   "nirfIds": [
+    "U-0075"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0568",
+   "name": "Bidhan Chandra Krishi Viswavidyalaya",
+   "category": "Agriculture",
+   "city": "Nadia",
+   "state": "West Bengal",
+   "nirfIds": [
+    "U-0568"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0048",
+   "name": "Assam Agricultural University",
+   "category": "Agriculture",
+   "city": "Jorhat",
+   "state": "Assam",
+   "nirfIds": [
+    "U-0048"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0360",
+   "name": "Odisha University of Agriculture and Technology",
+   "category": "University",
+   "city": "Khordha",
+   "state": "Odisha",
+   "nirfIds": [
+    "U-0360"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0181",
+   "name": "Dr. Y.S. Parmar University of Horticulture and Forestry",
+   "category": "University",
+   "city": "Solan",
+   "state": "Himachal Pradesh",
+   "nirfIds": [
+    "U-0181"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0199",
+   "name": "Sher-e-Kashmir University of Agricultural Sciences and Technology of Jammu",
+   "category": "Agriculture",
+   "city": "Jammu",
+   "state": "Jammu and Kashmir",
+   "nirfIds": [
+    "U-0199"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0784",
+   "name": "Professor Jayashankar Telangana Agricultural University",
+   "category": "Agriculture",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "nirfIds": [
+    "U-0784"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0336",
+   "name": "Central Agricultural University",
+   "category": "University",
+   "city": "Imphal West",
+   "state": "Manipur",
+   "nirfIds": [
+    "U-0336"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0487",
+   "name": "Tamil Nadu Veterinary and Animal Sciences University",
+   "category": "University",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "nirfIds": [
+    "U-0487"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0123",
+   "name": "Anand Agricultural University",
+   "category": "Agriculture",
+   "city": "Anand",
+   "state": "Gujarat",
+   "nirfIds": [
+    "U-0123"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0087",
+   "name": "Indira Gandhi Krishi Vishwavidyalaya",
+   "category": "University",
+   "city": "Raipur",
+   "state": "Chhattisgarh",
+   "nirfIds": [
+    "U-0087"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0179",
+   "name": "Chaudhary Sarwan Kumar Himachal Pradesh Krishi Vishvavidyalaya",
+   "category": "Agriculture",
+   "city": "Kangra",
+   "state": "Himachal Pradesh",
+   "nirfIds": [
+    "U-0179"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0375",
+   "name": "Guru Angad Dev Veterinary and Animal Sciences University",
+   "category": "University",
+   "city": "Ludhiana",
+   "state": "Punjab",
+   "nirfIds": [
+    "U-0375"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0004",
+   "name": "Acharya N. G. Ranga Agricultural University",
+   "category": "University",
+   "city": "Guntur",
+   "state": "Andhra Pradesh",
+   "nirfIds": [
+    "U-0004"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0259",
+   "name": "Kerala University of Fisheries and Ocean Studies",
+   "category": "Agriculture",
+   "city": "Kochi",
+   "state": "Kerala",
+   "nirfIds": [
+    "U-0259"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0145",
+   "name": "Navsari Agricultural University",
+   "category": "University",
+   "city": "Navsari",
+   "state": "Gujarat",
+   "nirfIds": [
+    "U-0145"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0246",
+   "name": "University of Agricultural Sciences, Dharwad",
+   "category": "University",
+   "city": "Dharwad",
+   "state": "Karnataka",
+   "nirfIds": [
+    "U-0246"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0060",
+   "name": "Bihar Agricultural University",
+   "category": "Agriculture",
+   "city": "Bhagalpur",
+   "state": "Bihar",
+   "nirfIds": [
+    "U-0060"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0165",
+   "name": "Lala Lajpat Rai University of Veterinary and Animal Sciences",
+   "category": "Agriculture",
+   "city": "Hisar",
+   "state": "Haryana",
+   "nirfIds": [
+    "U-0165"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0591",
+   "name": "West Bengal University of Animal and Fishery Sciences",
+   "category": "Agriculture",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "nirfIds": [
+    "U-0591"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0001",
+   "name": "Dr. Y.S.R. Horticultural University",
+   "category": "Agriculture",
+   "city": "West Godavari",
+   "state": "Andhra Pradesh",
+   "nirfIds": [
+    "U-0001"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0104",
+   "name": "Indira Gandhi National Open University",
+   "category": "University",
+   "city": "New Delhi",
+   "state": "Delhi",
+   "nirfIds": [
+    "U-0104"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0228",
+   "name": "Karnataka State Open University",
+   "category": "University",
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "nirfIds": [
+    "U-0228"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0546",
+   "name": "Uttar Pradesh Rajarshi Tandon Open University",
+   "category": "University",
+   "city": "Prayagraj",
+   "state": "Uttar Pradesh",
+   "nirfIds": [
+    "U-0546"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0979",
+   "name": "Symbiosis Skills and Professional University",
+   "category": "University",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "nirfIds": [
+    "U-0979"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-0921",
+   "name": "Symbiosis University of Applied Sciences",
+   "category": "University",
+   "city": "Indore",
+   "state": "Madhya Pradesh",
+   "nirfIds": [
+    "U-0921"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-U-1048",
+   "name": "Shri Vishwakarma Skill University",
+   "category": "University",
+   "city": "Palwal",
+   "state": "Haryana",
+   "nirfIds": [
+    "U-1048"
+   ],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-chandigarh-engineering-college-cgc-landran-mohali-punjab",
+   "name": "Chandigarh Engineering College-CGC, Landran, Mohali",
+   "category": "University",
+   "city": "Mohali",
+   "state": "Punjab",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-mahindra-university-telangana",
+   "name": "Mahindra University",
+   "category": "Other",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-maulana-azad-national-urdu-university-telangana",
+   "name": "Maulana Azad National Urdu University",
+   "category": "University",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-nitte-meenakshi-institute-technology-karnataka",
+   "name": "Nitte Meenakshi Institute of Technology",
+   "category": "Other",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-psg-institute-technology-and-applied-research-tamil-nadu",
+   "name": "PSG Institute of Technology and Applied Research",
+   "category": "Other",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-siddaganga-institute-technology-karnataka",
+   "name": "Siddaganga Institute of Technology",
+   "category": "Other",
+   "city": "Tumakuru",
+   "state": "Karnataka",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-amity-university-rajasthan-jaipur-rajasthan",
+   "name": "Amity University Rajasthan, Jaipur",
+   "category": "Other",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-bharati-vidyapeeth-deemed-university-college-engineering-maharashtra",
+   "name": "Bharati Vidyapeeth Deemed University College of Engineering",
+   "category": "Other",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-cgc-college-engineering-landran-punjab",
+   "name": "CGC College of Engineering, Landran",
+   "category": "Other",
+   "city": "Sahibzada Ajit Singh Nagar",
+   "state": "Punjab",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-cvr-college-engineering-telangana",
+   "name": "CVR College of Engineering",
+   "category": "Other",
+   "city": "Ibrahimpatan",
+   "state": "Telangana",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-dayalbagh-educational-institute-uttar-pradesh",
+   "name": "Dayalbagh Educational Institute",
+   "category": "Other",
+   "city": "Agra",
+   "state": "Uttar Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-dr-dy-patil-institute-technology-maharashtra",
+   "name": "Dr. D. Y. Patil Institute of Technology",
+   "category": "Other",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-gl-bajaj-institute-technology-and-management-uttar-pradesh",
+   "name": "G.L.Bajaj Institute of Technology and Management",
+   "category": "Other",
+   "city": "Greater Noida",
+   "state": "Uttar Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-goka-raju-ranga-raju-institute-engineering-and-technology-telangana",
+   "name": "Goka Raju Ranga Raju Institute of Engineering & Technology",
+   "category": "Other",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-islamic-university-science-and-technology-pulwama-jammu-and-kashmir",
+   "name": "Islamic University of Science & Technology, Pulwama",
+   "category": "University",
+   "city": "Pulwama",
+   "state": "Jammu and Kashmir",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-jawaharlal-nehru-technological-university-andhra-pradesh",
+   "name": "Jawaharlal Nehru Technological University",
+   "category": "Other",
+   "city": "Ananthapuramu",
+   "state": "Andhra Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-jspm-s-rajarshi-shahu-college-engineering-maharashtra",
+   "name": "JSPM's Rajarshi Shahu College of Engineering",
+   "category": "Other",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-new-horizon-college-engineering-karnataka",
+   "name": "New Horizon College of Engineering",
+   "category": "Other",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-nmam-institute-technology-karnataka",
+   "name": "NMAM Institute of Technology",
+   "category": "Other",
+   "city": "Nitte, Udupi",
+   "state": "Karnataka",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-sona-college-technology-tamil-nadu",
+   "name": "Sona College of Technology",
+   "category": "Other",
+   "city": "Salem",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-sri-sai-ram-institute-technology-tamil-nadu",
+   "name": "Sri Sai Ram Institute of Technology",
+   "category": "Other",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-sri-sairam-engineering-college-tamil-nadu",
+   "name": "Sri Sairam Engineering College",
+   "category": "Other",
+   "city": "Kancheepuram",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-vardhaman-college-engineering-telangana",
+   "name": "Vardhaman College of Engineering",
+   "category": "Other",
+   "city": "Rangareddy",
+   "state": "Telangana",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-velagapudi-ramakrishna-siddhartha-engineering-college-andhra-pradesh",
+   "name": "Velagapudi Ramakrishna Siddhartha Engineering College",
+   "category": "Other",
+   "city": "Vijayawada",
+   "state": "Andhra Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-vignan-institute-technology-and-science-telangana",
+   "name": "Vignan Institute of Technology and Science",
+   "category": "Other",
+   "city": "Yadadri-Bhuvangiri",
+   "state": "Telangana",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-aditya-university-andhra-pradesh",
+   "name": "Aditya University",
+   "category": "University",
+   "city": "Surampalem",
+   "state": "Andhra Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-ajeenkya-dy-patil-university-maharashtra",
+   "name": "Ajeenkya D Y Patil University",
+   "category": "Other",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-amity-university-patna-bihar",
+   "name": "Amity University Patna",
+   "category": "Other",
+   "city": "Patna",
+   "state": "Bihar",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-amity-university-gwalior-madhya-pradesh",
+   "name": "Amity University, Gwalior",
+   "category": "Other",
+   "city": "Gwalior",
+   "state": "Madhya Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-amity-university-jharkhand-jharkhand",
+   "name": "Amity University, Jharkhand",
+   "category": "Other",
+   "city": "Ranchi",
+   "state": "Jharkhand",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-bms-institute-technology-and-management-karnataka",
+   "name": "BMS Institute of Technology & Management",
+   "category": "Other",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-chandigarh-engineering-college-jhanjeri-punjab",
+   "name": "Chandigarh Engineering College Jhanjeri",
+   "category": "Other",
+   "city": "Sahibzada Ajit Singh Nagar",
+   "state": "Punjab",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-cmr-college-engineering-and-technology-telangana",
+   "name": "CMR College of Engineering & Technology",
+   "category": "Other",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-cmr-technical-campus-telangana",
+   "name": "CMR Technical Campus",
+   "category": "Other",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-college-engineering-and-technology-bhubaneswar-odisha",
+   "name": "College of Engineering & Technology, Bhubaneswar",
+   "category": "Other",
+   "city": "Bhubaneswar",
+   "state": "Odisha",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-dhirubhai-ambani-institute-information-and-communication-technology-gujarat",
+   "name": "Dhirubhai Ambani Institute of Information and Communication Technology",
+   "category": "Other",
+   "city": "Gandhinagar",
+   "state": "Gujarat",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-egs-pillay-engineering-college-tamil-nadu",
+   "name": "E.G.S. Pillay Engineering College",
+   "category": "Other",
+   "city": "Nagapattinam",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-galgotias-college-engineering-and-technology-uttar-pradesh",
+   "name": "Galgotias College of Engineering & Technology",
+   "category": "Other",
+   "city": "Greater Noida",
+   "state": "Uttar Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-gandhi-engieering-college-odisha",
+   "name": "Gandhi Engieering College (GEC)",
+   "category": "Other",
+   "city": "Bhubaneswar",
+   "state": "Odisha",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-gandhi-institute-for-technological-advancement-bhubaneswar-odisha",
+   "name": "Gandhi Institute for Technological Advancement (GITA), Bhubaneswar",
+   "category": "Other",
+   "city": "Bhubaneswar",
+   "state": "Odisha",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-godavari-institute-engineering-and-technology-andhra-pradesh",
+   "name": "Godavari Institute of Engineering & Technology",
+   "category": "Other",
+   "city": "Rajahmundry",
+   "state": "Andhra Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-hindusthan-college-engineering-and-technology-tamil-nadu",
+   "name": "Hindusthan College of Engineering and Technology",
+   "category": "Other",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-ies-college-technology-bhopal-madhya-pradesh",
+   "name": "IES College of Technology, Bhopal",
+   "category": "Other",
+   "city": "Bhopal",
+   "state": "Madhya Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-jss-academy-technical-education-noida-uttar-pradesh",
+   "name": "Jss Academy Of Technical Education, Noida",
+   "category": "Other",
+   "city": "Gautam Budh Nagar",
+   "state": "Uttar Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-jss-science-and-technology-university-karnataka",
+   "name": "JSS Science and Technology University",
+   "category": "Other",
+   "city": "Mysuru",
+   "state": "Karnataka",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-k-ramakrishnan-college-engineering-tamil-nadu",
+   "name": "K. Ramakrishnan College of Engineering",
+   "category": "Other",
+   "city": "Samayapuram",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-k-ramakrishnan-college-technology-tamil-nadu",
+   "name": "K. Ramakrishnan College of Technology",
+   "category": "Other",
+   "city": "Tiruchirappalli",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-kakatiya-institute-technology-and-science-telangana",
+   "name": "Kakatiya Institute of Technology & Science",
+   "category": "Other",
+   "city": "Warangal",
+   "state": "Telangana",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-kalaignar-karunanidhi-institute-technology-tamil-nadu",
+   "name": "Kalaignar Karunanidhi Institute of Technology",
+   "category": "Other",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-lakshmi-narain-college-technology-madhya-pradesh",
+   "name": "Lakshmi Narain College of Technology",
+   "category": "Other",
+   "city": "Bhopal",
+   "state": "Madhya Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-maharshi-karve-stree-shikshan-samstha-s-cummins-college-engineering-for-women-maharashtra",
+   "name": "Maharshi Karve Stree Shikshan Samstha's Cummins College of Engineering for Women",
+   "category": "Other",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-mahatama-jyotiba-phule-rohikhand-university-bareilly-uttar-pradesh",
+   "name": "Mahatama Jyotiba Phule Rohikhand University, Bareilly",
+   "category": "Other",
+   "city": "Bareilly",
+   "state": "Uttar Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-malla-reddy-engineering-college-telangana",
+   "name": "Malla Reddy Engineering College",
+   "category": "Other",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-malla-reddy-engineering-college-for-women-telangana",
+   "name": "Malla Reddy Engineering College for Women (Autonomous)",
+   "category": "Other",
+   "city": "Hyderabad",
+   "state": "Telangana",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-manav-rachna-university-haryana",
+   "name": "Manav Rachna University",
+   "category": "Other",
+   "city": "Faridabad",
+   "state": "Haryana",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-marwadi-university-gujarat",
+   "name": "Marwadi University",
+   "category": "University",
+   "city": "Rajkot",
+   "state": "Gujarat",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-mit-art-design-and-technology-university-pune-maharashtra",
+   "name": "MIT Art, Design and Technology University, Pune",
+   "category": "Other",
+   "city": "Pune",
+   "state": "Maharashtra",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-national-engineering-college-tamil-nadu",
+   "name": "National Engineering College",
+   "category": "Other",
+   "city": "Kovilpatti",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-panimalar-engineering-college-tamil-nadu",
+   "name": "Panimalar Engineering College",
+   "category": "Other",
+   "city": "Thiruvallur",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-prasad-v-potluri-siddhartha-institue-technology-andhra-pradesh",
+   "name": "Prasad V Potluri Siddhartha Institue of Technology",
+   "category": "Other",
+   "city": "Vijayawada",
+   "state": "Andhra Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-presidency-university-bengaluru-karnataka",
+   "name": "Presidency University, Bengaluru",
+   "category": "Other",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-prince-shri-venkateshwara-padmavathy-engineering-college-tamil-nadu",
+   "name": "Prince Shri Venkateshwara Padmavathy Engineering College",
+   "category": "Other",
+   "city": "Kancheepuram",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-rmk-college-engineering-and-technology-tamil-nadu",
+   "name": "R. M. K. College of Engineering and Technology",
+   "category": "Other",
+   "city": "Thiruvallur",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-rmd-engineering-college-tamil-nadu",
+   "name": "R.M.D Engineering College",
+   "category": "Other",
+   "city": "Thiruvallur",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-rajalakshmi-institute-technology-tamil-nadu",
+   "name": "Rajalakshmi Institute of Technology",
+   "category": "Other",
+   "city": "Thiruvallur",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-rajeev-gandhi-memorial-college-engineering-and-technology-andhra-pradesh",
+   "name": "Rajeev Gandhi Memorial College of Engineering & Technology",
+   "category": "Other",
+   "city": "Nandyal",
+   "state": "Andhra Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-rathinam-technical-campus-tamil-nadu",
+   "name": "Rathinam Technical Campus",
+   "category": "Other",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-shri-vile-parle-kelavani-mandal-s-dwarkadas-j-sanghvi-college-engineering-maharashtra",
+   "name": "Shri Vile Parle Kelavani Mandal's Dwarkadas J. Sanghvi College of Engineering",
+   "category": "Other",
+   "city": "Mumbai Suburban",
+   "state": "Maharashtra",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-silicon-university-odisha-bhubaneswar-odisha",
+   "name": "Silicon University, Odisha, Bhubaneswar",
+   "category": "Other",
+   "city": "Bhubaneswar",
+   "state": "Odisha",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-sree-vidyanikethan-engineering-college-andhra-pradesh",
+   "name": "Sree Vidyanikethan Engineering College",
+   "category": "Other",
+   "city": "Tirupati",
+   "state": "Andhra Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-sri-eshwar-college-engineering-tamil-nadu",
+   "name": "Sri Eshwar College of Engineering",
+   "category": "Other",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-sri-manakula-vinayagar-engineering-college-puducherry",
+   "name": "Sri Manakula Vinayagar Engineering College",
+   "category": "Other",
+   "city": "Puducherry",
+   "state": "Puducherry",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-sri-venkateswara-college-engineering-and-technology-andhra-pradesh",
+   "name": "Sri Venkateswara College of Engineering and Technology",
+   "category": "Other",
+   "city": "Chittoor",
+   "state": "Andhra Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-sri-venkateswara-college-engineering-tirupati-andhra-pradesh",
+   "name": "Sri Venkateswara College of Engineering, Tirupati",
+   "category": "Other",
+   "city": "Tirupati",
+   "state": "Andhra Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-st-joseph-s-institute-technology-tamil-nadu",
+   "name": "St. Joseph's Institute of Technology",
+   "category": "Other",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-st-josephs-college-engineering-tamil-nadu",
+   "name": "St. Josephs College of Engineering",
+   "category": "Other",
+   "city": "Chennai",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-teerthanker-mahaveer-university-uttar-pradesh",
+   "name": "Teerthanker Mahaveer University",
+   "category": "Other",
+   "city": "Moradabad",
+   "state": "Uttar Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-indian-statistical-institute-kolkata-west-bengal",
+   "name": "Indian Statistical Institute, Kolkata",
+   "category": "University",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-ashoka-university-haryana",
+   "name": "Ashoka University",
+   "category": "University",
+   "city": "Sonepat",
+   "state": "Haryana",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-central-university-kerala-kerala",
+   "name": "Central University of Kerala",
+   "category": "University",
+   "city": "Kasaragod",
+   "state": "Kerala",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-kalinga-university-raipur-chhattisgarh",
+   "name": "Kalinga University, Raipur",
+   "category": "University",
+   "city": "Raipur",
+   "state": "Chhattisgarh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-kle-academy-higher-education-and-research-karnataka",
+   "name": "KLE Academy of Higher Education and Research",
+   "category": "University",
+   "city": "Belagavi",
+   "state": "Karnataka",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-krishna-vishwa-vidyapeeth-karad-maharashtra-maharashtra",
+   "name": "Krishna Vishwa Vidyapeeth, Karad, Maharashtra",
+   "category": "University",
+   "city": "Karad",
+   "state": "Maharashtra",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-pondicherry-university-puducherry",
+   "name": "Pondicherry University",
+   "category": "University",
+   "city": "Puducherry",
+   "state": "Puducherry",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-pt-bhagwat-dayal-sharma-university-health-sciences-haryana",
+   "name": "Pt. Bhagwat Dayal Sharma University of Health Sciences",
+   "category": "University",
+   "city": "Rohtak",
+   "state": "Haryana",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-swami-rama-himalayan-university-uttarakhand",
+   "name": "Swami Rama Himalayan University",
+   "category": "University",
+   "city": "Dehradun",
+   "state": "Uttarakhand",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-dy-patil-educational-society-maharashtra",
+   "name": "D. Y. Patil Educational Society",
+   "category": "University",
+   "city": "Kolhapur",
+   "state": "Maharashtra",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-karpagam-academy-higher-education-tamil-nadu",
+   "name": "Karpagam Academy of Higher Education",
+   "category": "University",
+   "city": "Coimbatore",
+   "state": "Tamil Nadu",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-manipur-university-manipur",
+   "name": "Manipur University",
+   "category": "University",
+   "city": "Imphal",
+   "state": "Manipur",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-acharya-narendra-deva-university-agriculture-and-technology-kumarganj-ayodhya-uttar-pradesh",
+   "name": "Acharya Narendra Deva University of Agriculture & Technology, Kumarganj, Ayodhya",
+   "category": "University",
+   "city": "Ayodhya",
+   "state": "Uttar Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-blde-karnataka",
+   "name": "BLDE",
+   "category": "University",
+   "city": "Vijayapura",
+   "state": "Karnataka",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-central-university-karnataka-karnataka",
+   "name": "Central University of Karnataka",
+   "category": "University",
+   "city": "Kalaburagi",
+   "state": "Karnataka",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-deen-dayal-upadhyay-gorakhpur-university-uttar-pradesh",
+   "name": "Deen Dayal Upadhyay Gorakhpur University",
+   "category": "University",
+   "city": "Gorakhpur",
+   "state": "Uttar Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-dr-babasaheb-ambedkar-marathwada-university-maharashtra",
+   "name": "Dr. Babasaheb Ambedkar Marathwada University",
+   "category": "University",
+   "city": "Aurangabad",
+   "state": "Maharashtra",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-glocal-university-uttar-pradesh",
+   "name": "Glocal University",
+   "category": "University",
+   "city": "Saharanpur",
+   "state": "Uttar Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-lnct-university-madhya-pradesh",
+   "name": "LNCT University",
+   "category": "University",
+   "city": "Bhopal",
+   "state": "Madhya Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-mahatma-gandhi-university-medical-sciences-and-technology-jaipur-rajasthan",
+   "name": "Mahatma Gandhi University of Medical Sciences & Technology, Jaipur",
+   "category": "University",
+   "city": "Jaipur",
+   "state": "Rajasthan",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-mahatma-phule-krishi-vidyapeeth-rahuri-maharashtra",
+   "name": "Mahatma Phule Krishi Vidyapeeth, Rahuri",
+   "category": "University",
+   "city": "Rahuri",
+   "state": "Maharashtra",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-mangalore-university-karnataka",
+   "name": "Mangalore University",
+   "category": "University",
+   "city": "Mangaluru",
+   "state": "Karnataka",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-nagaland-university-nagaland",
+   "name": "Nagaland University",
+   "category": "University",
+   "city": "Zunheboto",
+   "state": "Nagaland",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-north-eastern-hill-university-meghalaya",
+   "name": "North Eastern Hill University",
+   "category": "University",
+   "city": "Shillong",
+   "state": "Meghalaya",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-presidency-university-west-bengal",
+   "name": "Presidency University",
+   "category": "University",
+   "city": "Kolkata",
+   "state": "West Bengal",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-rajiv-gandhi-university-arunachal-pradesh",
+   "name": "Rajiv Gandhi University",
+   "category": "University",
+   "city": "Itanagar",
+   "state": "Arunachal Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-sambalpur-university-sambalpur-odisha",
+   "name": "Sambalpur University, Sambalpur",
+   "category": "University",
+   "city": "Sambalpur",
+   "state": "Odisha",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-sher-e-kashmir-university-agricultural-science-and-technology-jammu-jammu-and-kashmir",
+   "name": "Sher-e-Kashmir University of Agricultural Science and Technology of Jammu",
+   "category": "University",
+   "city": "Jammu",
+   "state": "Jammu and Kashmir",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-sikkim-manipal-university-sikkim",
+   "name": "Sikkim Manipal University",
+   "category": "University",
+   "city": "Gangtok",
+   "state": "Sikkim",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-sri-sathya-sai-institute-higher-learning-andhra-pradesh",
+   "name": "Sri Sathya Sai Institute of Higher Learning",
+   "category": "University",
+   "city": "Prasanthi Nilayam",
+   "state": "Andhra Pradesh",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-sumandeep-vidyapeeth-vadodara-gujarat",
+   "name": "Sumandeep Vidyapeeth, Vadodara",
+   "category": "University",
+   "city": "Vadodara",
+   "state": "Gujarat",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-university-burdwan-west-bengal",
+   "name": "The University of Burdwan",
+   "category": "University",
+   "city": "Bardhaman",
+   "state": "West Bengal",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-university-science-and-technology-meghalaya-meghalaya",
+   "name": "University of Science and Technology, Meghalaya",
+   "category": "University",
+   "city": "Ribhoi",
+   "state": "Meghalaya",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-vidyasagar-university-west-bengal",
+   "name": "Vidyasagar University",
+   "category": "University",
+   "city": "Midnapore",
+   "state": "West Bengal",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-visva-bharati-west-bengal",
+   "name": "Visva Bharati",
+   "category": "University",
+   "city": "Santiniketan",
+   "state": "West Bengal",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  },
+  {
+   "id": "nirf-yenepoya-university-karnataka",
+   "name": "Yenepoya University",
+   "category": "University",
+   "city": "Mangaluru",
+   "state": "Karnataka",
+   "nirfIds": [],
+   "source": "NIRF India Rankings 2025"
+  }
+ ]
+}

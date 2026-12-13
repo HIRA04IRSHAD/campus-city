@@ -1,0 +1,10 @@
+U-0456|1|Indian Institute of Technology Madras|Chennai|Tamil Nadu
+U-0101|2|Indian Agricultural Research Institute|New Delhi|Delhi
+U-0108|3|Jamia Millia Islamia|New Delhi|Delhi
+U-0473|4|S.R.M. Institute of Science and Technology|Chennai|Tamil Nadu
+U-0234|5|Manipal Academy of Higher Education|Manipal|Karnataka
+U-0560|6|Indian Institute of Technology Roorkee|Roorkee|Uttarakhand
+U-0109|7|Jawaharlal Nehru University|New Delhi|Delhi
+I-1074|8|Indian Institute of Technology Delhi|New Delhi|Delhi
+U-0357|9|National Institute of Technology Rourkela|Rourkela|Odisha
+U-0500|10|Banaras Hindu University|Varanasi|Uttar Pradesh

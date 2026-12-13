@@ -1,0 +1,40 @@
+U-0560|1|Indian Institute of Technology Roorkee|Roorkee|Uttarakhand
+U-0263|2|National Institute of Technology Calicut|Kozhikode|Kerala
+U-0573|3|Indian Institute of Technology Kharagpur|Kharagpur|West Bengal
+U-0584|4|Indian Institute of Engineering Science and Technology, Shibpur|Howrah|West Bengal
+U-0108|5|Jamia Millia Islamia|New Delhi|Delhi
+U-0127|6|CEPT University|Ahmedabad|Gujarat
+U-0357|7|National Institute of Technology Rourkela|Rourkela|Odisha
+U-0116|8|School of Planning and Architecture, New Delhi|New Delhi|Delhi
+U-0467|9|National Institute of Technology Tiruchirappalli|Tiruchirappalli|Tamil Nadu
+U-0334|10|Visvesvaraya National Institute of Technology, Nagpur|Nagpur|Maharashtra
+U-0626|11|School of Planning and Architecture, Bhopal|Bhopal|Madhya Pradesh
+U-0410|12|Malaviya National Institute of Technology|Jaipur|Rajasthan
+U-0072|13|National Institute of Technology Patna|Patna|Bihar
+U-0747|14|Chandigarh University|Mohali|Punjab
+C-43708|15|College of Engineering Trivandrum|Thiruvananthapuram|Kerala
+U-0575|16|Jadavpur University|Kolkata|West Bengal
+U-0284|17|Maulana Azad National Institute of Technology|Bhopal|Madhya Pradesh
+U-0473|18|S.R.M. Institute of Science and Technology|Chennai|Tamil Nadu
+U-0627|19|School of Planning and Architecture, Vijayawada|Vijayawada|Andhra Pradesh
+C-57952|20|BMS College of Architecture|Bengaluru|Karnataka
+U-0749|21|Manipal University Jaipur|Jaipur|Rajasthan
+U-0202|22|Birla Institute of Technology|Ranchi|Jharkhand
+U-0201|23|Shri Mata Vaishno Devi University|Katra|Jammu and Kashmir
+U-0379|24|Lovely Professional University|Phagwara|Punjab
+U-0779|25|Amity University, Kolkata|North Twenty Four Parganas|West Bengal
+U-0496|26|Aligarh Muslim University|Aligarh|Uttar Pradesh
+C-46330|27|Manipal School of Architecture and Planning, MAHE|Udupi|Karnataka
+U-0439|28|Anna University|Chennai|Tamil Nadu
+U-0146|29|Nirma University|Ahmedabad|Gujarat
+U-0189|30|National Institute of Technology Hamirpur|Hamirpur|Himachal Pradesh
+C-1331|31|M. S. Ramaiah Institute of Technology|Bengaluru|Karnataka
+U-0461|32|Dr. M. G. R. Educational and Research Institute|Chennai|Tamil Nadu
+C-26794|33|Thiagarajar College of Engineering|Madurai|Tamil Nadu
+U-0217|34|Christ University|Bengaluru|Karnataka
+U-0092|35|National Institute of Technology Raipur|Raipur|Chhattisgarh
+U-0099|36|Guru Gobind Singh Indraprastha University|New Delhi|Delhi
+C-47256|37|BMS School of Architecture, Yelahanka|Bengaluru|Karnataka
+U-0373|38|Chitkara University|Rajpura|Punjab
+C-46873|39|Faculty of Architecture and Planning, Dr APJ Abdul Kalam Technical University|Lucknow|Uttar Pradesh
+U-0830|40|Anant National University|Ahmedabad|Gujarat

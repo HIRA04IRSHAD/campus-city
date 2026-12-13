@@ -1,0 +1,50 @@
+Acharya Nagarjuna University|Guntur|Andhra Pradesh
+All India Institute of Medical Sciences Bhopal|Bhopal|Madhya Pradesh
+All India Institute of Medical Sciences Jodhpur|Jodhpur|Rajasthan
+All India Institute of Medical Sciences Patna|Patna|Bihar
+All India Institute of Medical Sciences Raipur|Raipur|Chhattisgarh
+Assam University-Silchar|Silchar|Assam
+Banasthali Vidyapith|Banasthali|Rajasthan
+Bangalore University|Bengaluru|Karnataka
+Bharati Vidyapeeth|Pune|Maharashtra
+Birla Institute of Technology|Ranchi|Jharkhand
+Central University of Punjab|Bathinda|Punjab
+Central University of Rajasthan|Kishangarh|Rajasthan
+Central University of Tamil Nadu|Tiruvarur|Tamil Nadu
+Chaudhary Charan Singh Haryana Agricultural University|Hisar|Haryana
+Chettinad Academy of Research and Education|Kelambakkam, Chengalpattu District|Tamil Nadu
+Chitkara University|Rajpura|Punjab
+Dr. B R Ambedkar National Institute of Technology, Jalandhar|Jalandhar|Punjab
+G.B. Pant University of Agriculture and Technology, Pantnagar|Pantnagar|Uttarakhand
+Gandhi Institute of Technology And Management (GITAM)|Visakhapatnam|Andhra Pradesh
+Gujarat University|Ahmedabad|Gujarat
+Indraprastha Institute of Information Technology|New Delhi|Delhi
+Indian Institute of Engineering Science and Technology, Shibpur|Howrah|West Bengal
+Indian Institute of Technology Palakkad|Palakkad|Kerala
+Indian Statistical Institute, Kolkata|Kolkata|West Bengal
+Jain University, Bangalore|Bengaluru|Karnataka
+Jawaharlal Nehru Technological University|Hyderabad|Telangana
+M. S. Ramaiah Institute of Technology|Bengaluru|Karnataka
+Madras Medical College & Government General Hospital, Chennai|Chennai|Tamil Nadu
+Madurai Kamaraj University|Madurai|Tamil Nadu
+Maharishi Markandeshwar|Ambala|Haryana
+Manonmaniam Sundaranar University, Tirunelveli|Tirunelveli|Tamil Nadu
+Mizoram University|Aizawl|Mizoram
+Mysore University|Mysuru|Karnataka
+National Institute of Technology Delhi|Delhi|Delhi
+National Institute of Technology Durgapur|Durgapur|West Bengal
+National Institute of Technology Patna|Patna|Bihar
+National Institute of Technology Srinagar|Srinagar|Jammu and Kashmir
+Netaji Subhas University of Technology (NSUT)|Delhi|Delhi
+NITTE|Mangaluru|Karnataka
+Padmashree Dr. D. Y. Patil Vidyapeeth, Mumbai|Mumbai|Maharashtra
+PSG College of Technology|Coimbatore|Tamil Nadu
+Sant Longowal Institute of Engineering & Technology|Longowal|Punjab
+Sharda University|Greater Noida|Uttar Pradesh
+Shoolini University of Biotechnology and Management Sciences|Solan|Himachal Pradesh
+Sri Balaji Vidyapeeth Mahatma Gandhi Medical College Campus|Puducherry|Puducherry
+Sri Ramachandra Institute of Higher Education and Research|Chennai|Tamil Nadu
+Tata Institute of Social Sciences|Mumbai|Maharashtra
+Tezpur University|Tezpur|Assam
+University of Agricultural Sciences, Bangalore|Bengaluru|Karnataka
+Vignan's Foundation for Science, Technology and Research|Guntur|Andhra Pradesh

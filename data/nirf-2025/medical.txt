@@ -1,0 +1,50 @@
+N-15|1|All India Institute of Medical Sciences, Delhi|New Delhi|Delhi
+U-0079|2|Post Graduate Institute of Medical Education and Research|Chandigarh|Chandigarh
+C-45654|3|Christian Medical College, Vellore|Vellore|Tamil Nadu
+U-0368|4|Jawaharlal Institute of Post Graduate Medical Education and Research|Puducherry|Puducherry
+N-33|5|Sanjay Gandhi Postgraduate Institute of Medical Sciences|Lucknow|Uttar Pradesh
+U-0500|6|Banaras Hindu University|Varanasi|Uttar Pradesh
+U-0236|7|National Institute of Mental Health and Neuro Sciences, Bangalore|Bengaluru|Karnataka
+U-0523|8|King George's Medical University|Lucknow|Uttar Pradesh
+U-0436|9|Amrita Vishwa Vidyapeetham|Coimbatore|Tamil Nadu
+C-7242|10|Kasturba Medical College, Manipal|Manipal|Karnataka
+I-1441|11|Saveetha Institute of Medical and Technical Sciences|Chennai|Tamil Nadu
+I-1110|12|Dr. D. Y. Patil Vidyapeeth|Pune|Maharashtra
+U-0691|13|All India Institute of Medical Sciences Rishikesh|Rishikesh|Uttarakhand
+U-0688|14|All India Institute of Medical Sciences Bhubaneswar|Khordha|Odisha
+U-0363|15|Siksha 'O' Anusandhan|Bhubaneswar|Odisha
+C-49008|16|Madras Medical College and Government General Hospital, Chennai|Chennai|Tamil Nadu
+U-0266|17|Sree Chitra Tirunal Institute for Medical Sciences and Technology|Thiruvananthapuram|Kerala
+U-0473|18|S.R.M. Institute of Science and Technology|Chennai|Tamil Nadu
+U-0689|19|All India Institute of Medical Sciences Jodhpur|Jodhpur|Rajasthan
+U-0295|20|Datta Meghe Institute of Higher Education and Research|Wardha|Maharashtra
+I-1486|21|Sri Ramachandra Institute of Higher Education and Research|Chennai|Tamil Nadu
+C-32922|22|Vardhman Mahavir Medical College and Safdarjung Hospital|New Delhi|Delhi
+C-16428|23|Institute of Post Graduate Medical Education and Research, Kolkata|Kolkata|West Bengal
+U-0356|24|Kalinga Institute of Industrial Technology|Bhubaneswar|Odisha
+U-0687|25|All India Institute of Medical Sciences Bhopal|Bhopal|Madhya Pradesh
+C-6414|26|Maulana Azad Medical College|Delhi|Delhi
+U-0686|27|All India Institute of Medical Sciences Patna|Patna|Bihar
+U-0106|28|Institute of Liver and Biliary Sciences|New Delhi|Delhi
+U-0496|29|Aligarh Muslim University|Aligarh|Uttar Pradesh
+C-40453|30|St. John's Medical College|Bengaluru|Karnataka
+U-0690|31|All India Institute of Medical Sciences Raipur|Raipur|Chhattisgarh
+C-22461|32|Lady Hardinge Medical College|New Delhi|Delhi
+U-0168|33|Maharishi Markandeshwar|Ambala|Haryana
+C-29442|34|Government Medical College and Hospital, Chandigarh|Chandigarh|Chandigarh
+C-7251|35|Kasturba Medical College, Mangalore|Mangaluru|Karnataka
+C-29255|36|Dayanand Medical College|Ludhiana|Punjab
+C-35009|37|JSS Medical College, Mysore|Mysuru|Karnataka
+I-1409|38|University College of Medical Sciences|Delhi|Delhi
+N-17|39|Sawai Man Singh Medical College|Jaipur|Rajasthan
+U-0107|40|Jamia Hamdard|New Delhi|Delhi
+C-16424|41|Medical College, Kolkata|Kolkata|West Bengal
+C-47762|42|Mahatma Gandhi Medical College and Research Institute|Puducherry|Puducherry
+C-45515|43|PSG Institute of Medical Sciences and Research|Coimbatore|Tamil Nadu
+C-5838|44|Gujarat Cancer and Research Institute|Ahmedabad|Gujarat
+C-6051|45|B. J. Medical College|Ahmedabad|Gujarat
+C-24503|46|Jawaharlal Nehru Medical College|Belagavi|Karnataka
+C-29209|47|Christian Medical College, Ludhiana|Ludhiana|Punjab
+C-30588|48|Osmania Medical College|Hyderabad|Telangana
+U-0451|49|Chettinad Academy of Research and Education|Kelambakkam|Tamil Nadu
+C-40345|50|M. S. Ramaiah Medical College|Bengaluru|Karnataka

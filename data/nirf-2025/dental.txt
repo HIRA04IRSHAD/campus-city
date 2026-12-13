@@ -1,0 +1,39 @@
+N-15|1|All India Institute of Medical Sciences, Delhi|New Delhi|Delhi
+I-1441|2|Saveetha Institute of Medical and Technical Sciences|Chennai|Tamil Nadu
+C-28507|3|Maulana Azad Institute of Dental Sciences|Delhi|Delhi
+I-1110|4|Dr. D. Y. Patil Vidyapeeth|Pune|Maharashtra
+C-7254|5|Manipal College of Dental Sciences, Manipal|Manipal|Karnataka
+C-19320|6|A.B. Shetty Memorial Institute of Dental Sciences|Mangaluru|Karnataka
+U-0523|7|King George's Medical University|Lucknow|Uttar Pradesh
+N-352|8|SRM Dental College|Chennai|Tamil Nadu
+U-0363|9|Siksha 'O' Anusandhan|Bhubaneswar|Odisha
+C-35008|10|JSS Dental College and Hospital|Mysuru|Karnataka
+C-7240|11|Manipal College of Dental Sciences, Mangalore|Mangaluru|Karnataka
+C-30756|12|Postgraduate Institute of Dental Sciences, Rohtak|Rohtak|Haryana
+I-1486|13|Sri Ramachandra Institute of Higher Education and Research|Chennai|Tamil Nadu
+U-0436|14|Amrita Vishwa Vidyapeetham|Coimbatore|Tamil Nadu
+U-0500|15|Banaras Hindu University|Varanasi|Uttar Pradesh
+U-0465|16|Meenakshi Academy of Higher Education and Research|Chennai|Tamil Nadu
+U-0108|17|Jamia Millia Islamia|New Delhi|Delhi
+N-153|19|Nair Hospital Dental College|Mumbai|Maharashtra
+C-14033|20|Government Dental College, Nagpur|Nagpur|Maharashtra
+C-13829|21|Government Dental College, Mumbai|Mumbai|Maharashtra
+U-0724|22|M.S. Ramaiah University of Applied Sciences|Bengaluru|Karnataka
+C-6548|23|Mahatma Gandhi Postgraduate Institute of Dental Sciences|Puducherry|Puducherry
+C-29150|24|Christian Dental College|Ludhiana|Punjab
+N-238|25|SDM College of Dental Sciences and Hospital|Dharwad|Karnataka
+U-0356|26|Kalinga Institute of Industrial Technology|Bhubaneswar|Odisha
+N-91|27|Sree Balaji Dental College and Hospital|Chennai|Tamil Nadu
+U-0496|28|Aligarh Muslim University|Aligarh|Uttar Pradesh
+C-24504|29|KLE Vishwanath Katti Institute of Dental Sciences|Belagavi|Karnataka
+U-0461|30|Dr. M. G. R. Educational and Research Institute|Chennai|Tamil Nadu
+C-8528|31|Yenepoya Dental College|Mangaluru|Karnataka
+C-45605|32|Chettinad Dental College and Research Institute|Kelambakkam|Tamil Nadu
+U-0169|33|Manav Rachna International Institute of Research and Studies|Faridabad|Haryana
+C-40178|34|Government Dental College, Bengaluru|Bengaluru|Karnataka
+C-48122|35|Government Dental College, Thiruvananthapuram|Thiruvananthapuram|Kerala
+U-0295|36|Datta Meghe Institute of Higher Education and Research|Wardha|Maharashtra
+C-5910|37|Government Dental College, Ahmedabad|Ahmedabad|Gujarat
+C-8121|38|Government Dental College, Kozhikode|Kozhikode|Kerala
+N-353|39|SRM Kattankulathur Dental College|Chennai|Tamil Nadu
+C-40342|40|K L E Society's Institute of Dental Sciences|Bengaluru|Karnataka

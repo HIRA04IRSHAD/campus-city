@@ -1,0 +1,40 @@
+U-0101|1|Indian Agricultural Research Institute|New Delhi|Delhi
+U-0171|2|ICAR National Dairy Research Institute|Karnal|Haryana
+U-0381|3|Punjab Agricultural University|Ludhiana|Punjab
+U-0500|4|Banaras Hindu University|Varanasi|Uttar Pradesh
+U-0518|5|Indian Veterinary Research Institute, Izatnagar|Bareilly|Uttar Pradesh
+U-0485|6|Tamil Nadu Agricultural University|Coimbatore|Tamil Nadu
+U-0200|7|Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir|Srinagar|Jammu and Kashmir
+U-0293|8|Central Institute of Fisheries Education|Mumbai|Maharashtra
+U-0554|9|G.B. Pant University of Agriculture and Technology|Pantnagar|Uttarakhand
+U-0159|10|Chaudhary Charan Singh Haryana Agricultural University|Hisar|Haryana
+U-0248|11|University of Agricultural Sciences, Bangalore|Bengaluru|Karnataka
+U-0257|12|Kerala Agricultural University|Thrissur|Kerala
+C-45375|13|National Institute of Food Technology, Entrepreneurship and Management, Thanjavur|Thanjavur|Tamil Nadu
+U-0075|14|Dr Rajendra Prasad Central Agricultural University|Samastipur|Bihar
+U-0497|15|Amity University|Gautam Budh Nagar|Uttar Pradesh
+U-0568|16|Bidhan Chandra Krishi Viswavidyalaya|Nadia|West Bengal
+U-0379|17|Lovely Professional University|Phagwara|Punjab
+U-0048|18|Assam Agricultural University|Jorhat|Assam
+U-0360|19|Odisha University of Agriculture and Technology|Khordha|Odisha
+U-0181|20|Dr. Y.S. Parmar University of Horticulture and Forestry|Solan|Himachal Pradesh
+U-0498|21|Babasaheb Bhimrao Ambedkar University|Lucknow|Uttar Pradesh
+S-8898|22|National Institute of Food Technology, Entrepreneurship and Management, Kundli|Sonipat|Haryana
+U-0199|23|Sher-e-Kashmir University of Agricultural Sciences and Technology of Jammu|Jammu|Jammu and Kashmir
+U-0784|24|Professor Jayashankar Telangana Agricultural University|Hyderabad|Telangana
+U-0336|24|Central Agricultural University|Imphal West|Manipur
+U-0487|26|Tamil Nadu Veterinary and Animal Sciences University|Chennai|Tamil Nadu
+U-0123|27|Anand Agricultural University|Anand|Gujarat
+U-0087|28|Indira Gandhi Krishi Vishwavidyalaya|Raipur|Chhattisgarh
+U-0179|29|Chaudhary Sarwan Kumar Himachal Pradesh Krishi Vishvavidyalaya|Kangra|Himachal Pradesh
+U-0375|30|Guru Angad Dev Veterinary and Animal Sciences University|Ludhiana|Punjab
+U-0004|31|Acharya N. G. Ranga Agricultural University|Guntur|Andhra Pradesh
+U-0259|31|Kerala University of Fisheries and Ocean Studies|Kochi|Kerala
+U-0473|33|S.R.M. Institute of Science and Technology|Chennai|Tamil Nadu
+U-0145|34|Navsari Agricultural University|Navsari|Gujarat
+U-0246|35|University of Agricultural Sciences, Dharwad|Dharwad|Karnataka
+U-0060|36|Bihar Agricultural University|Bhagalpur|Bihar
+U-0165|37|Lala Lajpat Rai University of Veterinary and Animal Sciences|Hisar|Haryana
+U-0443|38|Annamalai University|Annamalainagar|Tamil Nadu
+U-0591|39|West Bengal University of Animal and Fishery Sciences|Kolkata|West Bengal
+U-0001|40|Dr. Y.S.R. Horticultural University|West Godavari|Andhra Pradesh

@@ -1,0 +1,50 @@
+U-0575|1
+U-0439|2
+U-0078|3
+U-0006|4
+U-0260|5
+U-0253|6
+U-0027|7
+U-0196|8
+U-0052|9
+U-0447|10
+U-0323|11
+U-0318|12
+U-0098|13
+U-0435|14
+U-0570|15
+U-0448|16
+U-0262|17
+I-1357|18
+U-0105|19
+U-0235|20
+U-0195|21
+U-0099|22
+U-0739|23
+U-0003|24
+U-0136|25
+U-0215|26
+U-0524|27
+U-0381|28
+U-0523|29
+U-0051|30|Dibrugarh University|Dibrugarh|Assam
+U-0463|31
+U-0162|32|Guru Jambheshwar University of Science and Technology, Hissar|Hisar|Haryana
+U-0464|33|Manonmaniam Sundaranar University, Tirunelveli|Tirunelveli|Tamil Nadu
+U-0443|34|Annamalai University|Annamalainagar|Tamil Nadu
+U-0164|35|Kurukshetra University|Kurukshetra|Haryana
+U-0200|36
+U-0248|37
+U-0251|38|Calicut University, Thenhipalem, Malapuram|Malappuram|Kerala
+C-6379|39|Netaji Subhas University of Technology (NSUT)|Delhi|Delhi
+U-0470|40
+U-0506|41|Chaudhary Charan Singh University Meerut|Meerut|Uttar Pradesh
+U-0485|42
+U-1257|43|COEP Technological University|Pune|Maharashtra
+U-0554|44|G.B. Pant University of Agriculture and Technology, Pantnagar|Pantnagar|Uttarakhand
+U-0325|45|Shivaji University|Kolhapur|Maharashtra
+I-1280|46|Maharshi Dayanand University|Rohtak|Haryana
+U-0037|47|Sri Venkateswara University|Tirupati|Andhra Pradesh
+U-0366|48|Utkal University|Bhubaneswar|Odisha
+U-0270|49|Devi Ahilya Vishwavidyalaya|Indore|Madhya Pradesh
+U-0249|50|Visvesvaraya Technological University|Belagavi|Karnataka

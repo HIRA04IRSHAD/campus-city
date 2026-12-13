@@ -1,0 +1,100 @@
+U-0107|1|Jamia Hamdard|New Delhi|Delhi
+U-0391|2|Birla Institute of Technology and Science, Pilani|Pilani|Rajasthan
+U-0078|3|Panjab University|Chandigarh|Chandigarh
+C-35006|4|JSS College of Pharmacy, Ooty|Ooty|Tamil Nadu
+I-1077|5|National Institute of Pharmaceutical Education and Research Hyderabad|Hyderabad|Telangana
+U-0308|6|Institute of Chemical Technology|Mumbai|Maharashtra
+C-35007|7|JSS College of Pharmacy, Mysore|Mysuru|Karnataka
+C-7249|8|Manipal College of Pharmaceutical Sciences, Manipal|Udupi|Karnataka
+U-0380|9|National Institute of Pharmaceutical Education and Research, Mohali|Mohali|Punjab
+U-0473|10|S.R.M. Institute of Science and Technology|Chennai|Tamil Nadu
+N-10|11|SVKM's Narsee Monjee Institute of Management Studies|Mumbai|Maharashtra
+I-1073|12|National Institute of Pharmaceutical Education and Research Guwahati|Guwahati|Assam
+U-0379|13|Lovely Professional University|Phagwara|Punjab
+U-0436|14|Amrita Vishwa Vidyapeetham|Coimbatore|Tamil Nadu
+U-0747|15|Chandigarh University|Mohali|Punjab
+U-0373|16|Chitkara University|Rajpura|Punjab
+N-26|17|National Institute of Pharmaceutical Education and Research Raebareli|Lucknow|Uttar Pradesh
+U-0497|18|Amity University|Gautam Budh Nagar|Uttar Pradesh
+U-0853|19|Delhi Pharmaceutical Sciences and Research University|Delhi|Delhi
+U-0372|20|Central University of Punjab|Bathinda|Punjab
+N-14|21|National Institute of Pharmaceutical Education and Research Ahmedabad|Gandhinagar|Gujarat
+U-0389|22|Banasthali Vidyapith|Banasthali|Rajasthan
+U-0498|23|Babasaheb Bhimrao Ambedkar University|Lucknow|Uttar Pradesh
+U-0575|24|Jadavpur University|Kolkata|West Bengal
+C-10398|25|I. S. F. College of Pharmacy|Moga|Punjab
+U-0168|26|Maharishi Markandeshwar|Ambala|Haryana
+U-0392|27|Central University of Rajasthan|Kishangarh|Rajasthan
+U-0202|28|Birla Institute of Technology|Ranchi|Jharkhand
+I-1072|29|National Institute of Pharmaceutical Education and Research Kolkata|Kolkata|West Bengal
+S-58036|30|National Institute of Pharmaceutical Education and Research Hajipur|Hajipur|Bihar
+I-1450|31|AU College of Pharmaceutical Sciences, Andhra University|Visakhapatnam|Andhra Pradesh
+U-0146|32|Nirma University|Ahmedabad|Gujarat
+U-0011|33|Gandhi Institute of Technology and Management (GITAM)|Visakhapatnam|Andhra Pradesh
+C-35430|34|Poona College of Pharmacy, Pune|Pune|Maharashtra
+I-1335|35|Dr D Y Patil Institute of Pharmaceutical Sciences and Research|Pune|Maharashtra
+I-1486|36|Sri Ramachandra Institute of Higher Education and Research|Chennai|Tamil Nadu
+I-1256|37|Noida Institute of Engineering and Technology (Pharmacy Institute)|Greater Noida|Uttar Pradesh
+C-33877|38|SVKM's Dr. Bhanuben Nanavati College of Pharmacy|Mumbai|Maharashtra
+U-0427|39|Suresh Gyan Vihar University|Jaipur|Rajasthan
+U-0519|40|Integral University|Lucknow|Uttar Pradesh
+U-0763|41|Parul University|Vadodara|Gujarat
+U-0443|42|Annamalai University|Annamalainagar|Tamil Nadu
+I-1280|43|Maharshi Dayanand University|Rohtak|Haryana
+U-0190|44|Shoolini University of Biotechnology and Management Sciences|Solan|Himachal Pradesh
+C-409|45|L. M. College of Pharmacy|Ahmedabad|Gujarat
+U-0143|46|Maharaja Sayajirao University of Baroda|Vadodara|Gujarat
+U-0085|47|Guru Ghasidas Vishwavidyalaya|Bilaspur|Chhattisgarh
+U-0513|48|G. L. A. University|Mathura|Uttar Pradesh
+U-0162|49|Guru Jambheshwar University of Science and Technology, Hissar|Hisar|Haryana
+C-24505|50|KLE College of Pharmacy, Belgaum|Belagavi|Karnataka
+C-19322|51|N.G.S.M. Institute of Pharmaceutical Sciences|Mangaluru|Karnataka
+I-1045|52|R. C. Patel Institute of Pharmaceutical Education and Research|Shirpur|Maharashtra
+U-0051|53|Dibrugarh University|Dibrugarh|Assam
+U-0332|54|Rashtrasant Tukadoji Maharaj Nagpur University|Nagpur|Maharashtra
+U-0643|55|Galgotias University|Gautam Budh Nagar|Uttar Pradesh
+U-0724|56|M.S. Ramaiah University of Applied Sciences|Bengaluru|Karnataka
+U-0541|57|Sharda University|Greater Noida|Uttar Pradesh
+U-0135|58|Gujarat Technological University|Ahmedabad|Gujarat
+U-0383|59|Punjabi University, Patiala|Patiala|Punjab
+U-0034|60|Sri Padmavathi Mahila Visvavidyalayam|Tirupati|Andhra Pradesh
+U-0491|61|Vels Institute of Science Technology and Advanced Studies (VISTAS)|Chennai|Tamil Nadu
+U-0155|62|Amity University Haryana, Gurgaon|Gurugram|Haryana
+U-0062|63|Central University of South Bihar|Gaya|Bihar
+U-0413|64|Mohan Lal Sukhadia University|Udaipur|Rajasthan
+C-45540|65|PSG College of Pharmacy|Coimbatore|Tamil Nadu
+C-18900|66|Smt. Kishoritai Bhoyar College of Pharmacy|Nagpur|Maharashtra
+I-1289|67|Acharya Nagarjuna University College of Pharmaceutical Sciences|Guntur|Andhra Pradesh
+U-0502|68|Bundelkhand University|Jhansi|Uttar Pradesh
+C-10283|69|Chandigarh College of Pharmacy, Landran|Landran|Punjab
+U-0938|70|Dr. Vishwanath Karad MIT World Peace University|Pune|Maharashtra
+C-46111|71|KIET Group of Institutions|Ghaziabad|Uttar Pradesh
+C-19747|72|Anurag University|Hyderabad|Telangana
+U-0562|73|Kumaun University, Nainital|Nainital|Uttarakhand
+C-26904|74|Sri Venkateswara College of Pharmacy|Chittoor|Andhra Pradesh
+U-0750|75|Uttaranchal University|Dehradun|Uttarakhand
+U-0050|76|Assam University, Silchar|Silchar|Assam
+C-45585|77|Nandha College of Pharmacy|Erode|Tamil Nadu
+C-11091|78|Bharati Vidyapeeth College of Pharmacy, Kolhapur|Kolhapur|Maharashtra
+U-0415|79|NIMS University, Jaipur|Jaipur|Rajasthan
+C-40080|80|Sri Adichunchanagiri College of Pharmacy|B G Nagar|Karnataka
+C-10250|81|Amar Shaheed Baba Ajit Singh Jujhar Singh Memorial College of Pharmacy, Bela|Bela|Punjab
+C-40354|82|Acharya and B M Reddy College of Pharmacy|Bengaluru|Karnataka
+U-0774|83|DIT University|Dehradun|Uttarakhand
+U-0592|83|Maulana Abul Kalam Azad University of Technology|Nadia|West Bengal
+S-10906|85|Guru Nanak Institute of Pharmaceutical Science and Technology|Kolkata|West Bengal
+U-0525|86|Mahatma Jyotiba Phule Rohilkhand University, Bareilly|Bareilly|Uttar Pradesh
+U-0536|87|Sam Higginbottom Institute of Agriculture, Technology and Sciences|Prayagraj|Uttar Pradesh
+C-34531|88|Y. B. Chavan College of Pharmacy|Aurangabad|Maharashtra
+C-30858|89|Goa College of Pharmacy|Panaji|Goa
+U-0720|90|G. D. Goenka University|Gurugram|Haryana
+C-40235|91|Krupanidhi College of Pharmacy|Bengaluru|Karnataka
+C-42167|92|P. E. Society's Modern College of Pharmacy|Pune|Maharashtra
+U-0515|93|IFTM University|Moradabad|Uttar Pradesh
+I-1243|94|College of Pharmacy, Madras Medical College|Chennai|Tamil Nadu
+C-58318|95|IES Institute of Pharmacy|Bhopal|Madhya Pradesh
+C-45757|96|Arulmigu Kalasalingam College of Pharmacy|Srivilliputtur|Tamil Nadu
+U-0861|97|JIS University|Kolkata|West Bengal
+C-16179|98|Ramanbhai Patel College of Pharmacy|Anand|Gujarat
+U-0492|99|Vinayaka Mission's Research Foundation|Salem|Tamil Nadu
+U-0702|100|Shree Guru Gobind Singh Tricentenary University|Gurugram|Haryana
