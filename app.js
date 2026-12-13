@@ -463,7 +463,8 @@ function deptsHTML(o) {
     const url = safeUrl(d.url);
     const src = d.hod && safeUrl(d.hod.source);
     const name = url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(d.name)}</a>` : esc(d.name);
-    const email = d.hod?.email ? `: <a href="mailto:${esc(d.hod.email)}">${esc(d.hod.email)}</a>` : '';
+    // Some pages publish two addresses for a head (a role mailbox and a personal one), stored comma-separated
+    const email = d.hod?.email ? ': ' + d.hod.email.split(/,\s*/).map((e) => `<a href="mailto:${esc(e)}">${esc(e)}</a>`).join(', ') : '';
     const hod = d.hod && (d.hod.name || d.hod.email)
       ? `<div class="hod">${esc(o.headTitle)}${d.hod.name ? ' ' + esc(d.hod.name) : ''}${email}${src ? ` <a class="src" href="${esc(src)}" target="_blank" rel="noopener" title="Page this was found on">source</a>` : ''}</div>`
       : '';
