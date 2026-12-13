@@ -16,6 +16,32 @@ The audience is students looking for internships (IITs, NITs, startups) and job 
 - Repo: https://github.com/HIRA04IRSHAD/campus-city (public)
 - Live: https://hira04irshad.github.io/campus-city/ (GitHub Pages, served from `main`)
 
+## Starting the next session
+
+Paste this as the first message of the new session (with the `campus-city` repo selected):
+
+> Read HANDOVER.md in this repo first and follow its "Rules from the owner". Then tell me in a few lines where the project stands and what you suggest doing next, and wait for my go-ahead before changing anything.
+
+Before starting it, check:
+- The session has the `HIRA04IRSHAD/campus-city` repo attached, with push access (see "GitHub access" below).
+- If the work needs Wikipedia, Wikidata or college websites, it has to run somewhere with open internet (see "Blockers").
+
+## How we got here (conversation summary)
+
+1. **Idea check.** The owner asked for an honest judgement of the idea: a 3D city (inspired by GitHub's "Git City") of institutes, startups and companies, where height = reputation or size, click opens the website, hover shows contact details, and lit = open now. The critique covered: data sourcing, ranking source and log scale, open/closed edge cases, hover on phones, search and filters, and who it is for.
+2. **Decisions on the critique.** Start with one sector and a few hundred curated entries. Use separate districts, a log scale and a cited ranking source. Add search and filters, and handle phones with tap. Audience: students looking for internships at IITs, NITs and startups, and job seekers looking for startups and companies. Data: user submissions plus free resources only. **Real data only, no sample data.**
+3. **First build.** Started with institutes (easiest to source). 222 institutes from Wikipedia ranking infoboxes (NIRF) and Wikidata. The official NIRF site blocks automated downloads, so Wikipedia was used.
+4. **Expansion.** The owner asked for state govt and private colleges too: grew to 734 engineering colleges from Wikipedia's state and city lists, with about 270 non-colleges filtered out.
+5. **GitHub.** The owner asked to push to GitHub with **no Claude credit in commits**, then to enable Pages. Repo created, Pages live, `submission` issue label created, README written.
+6. **Departments and HOD emails.** The owner asked to complete the institution sector before startups, by adding departments and HOD emails taken from each institute's own website. The cloud session cannot reach those sites. The owner rejected GitHub Actions and rejected opening the session's network to unrestricted, and their laptop (HIRA04) was not reachable through Remote Control. A dependency-free scraper and the department view on the card were built and tested only against a local mock site. Later the owner said **they do not want the scraper**, so it was removed. The card's department view and the empty `data/departments.json` were kept.
+7. **QS rankings.** The owner asked about using QS World University Rankings. Answer given: not from the QS site (their terms forbid reuse and the data is paid), but the Wikipedia ranking infobox usually carries QS, THE and ARWU ranks with citations. Not yet approved or built (open item 2).
+8. **GitHub access trouble.** Pushes started failing with 403 "Claude doesn't have GitHub access". The owner reinstalled the Claude GitHub App (All repositories, read and write) and re-linked GitHub on claude.ai. After a few retries the push went through. If it happens again: reconnect at https://claude.ai/customize/connectors?auth_start=github&auth_start_force=1, check the app at https://github.com/apps/claude/installations/select_target, or start a new session.
+9. **Hand-off.** This file was written so work can continue in a new session.
+
+## GitHub access
+
+Pushing works again as of 2026-12-13. The site is served from `main`. A session branch `main-2r558i` also exists on GitHub with the same history and can be deleted.
+
 ## Rules from the owner
 
 1. **Real data only.** No sample, placeholder or made-up data in anything committed. Test fixtures stay out of the repo.
