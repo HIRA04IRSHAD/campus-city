@@ -12363,6 +12363,4199 @@
      }
     }
    ]
+  },
+  "nirf-amity-university-rajasthan-jaipur-rajasthan": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Computer Science & Engineering",
+     "hod": {
+      "name": "Prof. Sunil Pathak",
+      "source": "https://www.amity.edu/jaipur/aset/faculty"
+     }
+    },
+    {
+     "name": "Chemical Engineering"
+    },
+    {
+     "name": "Civil Engineering"
+    },
+    {
+     "name": "Electrical & Electronics Engineering"
+    },
+    {
+     "name": "Electronics & Communication Engg."
+    },
+    {
+     "name": "Food Technology"
+    },
+    {
+     "name": "Information Technology"
+    },
+    {
+     "name": "Mechanical & Automation Engg."
+    }
+   ]
+  },
+  "Q4833841": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Civil Engineering",
+     "url": "https://bmsce.ac.in/home/Civil-Engineering-About",
+     "hod": {
+      "name": "Dr. Sureka Naagesh",
+      "email": "hod.civ@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Civil-Engineering-Contact-Us"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://bmsce.ac.in/home/Mechanical-Engineering-About",
+     "hod": {
+      "name": "Dr. G. Giridhara",
+      "email": "hod.mech@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Mechanical-Engineering-Contact-Us"
+     }
+    },
+    {
+     "name": "Electrical and Electronics Engineering",
+     "url": "https://bmsce.ac.in/home/Electrical-and-Electronics-Engineering-About",
+     "hod": {
+      "name": "Dr. R.S.Geetha",
+      "email": "hod.eee@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Electrical-and-Electronics-Engineering-Contact-Us"
+     }
+    },
+    {
+     "name": "Electronics and Communication Engineering",
+     "url": "https://bmsce.ac.in/home/Electronics-and-Communication-Engineering-About",
+     "hod": {
+      "name": "Dr. K P Lakshmi",
+      "email": "hod.ece@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Electronics-and-Communication-Engineering-Contact-Us"
+     }
+    },
+    {
+     "name": "Industrial Engineering and Management",
+     "url": "https://bmsce.ac.in/home/Industrial-Engineering-and-Management-About",
+     "hod": {
+      "name": "Dr. Shailaja V.N.",
+      "email": "hod.iem@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Industrial-Engineering-and-Management-Contact-Us"
+     }
+    },
+    {
+     "name": "Computer Science and Engineering",
+     "url": "https://bmsce.ac.in/home/Computer-Science-and-Engineering-About",
+     "hod": {
+      "name": "Dr.Kavitha Sooda (C-A),Dr.ShubhaRao V(C-B),Dr.SelvaKumar S(C-C),Dr.Latha NR(C-D), Dr.Sreelatha(C-E)",
+      "email": "hod.cse@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Computer-Science-and-Engineering-Contact-Us"
+     }
+    },
+    {
+     "name": "Electronics and Telecommunication Engineering",
+     "url": "https://bmsce.ac.in/home/Electronics-and-Telecommunication-Engineering-About",
+     "hod": {
+      "name": "Dr. Rajeshwari Hegde",
+      "email": "hod.tce@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Electronics-and-Telecommunication-Engineering-Contact-Us"
+     }
+    },
+    {
+     "name": "Information Science and Engineering",
+     "url": "https://bmsce.ac.in/home/Information-Science-and-Engineering-About",
+     "hod": {
+      "name": "Dr. P. Jayarekha",
+      "email": "hod.ise@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Information-Science-and-Engineering-Contact-Us"
+     }
+    },
+    {
+     "name": "Electronics and Instrumentation Engineering",
+     "url": "https://bmsce.ac.in/home/Electronics-and-Instrumentation-Engineering-About",
+     "hod": {
+      "name": "Dr. PREETHI K MANE",
+      "email": "hod.intn@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Electronics-and-Instrumentation-Engineering-Contact-Us"
+     }
+    },
+    {
+     "name": "Medical Electronics Engineering",
+     "url": "https://bmsce.ac.in/home/Medical-Electronics-Engineering-About",
+     "hod": {
+      "name": "Dr. R. Jayagowri",
+      "email": "hod.ml@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Medical-Electronics-Engineering-Contact-Us"
+     }
+    },
+    {
+     "name": "Chemical Engineering",
+     "url": "https://bmsce.ac.in/home/Chemical-Engineering-About",
+     "hod": {
+      "name": "Dr. Chetan A Nayak",
+      "email": "hod.chemical@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Chemical-Engineering-Contact-Us"
+     }
+    },
+    {
+     "name": "Bio-Technology",
+     "url": "https://bmsce.ac.in/home/Bio-Technology-About",
+     "hod": {
+      "name": "Dr. Saisha Vinjamuri",
+      "email": "hod.bt@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Bio-Technology-Contact-Us"
+     }
+    },
+    {
+     "name": "Computer Applications (MCA)",
+     "url": "https://bmsce.ac.in/home/Computer-Applications-MCA-About",
+     "hod": {
+      "name": "Dr. S. UMA",
+      "email": "hod.mca@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Computer-Applications-MCA-Contact-Us"
+     }
+    },
+    {
+     "name": "Management Studies and Research Centre",
+     "url": "https://bmsce.ac.in/home/Management-Studies-and-Research-Centre-About",
+     "hod": {
+      "name": "Dr.Minu Zachariah",
+      "email": "hod.mba@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Management-Studies-and-Research-Centre-Contact-Us"
+     }
+    },
+    {
+     "name": "Mathematics Department",
+     "url": "https://bmsce.ac.in/home/Mathematics-Department-About",
+     "hod": {
+      "name": "Dr Shrivalli H.Y.",
+      "email": "hod.maths@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Mathematics-Department-Contact-Us"
+     }
+    },
+    {
+     "name": "Physics Department",
+     "url": "https://bmsce.ac.in/home/Physics-Department-About",
+     "hod": {
+      "name": "Dr. B. L. Suresha",
+      "email": "hod.phy@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Physics-Department-Contact-Us"
+     }
+    },
+    {
+     "name": "Chemistry Department",
+     "url": "https://bmsce.ac.in/home/Chemistry-Department-About",
+     "hod": {
+      "name": "Dr. M. S. Dharmaprakash",
+      "email": "hod.chem@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Chemistry-Department-Contact-Us"
+     }
+    },
+    {
+     "name": "Aerospace Engineering",
+     "url": "https://bmsce.ac.in/home/Aerospace-Engineering-About",
+     "hod": {
+      "name": "Dr. Y.S Ram Mohan",
+      "email": "hod.aer@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Aerospace-Engineering-Contact-Us"
+     }
+    },
+    {
+     "name": "Machine Learning (AI and ML)",
+     "url": "https://bmsce.ac.in/home/Machine-Learning-AI-and-ML-About",
+     "hod": {
+      "name": "Dr. M Dakshayini",
+      "email": "hod.mel@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Machine-Learning-AI-and-ML-Contact-Us"
+     }
+    },
+    {
+     "name": "Computer Science and Engineering (DS)",
+     "url": "https://bmsce.ac.in/home/Computer-Science-and-Engineering-DS-About",
+     "hod": {
+      "name": "Dr. Shambhavi B R",
+      "email": "hod.cds@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Computer-Science-and-Engineering-DS-Contact-Us"
+     }
+    },
+    {
+     "name": "Computer Science and Engineering (IoT and CS)",
+     "url": "https://bmsce.ac.in/home/Computer-Science-and-Engineering-IoT-and-CS-About",
+     "hod": {
+      "name": "Dr. Pallavi G B",
+      "email": "hod.csi@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Computer-Science-and-Engineering-IoT-and-CS-Contact-Us"
+     }
+    },
+    {
+     "name": "Artificial Intelligence and Data Science",
+     "url": "https://bmsce.ac.in/home/Artificial-Intelligence-and-Data-Science-About",
+     "hod": {
+      "name": "Dr. Indiramma M",
+      "email": "hod.ads@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Artificial-Intelligence-and-Data-Science-Contact-Us"
+     }
+    },
+    {
+     "name": "Computer Science and Business Systems",
+     "url": "https://bmsce.ac.in/home/Computer-Science-and-Business-Systems-About",
+     "hod": {
+      "name": "Dr. R Ashok Kumar",
+      "email": "hod.cbs@bmsce.ac.in",
+      "source": "https://bmsce.ac.in/home/Computer-Science-and-Business-Systems-Contact-Us"
+     }
+    }
+   ]
+  },
+  "Q4834194": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Department of Computer Science and Engineering",
+     "url": "https://bsacist.crescent.education/university/schools/school-of-computer-information-and-mathematical-sciences/department-of-computer-science-and-engineering/faculty-info/faculty-members",
+     "hod": {
+      "name": "Dr. Aisha Banu W.",
+      "email": "hodcse@crescent.education",
+      "source": "https://bsacist.crescent.education/university/schools/school-of-computer-information-and-mathematical-sciences/department-of-computer-science-and-engineering/faculty-info/faculty-members"
+     }
+    },
+    {
+     "name": "Department of Information Technology",
+     "url": "https://bsacist.crescent.education/university/schools/school-of-computer-information-and-mathematical-sciences/department-of-information-technology/contact-details",
+     "hod": {
+      "name": "Dr. N.Prakash",
+      "email": "hodit@crescent.education",
+      "source": "https://bsacist.crescent.education/university/schools/school-of-computer-information-and-mathematical-sciences/department-of-information-technology/contact-details"
+     }
+    },
+    {
+     "name": "Department of Mechanical Engineering",
+     "url": "https://bsacist.crescent.education/university/schools/school-of-mechanical-science/department-of-mechanical-engineering/contact-details",
+     "hod": {
+      "name": "Dr. A.S. Selvakumar",
+      "email": "hodmech@crescent.education",
+      "source": "https://bsacist.crescent.education/university/schools/school-of-mechanical-science/department-of-mechanical-engineering/contact-details"
+     }
+    },
+    {
+     "name": "Department of Electronics and Communication Engineering",
+     "url": "https://bsacist.crescent.education/university/schools/school-of-electrical-and-communication-sciences/department-of-electronics-and-communication-engineering/contact-details",
+     "hod": {
+      "name": "Dr. G. Kannan",
+      "email": "hodece@crescent.education",
+      "source": "https://bsacist.crescent.education/university/schools/school-of-electrical-and-communication-sciences/department-of-electronics-and-communication-engineering/contact-details"
+     }
+    },
+    {
+     "name": "Department of Electrical and Electronics Engineering",
+     "url": "https://bsacist.crescent.education/university/schools/school-of-electrical-and-communication-sciences/department-of-electricals-and-electronics-engineering/contact-details",
+     "hod": {
+      "name": "Dr. S.Jennathu Beevi",
+      "email": "hodeee@crescent.education",
+      "source": "https://bsacist.crescent.education/university/schools/school-of-electrical-and-communication-sciences/department-of-electricals-and-electronics-engineering/contact-details"
+     }
+    },
+    {
+     "name": "Department of Civil Engineering",
+     "url": "https://bsacist.crescent.education/university/schools/school-of-infrastructure/department-of-civil-engineering/contact-details"
+    },
+    {
+     "name": "Department of English",
+     "url": "https://bsacist.crescent.education/university/schools/school-of-social-sciences-and-humanities/department-of-english/contact-details",
+     "hod": {
+      "name": "Dr. P. Rathna",
+      "email": "hodenglish@crescent.education",
+      "source": "https://bsacist.crescent.education/university/schools/school-of-social-sciences-and-humanities/department-of-english/contact-details"
+     }
+    }
+   ]
+  },
+  "nirf-bharati-vidyapeeth-deemed-university-college-engineering-maharashtra": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "CHEMICAL ENGINEERING",
+     "url": "https://bvuniversity.edu.in/coepune/department-of-chemical-engineering",
+     "hod": {
+      "name": "Dr. Prakash V. Chavan",
+      "source": "https://bvuniversity.edu.in/coepune/department-of-chemical-engineering/hods-message"
+     }
+    },
+    {
+     "name": "CIVIL ENGINEERING"
+    },
+    {
+     "name": "COMPUTER ENGINEERING"
+    },
+    {
+     "name": "COMPUTER SCIENCE AND BUSINESS SYSTEM"
+    },
+    {
+     "name": "COMPUTER SCIENCE AND ENGINEERING"
+    },
+    {
+     "name": "ELECTRICAL AND COMPUTER ENGINEERING",
+     "url": "https://bvuniversity.edu.in/coepune/department.aspx?deptid=6",
+     "hod": {
+      "name": "Dr. D. S. Bankar",
+      "source": "https://bvuniversity.edu.in/coepune/department.aspx?deptid=6"
+     }
+    },
+    {
+     "name": "ELECTRONICS & COMMUNICATION ENGINEERING"
+    },
+    {
+     "name": "ELECTRONICS AND TELECOMMUNICATIONS ENGINEERING"
+    },
+    {
+     "name": "ENERGY SYSTEMS AND MANAGEMENT"
+    },
+    {
+     "name": "INFORMATION TECHNOLOGY"
+    },
+    {
+     "name": "MECHANICAL ENGINEERING"
+    },
+    {
+     "name": "NANO TECHNOLOGY"
+    },
+    {
+     "name": "ROBOTICS AND AUTOMATION"
+    }
+   ]
+  },
+  "nirf-cgc-college-engineering-landran-punjab": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Computer Science Engineering",
+     "url": "https://www.cgc.edu.in/b-tech-cse"
+    },
+    {
+     "name": "Information Technology",
+     "url": "https://www.cgc.edu.in/b-tech-it"
+    },
+    {
+     "name": "Electronics & Communication Engineering",
+     "url": "https://www.cgc.edu.in/b-tech-ece"
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://www.cgc.edu.in/b-tech-me"
+    }
+   ]
+  },
+  "Q5012995": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Mathematics",
+     "url": "https://www.cmrit.ac.in/departments/department-of-mathematics/"
+    },
+    {
+     "name": "Chemistry",
+     "url": "https://www.cmrit.ac.in/departments/department-of-chemistry/"
+    },
+    {
+     "name": "Physics",
+     "url": "https://www.cmrit.ac.in/departments/department-of-physics/"
+    },
+    {
+     "name": "Computer Science & Engineering",
+     "url": "https://www.cmrit.ac.in/departments/department-of-computer-science-engineering/",
+     "hod": {
+      "name": "Dr. Prem Kumar Ramesh",
+      "source": "https://www.cmrit.ac.in/departments/department-of-computer-science-engineering/"
+     }
+    },
+    {
+     "name": "Computer Science & Engineering (AI&ML)",
+     "url": "https://www.cmrit.ac.in/departments/department-of-computer-science-engineering-ai-ml/"
+    },
+    {
+     "name": "Computer Science & Engineering (DS)",
+     "url": "https://www.cmrit.ac.in/departments/department-of-computer-science-engineering-ds/"
+    },
+    {
+     "name": "Artificial Intelligence and Data Science",
+     "url": "https://www.cmrit.ac.in/departments/department-of-artificial-intelligence-and-data-science/"
+    },
+    {
+     "name": "Electronics & Communication Engineering",
+     "url": "https://www.cmrit.ac.in/departments/department-of-electronics-communications-engineering/",
+     "hod": {
+      "name": "Dr. Pappa M",
+      "source": "https://www.cmrit.ac.in/departments/department-of-electronics-communications-engineering/"
+     }
+    },
+    {
+     "name": "Information Science & Engineering",
+     "url": "https://www.cmrit.ac.in/departments/department-of-information-science-engineering/",
+     "hod": {
+      "name": "Dr. M. Farida Begam",
+      "source": "https://www.cmrit.ac.in/departments/department-of-information-science-engineering/"
+     }
+    },
+    {
+     "name": "Artificial Intelligence and Machine Learning",
+     "url": "https://www.cmrit.ac.in/departments/department-of-artificial-intelligence-and-machine-learning/"
+    },
+    {
+     "name": "MCA (Master of Computer Applications)",
+     "url": "https://www.cmrit.ac.in/departments/department-of-mca-master-of-computer-applications/"
+    },
+    {
+     "name": "MBA (Master of Business Administration)",
+     "url": "https://www.cmrit.ac.in/departments/department-of-mba-master-of-business-administration/"
+    }
+   ]
+  },
+  "nirf-cvr-college-engineering-telangana": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Civil",
+     "url": "https://cvr.ac.in/home4/index.php/civil",
+     "hod": {
+      "name": "Dr.B.Naga Malleswara Rao",
+      "source": "https://cvr.ac.in/home4/index.php/civil"
+     }
+    },
+    {
+     "name": "CSE",
+     "url": "https://cvr.ac.in/home4/index.php/cse-sp-1711394427",
+     "hod": {
+      "name": "Dr. A. Vani Vathsala",
+      "source": "https://cvr.ac.in/home4/index.php/cse-sp-1711394427"
+     }
+    },
+    {
+     "name": "CSE (AI&ML)",
+     "url": "https://cvr.ac.in/home4/index.php/cse-ai-ml-2"
+    },
+    {
+     "name": "CSE (CS)",
+     "url": "https://cvr.ac.in/home4/index.php/cse-cs-2"
+    },
+    {
+     "name": "CSE (DS)",
+     "url": "https://cvr.ac.in/home4/index.php/cse-ds-2"
+    },
+    {
+     "name": "ECE",
+     "url": "https://cvr.ac.in/home4/index.php/ece-sp-34916965",
+     "hod": {
+      "name": "Dr P Srinivasa Rao",
+      "source": "https://cvr.ac.in/home4/index.php/ece-sp-34916965"
+     }
+    },
+    {
+     "name": "EEE",
+     "url": "https://cvr.ac.in/home4/index.php/eee-sp-870859316",
+     "hod": {
+      "name": "Dr. G. Sreelakshmi",
+      "source": "https://cvr.ac.in/home4/index.php/eee-sp-870859316"
+     }
+    },
+    {
+     "name": "EIE",
+     "url": "https://cvr.ac.in/home4/index.php/eie-sp-149378971",
+     "hod": {
+      "name": "Dr. S.Harivardhagini",
+      "source": "https://cvr.ac.in/home4/index.php/eie-sp-149378971"
+     }
+    },
+    {
+     "name": "H&S",
+     "url": "https://cvr.ac.in/home4/index.php/has",
+     "hod": {
+      "name": "Dr. G. Bhikshamaiah",
+      "source": "https://cvr.ac.in/home4/index.php/has"
+     }
+    },
+    {
+     "name": "IT",
+     "url": "https://cvr.ac.in/home4/index.php/itdept",
+     "hod": {
+      "name": "Dr. Bipin Bihari Jayasingh",
+      "source": "https://cvr.ac.in/home4/index.php/itdept"
+     }
+    },
+    {
+     "name": "Mechanical",
+     "url": "https://cvr.ac.in/home4/index.php/mech",
+     "hod": {
+      "name": "Dr. M. Venkata Ramana",
+      "source": "https://mech.cvr.ac.in/?p=1060"
+     }
+    }
+   ]
+  },
+  "Q5068125": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Biotechnology",
+     "hod": {
+      "name": "Dr. Y. Rajasri",
+      "email": "rajasriy_biotech@cbit.ac.in",
+      "source": "https://www.cbit.ac.in/?p=29303"
+     }
+    },
+    {
+     "name": "Civil Engineering",
+     "url": "https://www.cbit.ac.in/academic_post/civil-engineering-hod-message/",
+     "hod": {
+      "name": "Dr. K JAGANNADHA RAO",
+      "email": "hod_civil@cbit.ac.in",
+      "source": "https://www.cbit.ac.in/academic_post/civil-engg-dept-contact-us/"
+     }
+    },
+    {
+     "name": "Computer Science and Engineering",
+     "url": "https://www.cbit.ac.in/academic_post/cse-hod-message/",
+     "hod": {
+      "name": "Dr. S. China Ramu",
+      "email": "hod_cse@cbit.ac.in",
+      "source": "https://www.cbit.ac.in/academic_post/it-dept-contact-us/"
+     }
+    },
+    {
+     "name": "Information Technology",
+     "url": "https://www.cbit.ac.in/academic_post/it-hod-message/",
+     "hod": {
+      "name": "Dr. M. Venugopala Chari",
+      "source": "https://www.cbit.ac.in/academic_post/it-hod-message/"
+     }
+    },
+    {
+     "name": "Electronics and Communication Engineering",
+     "url": "https://www.cbit.ac.in/academic_post/ece-hod-message/",
+     "hod": {
+      "name": "Dr. K. Vasanth",
+      "email": "hod_ece@cbit.ac.in",
+      "source": "https://www.cbit.ac.in/academic_post/ece-dept-contact-us/"
+     }
+    },
+    {
+     "name": "Chemical Engineering",
+     "url": "https://www.cbit.ac.in/academic_post/chemical-engineering-hod-message/",
+     "hod": {
+      "name": "Dr. M. Mukunda Vani",
+      "source": "https://www.cbit.ac.in/academic_post/chemical-engineering-hod-message/"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://www.cbit.ac.in/academic_post/mechanical-dept-contact-us/",
+     "hod": {
+      "email": "hod_mech@cbit.ac.in",
+      "source": "https://www.cbit.ac.in/academic_post/mechanical-dept-contact-us/"
+     }
+    },
+    {
+     "name": "CET (CSE IoT, CS, BCT)",
+     "url": "https://www.cbit.ac.in/academic_post/cse-iot-cs-bct-hod-message/",
+     "hod": {
+      "name": "Dr. Sangeeta Gupta",
+      "source": "https://www.cbit.ac.in/academic_post/cse-iot-cs-bct-hod-message/"
+     }
+    },
+    {
+     "name": "MCA",
+     "url": "https://www.cbit.ac.in/academic_post/mca-hod-message/",
+     "hod": {
+      "name": "Dr. B. Indira",
+      "source": "https://www.cbit.ac.in/academic_post/mca-hod-message/"
+     }
+    },
+    {
+     "name": "English",
+     "url": "https://www.cbit.ac.in/academic_post/department-of-english-hod-message/",
+     "hod": {
+      "name": "Dr. Shagufta Parween",
+      "source": "https://www.cbit.ac.in/academic_post/department-of-english-hod-message/"
+     }
+    },
+    {
+     "name": "Electrical and Electronics Engineering",
+     "url": "https://www.cbit.ac.in/academic_post/eee-dept-contact-us/",
+     "hod": {
+      "email": "hod_eee@cbit.ac.in",
+      "source": "https://www.cbit.ac.in/academic_post/eee-dept-contact-us/"
+     }
+    }
+   ]
+  },
+  "nirf-dayalbagh-educational-institute-uttar-pradesh": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Mechanical Engineering Department",
+     "url": "https://www.dei.ac.in/engineering/index.php/about-department/16-department",
+     "hod": {
+      "name": "Dr. Rahul Caprihan",
+      "source": "https://www.dei.ac.in/engineering/index.php/about-department/16-department"
+     }
+    },
+    {
+     "name": "Civil Engineering Department"
+    },
+    {
+     "name": "Electrical Engineering Department"
+    },
+    {
+     "name": "Department of Footwear Technology",
+     "hod": {
+      "name": "Prof. Devendra Kumar Chaturvedi",
+      "source": "https://www.dei.ac.in/engineering/index.php/about-department/16-department"
+     }
+    }
+   ]
+  },
+  "nirf-dr-dy-patil-institute-technology-maharashtra": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Department of Electronics and Telecommunication",
+     "url": "https://engg.dypvp.edu.in/e-and-tc-hod-messege.aspx",
+     "hod": {
+      "name": "Dr. Mithra Venkatesan",
+      "email": "hodetc.dit@dypvp.edu.in",
+      "source": "https://engg.dypvp.edu.in/e-and-tc-hod-messege.aspx"
+     }
+    },
+    {
+     "name": "Computer Engineering",
+     "url": "https://engg.dypvp.edu.in/computer-engineering.aspx",
+     "hod": {
+      "name": "Dr. Omkaresh Kulkarni",
+      "source": "https://engg.dypvp.edu.in/Comp-Engg-HOD.aspx"
+     }
+    },
+    {
+     "name": "Artificial Intelligence and Data Science",
+     "url": "https://engg.dypvp.edu.in/artificial-intelligence-and-data-science-department.aspx",
+     "hod": {
+      "name": "Dr. Shubhangi Vairagar",
+      "email": "hodainds.engg@dypvp.edu.in",
+      "source": "https://engg.dypvp.edu.in/AI-DS-Message-from-HoD-Desk.aspx"
+     }
+    },
+    {
+     "name": "Automation and Robotics Engineering",
+     "url": "https://engg.dypvp.edu.in/automation-and-robotics-engineering.aspx",
+     "hod": {
+      "name": "Dr. Shikalgar Niyaj",
+      "source": "https://engg.dypvp.edu.in/message-from-hod.aspx"
+     }
+    },
+    {
+     "name": "Civil Engineering",
+     "url": "https://engg.dypvp.edu.in/civil-engineering.aspx",
+     "hod": {
+      "name": "Dr. Ghanasham Sarode",
+      "email": "hodcivil.dit@dypvp.edu.in",
+      "source": "https://engg.dypvp.edu.in/Civil-HoD-messege.aspx"
+     }
+    },
+    {
+     "name": "Electrical Engineering",
+     "url": "https://engg.dypvp.edu.in/electrical-engineering.aspx",
+     "hod": {
+      "name": "Dr. S. D. Chavan",
+      "source": "https://engg.dypvp.edu.in/message-from-hod-desk.aspx"
+     }
+    },
+    {
+     "name": "Electronics and Computer Engineering",
+     "url": "https://engg.dypvp.edu.in/about-electronics-and-computer-engg.aspx",
+     "hod": {
+      "name": "Dr. D. G. Bhalke (Ph.D.)",
+      "source": "https://engg.dypvp.edu.in/HOD-message-electronics-and-computer-engineering.aspx"
+     }
+    },
+    {
+     "name": "Information Technology",
+     "url": "https://engg.dypvp.edu.in/information-technology.aspx",
+     "hod": {
+      "name": "Dr. Shubhangi Suryawanshi",
+      "source": "https://engg.dypvp.edu.in/information-technology-hod-message.aspx"
+     }
+    },
+    {
+     "name": "Instrumentation Engineering",
+     "url": "https://engg.dypvp.edu.in/instrumentation-engineering.aspx",
+     "hod": {
+      "name": "Dr. Prashant Patel",
+      "email": "hodinstru.dit@dypvp.edu.in",
+      "source": "https://engg.dypvp.edu.in/InstrumentationHOD.aspx"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://engg.dypvp.edu.in/mechanical-engineering.aspx",
+     "hod": {
+      "name": "Dr. Nitin P. Sherje",
+      "source": "https://engg.dypvp.edu.in/Mech-Message-from-HOD.aspx"
+     }
+    }
+   ]
+  },
+  "nirf-U-0461": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Chemical Engineering",
+     "hod": {
+      "name": "Dr.Jayachitra.N",
+      "source": "https://drmgrdu.ac.in/administration/academic-heads/"
+     }
+    },
+    {
+     "name": "Civil Engineering",
+     "hod": {
+      "name": "Dr.T.Kavitha",
+      "source": "https://drmgrdu.ac.in/administration/academic-heads/"
+     }
+    },
+    {
+     "name": "Artificial Intelligence",
+     "url": "https://drmgrdu.ac.in/engineering/ai/home",
+     "hod": {
+      "name": "Dr.T.V.Anandhan",
+      "source": "https://drmgrdu.ac.in/administration/academic-heads/"
+     }
+    },
+    {
+     "name": "Data Science",
+     "url": "https://drmgrdu.ac.in/engineering/dsai/home",
+     "hod": {
+      "name": "Dr. Kiruba Devi.T",
+      "source": "https://drmgrdu.ac.in/administration/academic-heads/"
+     }
+    },
+    {
+     "name": "Cyber Security",
+     "hod": {
+      "name": "Dr.Dineshkumar.P",
+      "source": "https://drmgrdu.ac.in/administration/academic-heads/"
+     }
+    },
+    {
+     "name": "Electronics and Communication Engineering (ECE)",
+     "hod": {
+      "name": "Dr.Jayalatsumi. S.",
+      "source": "https://drmgrdu.ac.in/administration/academic-heads/"
+     }
+    },
+    {
+     "name": "Biomedical Engineering (BME)",
+     "url": "https://drmgrdu.ac.in/engineering/bio-medical/home",
+     "hod": {
+      "name": "Dr.Thivya.K.",
+      "source": "https://drmgrdu.ac.in/administration/academic-heads/"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://drmgrdu.ac.in/engineering/mechanical/home",
+     "hod": {
+      "name": "Dr.Manoj Babu.A",
+      "source": "https://drmgrdu.ac.in/administration/academic-heads/"
+     }
+    },
+    {
+     "name": "Biotechnology (BT)",
+     "url": "https://drmgrdu.ac.in/engineering/biotech/home",
+     "hod": {
+      "name": "Dr.Gomathi.K",
+      "source": "https://drmgrdu.ac.in/administration/academic-heads/"
+     }
+    },
+    {
+     "name": "Computer Science and Engineering",
+     "url": "https://drmgrdu.ac.in/engineering/cse/home/",
+     "hod": {
+      "name": "Dr.Geetha. S",
+      "source": "https://drmgrdu.ac.in/administration/academic-heads/"
+     }
+    },
+    {
+     "name": "Electrical and Electronics Engineering (EEE)",
+     "url": "https://drmgrdu.ac.in/engineering/eee/home",
+     "hod": {
+      "name": "Dr.A.Nalini",
+      "source": "https://drmgrdu.ac.in/administration/academic-heads/"
+     }
+    },
+    {
+     "name": "Maths",
+     "hod": {
+      "name": "Dr.Johnson.T.",
+      "source": "https://drmgrdu.ac.in/administration/academic-heads/"
+     }
+    },
+    {
+     "name": "Chemistry",
+     "hod": {
+      "name": "Dr.S.Valliammai",
+      "source": "https://drmgrdu.ac.in/administration/academic-heads/"
+     }
+    },
+    {
+     "name": "Physics",
+     "hod": {
+      "name": "Dr.M.V.L.Kumari",
+      "source": "https://drmgrdu.ac.in/administration/academic-heads/"
+     }
+    }
+   ]
+  },
+  "nirf-gl-bajaj-institute-technology-and-management-uttar-pradesh": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Computer Science and Engineering",
+     "url": "https://www.glbitm.org/dept_overview.aspx?mpgid=37&pgidtrail=37&sdeptid=1&ttype=deptview",
+     "hod": {
+      "name": "Dr. Sansar Singh Chauhan",
+      "source": "https://www.glbitm.org/Uploads/image/Heads-Committee20251.PDF"
+     }
+    },
+    {
+     "name": "Computer Sc. & Engg. (AI)",
+     "url": "https://www.glbitm.org/dept_overview.aspx?mpgid=37&pgidtrail=37&sdeptid=14&ttype=deptview",
+     "hod": {
+      "name": "Dr. Sanjeev Kumar Pippal",
+      "source": "https://www.glbitm.org/Uploads/image/Heads-Committee20251.PDF"
+     }
+    },
+    {
+     "name": "Computer Sc. & Engg. (AIML)",
+     "url": "https://www.glbitm.org/dept_overview.aspx?mpgid=37&pgidtrail=37&sdeptid=15&ttype=deptview",
+     "hod": {
+      "name": "Dr. Santosh Srivastava",
+      "source": "https://www.glbitm.org/Uploads/image/Heads-Committee20251.PDF"
+     }
+    },
+    {
+     "name": "Computer Sc. & Engg. (Data Science)",
+     "url": "https://www.glbitm.org/dept_overview.aspx?mpgid=37&pgidtrail=37&sdeptid=17&ttype=deptview",
+     "hod": {
+      "name": "Dr. Mayank Singh",
+      "source": "https://www.glbitm.org/Uploads/image/Heads-Committee20251.PDF"
+     }
+    },
+    {
+     "name": "Computer Sc. & Information Technology",
+     "url": "https://www.glbitm.org/dept_overview.aspx?mpgid=37&pgidtrail=37&sdeptid=7&ttype=deptview",
+     "hod": {
+      "name": "Dr. Prem Chand Vashist",
+      "source": "https://www.glbitm.org/Uploads/image/Heads-Committee20251.PDF"
+     }
+    },
+    {
+     "name": "Electrical and Computer Engineering",
+     "url": "https://www.glbitm.org/dept_overview.aspx?mpgid=37&pgidtrail=37&sdeptid=8&ttype=deptview",
+     "hod": {
+      "name": "Dr. Mohit Bansal",
+      "source": "https://www.glbitm.org/Uploads/image/Heads-Committee20251.PDF"
+     }
+    },
+    {
+     "name": "Electronics and Communication Engineering",
+     "url": "https://www.glbitm.org/dept_overview.aspx?mpgid=37&pgidtrail=37&sdeptid=2&ttype=deptview",
+     "hod": {
+      "name": "Dr. Satyendra Sharma",
+      "source": "https://www.glbitm.org/Uploads/image/Heads-Committee20251.PDF"
+     }
+    },
+    {
+     "name": "Mechanical Engineering Department",
+     "url": "https://www.glbitm.org/dept_overview.aspx?mpgid=37&pgidtrail=37&sdeptid=5&ttype=deptview",
+     "hod": {
+      "name": "Dr. V.R. Mishra",
+      "source": "https://www.glbitm.org/Uploads/image/Heads-Committee20251.PDF"
+     }
+    },
+    {
+     "name": "Applied Science and Humanities",
+     "url": "https://www.glbitm.org/dept_overview.aspx?mpgid=37&pgidtrail=37&sdeptid=13&ttype=deptview",
+     "hod": {
+      "name": "Dr. R.K. Mishra",
+      "source": "https://www.glbitm.org/Uploads/image/Heads-Committee20251.PDF"
+     }
+    },
+    {
+     "name": "Master of Business Administration",
+     "url": "https://www.glbitm.org/dept_overview.aspx?mpgid=37&pgidtrail=37&sdeptid=11&ttype=deptview",
+     "hod": {
+      "name": "Dr. Vikas Tripathi",
+      "source": "https://www.glbitm.org/Uploads/image/Heads-Committee20251.PDF"
+     }
+    },
+    {
+     "name": "Master of Computer Applications",
+     "url": "https://www.glbitm.org/dept_overview.aspx?mpgid=37&pgidtrail=37&sdeptid=12&ttype=deptview",
+     "hod": {
+      "name": "Dr. Madhu Gaur",
+      "source": "https://www.glbitm.org/Uploads/image/Heads-Committee20251.PDF"
+     }
+    },
+    {
+     "name": "Information Technology",
+     "url": "https://www.glbitm.org/courses-and-admission/under-graduate-btech/information-technology/about-department"
+    }
+   ]
+  },
+  "Q16979726": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Department of Electronics & Communication",
+     "url": "https://www.gla.ac.in/department/department-of-electronics-communication",
+     "hod": {
+      "name": "Prof. Vinay Kumar Deolia",
+      "source": "https://www.gla.ac.in/department/department-of-electronics-communication"
+     }
+    },
+    {
+     "name": "Department of Computer Engineering & Applications",
+     "url": "https://www.gla.ac.in/department/department-of-computer-engineering-applications",
+     "hod": {
+      "name": "Prof. Sandeep Rathor",
+      "source": "https://www.gla.ac.in/department/department-of-computer-engineering-applications"
+     }
+    },
+    {
+     "name": "Department of Electrical Engineering",
+     "url": "https://www.gla.ac.in/department/department-of-electrical-engineering",
+     "hod": {
+      "name": "Prof. Vinay Kumar Deolia",
+      "source": "https://gla.ac.in/academics/department-of-electrical-engineering"
+     }
+    },
+    {
+     "name": "Department of Mechanical Engineering",
+     "url": "https://www.gla.ac.in/department/department-of-mechanical-engineering",
+     "hod": {
+      "name": "Prof. (Dr.) Piyush Singhal",
+      "source": "https://www.gla.ac.in/department/department-of-mechanical-engineering"
+     }
+    },
+    {
+     "name": "Department of Civil Engineering",
+     "url": "https://www.gla.ac.in/department/department-of-civil-engineering",
+     "hod": {
+      "name": "Prof. (Dr.) Atul Kant Piyoosh",
+      "source": "https://www.gla.ac.in/department/department-of-civil-engineering"
+     }
+    }
+   ]
+  },
+  "nirf-goka-raju-ranga-raju-institute-engineering-and-technology-telangana": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "EEE",
+     "hod": {
+      "name": "Dr. P Srividya Devi",
+      "source": "https://griet.ac.in/administration/hods"
+     }
+    },
+    {
+     "name": "ME",
+     "hod": {
+      "name": "Dr B Ch Nookaraju",
+      "source": "https://griet.ac.in/administration/hods"
+     }
+    },
+    {
+     "name": "ECE",
+     "hod": {
+      "name": "Dr. K Jamal",
+      "source": "https://griet.ac.in/administration/hods"
+     }
+    },
+    {
+     "name": "CSE",
+     "hod": {
+      "name": "Dr. B Sankara Babu",
+      "source": "https://griet.ac.in/administration/hods"
+     }
+    },
+    {
+     "name": "IT & CSIT",
+     "hod": {
+      "name": "Dr. Y Jeevan Nagendra Kumar",
+      "source": "https://griet.ac.in/administration/hods"
+     }
+    },
+    {
+     "name": "CE",
+     "hod": {
+      "name": "Dr. T Srinivas",
+      "source": "https://griet.ac.in/administration/hods"
+     }
+    },
+    {
+     "name": "BSH",
+     "hod": {
+      "name": "Dr G Patrick",
+      "source": "https://griet.ac.in/administration/hods"
+     }
+    },
+    {
+     "name": "AI&ML, DS, CSBS and AI",
+     "hod": {
+      "name": "Dr. G. Karuna",
+      "source": "https://griet.ac.in/administration/hods"
+     }
+    },
+    {
+     "name": "CSE-DS/CSBS",
+     "hod": {
+      "name": "Dr. S Govinda Rao",
+      "source": "https://griet.ac.in/administration/hods"
+     }
+    }
+   ]
+  },
+  "nirf-U-0085": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Department of Chemical Engineering",
+     "url": "https://ggu.ac.in/department/chemengg",
+     "hod": {
+      "name": "Dr. Amit Jain",
+      "email": "amitjain.raja@gmail.com",
+      "source": "https://ggu.ac.in/department/chemengg/"
+     }
+    },
+    {
+     "name": "Department of Civil Engineering",
+     "url": "https://ggu.ac.in/department/civil",
+     "hod": {
+      "name": "Prof. M. Chakradhara Rao",
+      "email": "headcivilengg.ggu@gmail.com",
+      "source": "https://ggu.ac.in/department/civil/"
+     }
+    },
+    {
+     "name": "Department of Computer Science & Engineering",
+     "url": "https://ggu.ac.in/department/cse",
+     "hod": {
+      "name": "Prof. Manjunathswamy B. E.",
+      "email": "manjube2412@gmail.com",
+      "source": "https://ggu.ac.in/department/cse/"
+     }
+    },
+    {
+     "name": "Department of Electronics and Communication Engineering",
+     "url": "https://ggu.ac.in/department/ece",
+     "hod": {
+      "name": "Dr. Sudakar Singh Chauhan",
+      "email": "hodeceggv@gmail.com",
+      "source": "https://ggu.ac.in/department/ece/"
+     }
+    },
+    {
+     "name": "Department of Industrial & Production Engineering",
+     "url": "https://ggu.ac.in/department/ipe",
+     "hod": {
+      "name": "Mr. C. P. Dewangan",
+      "email": "cpdewangan@yahoo.com",
+      "source": "https://ggu.ac.in/department/ipe/"
+     }
+    },
+    {
+     "name": "Department of Information Technology",
+     "url": "https://www.ggu.ac.in/department/it",
+     "hod": {
+      "name": "Prof. Manoj Kumar",
+      "email": "choubey.manoj@gmail.com",
+      "source": "https://www.ggu.ac.in/department/it/"
+     }
+    },
+    {
+     "name": "Department of Mechanical Engineering",
+     "url": "https://ggu.ac.in/department/mechanical",
+     "hod": {
+      "name": "Prof. S.P.Anbuudayasankar",
+      "email": "sp.anbu@ggu.ac.in",
+      "source": "https://ggu.ac.in/department/mechanical/"
+     }
+    }
+   ]
+  },
+  "Q6020615": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Computer Science and Engineering",
+     "url": "https://www.iiitdm.ac.in/administration/department-heads/computer-science",
+     "hod": {
+      "name": "Dr. Shak Noor Mahammad",
+      "email": "hod-cse@iiitdm.ac.in",
+      "source": "https://www.iiitdm.ac.in/administration/department-heads/computer-science"
+     }
+    },
+    {
+     "name": "Electronics and Communication Engineering",
+     "url": "https://www.iiitdm.ac.in/administration/department-heads/electronics-and-communication",
+     "hod": {
+      "name": "Dr Premkumar K.",
+      "email": "hod-ece@iiitdm.ac.in",
+      "source": "https://www.iiitdm.ac.in/administration/department-heads/electronics-and-communication"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://iiitdm.ac.in/administration/department-heads/mechanical",
+     "hod": {
+      "name": "Dr. Pandithevan P",
+      "email": "hod-me@iiitdm.ac.in",
+      "source": "https://iiitdm.ac.in/administration/department-heads/mechanical"
+     }
+    },
+    {
+     "name": "Sciences and Humanities",
+     "url": "https://www.iiitdm.ac.in/administration/department-heads/sciences-and-humanities",
+     "hod": {
+      "name": "Dr. Manjusha Battabyal",
+      "email": "hod-sh@iiitdm.ac.in",
+      "source": "https://www.iiitdm.ac.in/administration/department-heads/sciences-and-humanities"
+     }
+    },
+    {
+     "name": "School Of Interdisciplinary Design and Innovation",
+     "url": "https://www.iiitdm.ac.in/administration/department-heads/sidi",
+     "hod": {
+      "name": "Dr. Jayachandra Bingi",
+      "email": "hos-sidi@iiitdm.ac.in",
+      "source": "https://www.iiitdm.ac.in/administration/department-heads/sidi"
+     }
+    }
+   ]
+  },
+  "Q29025147": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Computer Science and Engineering (CSE) Division-I",
+     "hod": {
+      "name": "Dr. M Lakshmi Prasad",
+      "email": "m.lakshmiprasad@iare.ac.in",
+      "source": "https://www.iare.ac.in/?q=Phone-Directory"
+     }
+    },
+    {
+     "name": "Computer Science and Engineering (CSE) Division-II",
+     "hod": {
+      "name": "Dr. K Laxminarayanamma",
+      "email": "k.laxminarayanamma@iare.ac.in",
+      "source": "https://www.iare.ac.in/?q=Phone-Directory"
+     }
+    },
+    {
+     "name": "Computer Science and Engineering (CSE) Division-III",
+     "hod": {
+      "name": "Dr. G Mary Swarna Latha",
+      "email": "g.maryswarnalatha@iare.ac.in",
+      "source": "https://www.iare.ac.in/?q=Phone-Directory"
+     }
+    },
+    {
+     "name": "Artificial Intelligence and Machine Learning (CSE) Division-I",
+     "hod": {
+      "name": "Dr. P Naga Lakshmi Devi",
+      "email": "hod-aiml@iare.ac.in",
+      "source": "https://www.iare.ac.in/?q=Phone-Directory"
+     }
+    },
+    {
+     "name": "Artificial Intelligence and Machine Learning (CSE) Division-II",
+     "hod": {
+      "name": "Ms. Bidyutlata Sahoo",
+      "email": "hod-aiml@iare.ac.in",
+      "source": "https://www.iare.ac.in/?q=Phone-Directory"
+     }
+    },
+    {
+     "name": "CSE (Data Science)",
+     "hod": {
+      "name": "Dr. Sajja Suneel",
+      "email": "hod-cseds@iare.ac.in",
+      "source": "https://www.iare.ac.in/?q=Phone-Directory"
+     }
+    },
+    {
+     "name": "Information Technology",
+     "hod": {
+      "name": "Dr. N Rajashekar",
+      "email": "hod-it@iare.ac.in",
+      "source": "https://www.iare.ac.in/?q=Phone-Directory"
+     }
+    },
+    {
+     "name": "Electronics & Communication Engineering",
+     "url": "https://www.iare.ac.in/?q=pages%2Fece-contact-us",
+     "hod": {
+      "name": "Dr. Sreelakshmi Doma",
+      "email": "hod-ece@iare.ac.in",
+      "source": "https://www.iare.ac.in/?q=Phone-Directory"
+     }
+    },
+    {
+     "name": "Aeronautical Engineering",
+     "url": "https://www.iare.ac.in/?q=AERO-Contact-Us",
+     "hod": {
+      "name": "Dr. Ch Sandeep",
+      "email": "hod-ae@iare.ac.in",
+      "source": "https://www.iare.ac.in/?q=Phone-Directory"
+     }
+    },
+    {
+     "name": "Electrical & Electronics Engineering",
+     "url": "https://www.iare.ac.in/?q=pages%2Feee-contact-hod",
+     "hod": {
+      "name": "Dr. A Sathish Kumar",
+      "email": "hod-eee@iare.ac.in",
+      "source": "https://www.iare.ac.in/?q=Phone-Directory"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://www.iare.ac.in/?q=pages%2Fmechanical-contact-us",
+     "hod": {
+      "name": "Dr. C Labesh Kumar",
+      "email": "hod-me@iare.ac.in",
+      "source": "https://www.iare.ac.in/?q=Phone-Directory"
+     }
+    },
+    {
+     "name": "Civil Engineering",
+     "url": "https://www.iare.ac.in/?q=pages%2Fcivil-contact-hod",
+     "hod": {
+      "name": "Dr. N Sri Ramya",
+      "email": "hod-ce@iare.ac.in",
+      "source": "https://www.iare.ac.in/?q=Phone-Directory"
+     }
+    },
+    {
+     "name": "Master of Business Administration",
+     "hod": {
+      "name": "Dr. Vara Lakshmi Thavva",
+      "email": "hod-mba@iare.ac.in",
+      "source": "https://www.iare.ac.in/?q=Phone-Directory"
+     }
+    },
+    {
+     "name": "Department of Mathematics",
+     "hod": {
+      "name": "Dr. P Srilatha",
+      "email": "p.srilatha@iare.ac.in",
+      "source": "https://www.iare.ac.in/?q=Phone-Directory"
+     }
+    },
+    {
+     "name": "Department of Physics",
+     "hod": {
+      "name": "Ms. Singavarapu Sujani",
+      "email": "s.sujani@iare.ac.in",
+      "source": "https://www.iare.ac.in/?q=Phone-Directory"
+     }
+    },
+    {
+     "name": "Department of Chemistry",
+     "hod": {
+      "name": "Dr. VNSR Venkateswara Rao",
+      "email": "vnsr.venkateswararao@iare.ac.in",
+      "source": "https://www.iare.ac.in/?q=Phone-Directory"
+     }
+    },
+    {
+     "name": "Department of English",
+     "hod": {
+      "name": "Ms. G Indrani",
+      "email": "g.indrani@iare.ac.in",
+      "source": "https://www.iare.ac.in/?q=Phone-Directory"
+     }
+    }
+   ]
+  },
+  "Q6040275": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Information Technology",
+     "url": "https://it.iem.edu.in/",
+     "hod": {
+      "name": "Prof. Dr. Moutushi Singh, PhD",
+      "email": "moutushi.singh@iem.edu.in",
+      "source": "https://it.iem.edu.in/"
+     }
+    },
+    {
+     "name": "Electrical Engineering",
+     "url": "https://ee.iem.edu.in/",
+     "hod": {
+      "name": "Prof. Dr. Subhajit Kar",
+      "email": "subhajit.kar@iem.edu.in",
+      "source": "https://ee.iem.edu.in/"
+     }
+    },
+    {
+     "name": "Electronics & Communication Engineering",
+     "url": "https://ece.iem.edu.in/",
+     "hod": {
+      "name": "Prof. (Dr.) Malay Gangopadhyaya",
+      "source": "https://ece.iem.edu.in/"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://me.iem.edu.in/",
+     "hod": {
+      "name": "Prof. Dr. Dwaipayan De",
+      "source": "https://me.iem.edu.in/"
+     }
+    },
+    {
+     "name": "Computer Science & Engineering",
+     "url": "https://cse.iem.edu.in/"
+    },
+    {
+     "name": "AIML",
+     "url": "https://aiml.iem.edu.in/"
+    }
+   ]
+  },
+  "Q6042679": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Bio-Engineering",
+     "url": "https://iul.ac.in/BE/Overview.aspx",
+     "hod": {
+      "name": "Prof. Alvina Farooqui",
+      "email": "headbiong@iul.ac.in",
+      "source": "https://iul.ac.in/BE/Overview.aspx"
+     }
+    },
+    {
+     "name": "Civil Engineering",
+     "url": "https://iul.ac.in/CE/Overview.aspx",
+     "hod": {
+      "name": "Prof. Syed Aqeel Ahmad",
+      "email": "headcivil@iul.ac.in",
+      "source": "https://iul.ac.in/CE/Overview.aspx"
+     }
+    },
+    {
+     "name": "Computer Science & Engineering",
+     "url": "https://www.iul.ac.in/cs/Overview.aspx",
+     "hod": {
+      "name": "Dr. Shish Ahmad",
+      "email": "headcs@iul.ac.in",
+      "source": "https://www.iul.ac.in/cs/Overview.aspx"
+     }
+    },
+    {
+     "name": "Computer Application",
+     "url": "https://iul.ac.in/CA/Overview.aspx",
+     "hod": {
+      "email": "headca@iul.ac.in",
+      "source": "https://iul.ac.in/CA/Overview.aspx"
+     }
+    },
+    {
+     "name": "Electrical Engineering",
+     "url": "https://iul.ac.in/EE/Overview.aspx",
+     "hod": {
+      "name": "Dr. Mohammad Atif Siddiqui",
+      "email": "headee@iul.ac.in",
+      "source": "https://iul.ac.in/EE/Overview.aspx"
+     }
+    },
+    {
+     "name": "Electronics & Communication Engineering",
+     "url": "https://iul.ac.in/EC/Overview.aspx",
+     "hod": {
+      "email": "headec@iul.ac.in",
+      "source": "https://iul.ac.in/EC/Overview.aspx"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://iul.ac.in/ME/Overview.aspx",
+     "hod": {
+      "name": "Dr. Prem Kumar Bharti",
+      "email": "headmech@iul.ac.in",
+      "source": "https://iul.ac.in/ME/Overview.aspx"
+     }
+    }
+   ]
+  },
+  "nirf-islamic-university-science-and-technology-pulwama-jammu-and-kashmir": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Department of Civil Engineering",
+     "url": "https://www.iust.ac.in/centre-default?deptcode=Skwp70eqillS8FeY2AJmJw=="
+    },
+    {
+     "name": "Department of Computer Science",
+     "url": "https://www.iust.ac.in/centre-default?deptcode=dQgVWgo+kQSFQBQhWU66Yw=="
+    },
+    {
+     "name": "Department of Computer Science and Engineering",
+     "url": "https://www.iust.ac.in/centre-default?deptcode=RLvfilORDuQ+DiHOfyrnDQ=="
+    },
+    {
+     "name": "Department of Electronics and Communication Engineering",
+     "url": "https://www.iust.ac.in/centre-default?deptcode=tuqqE1ZhBXxtak+1eYhjEA=="
+    },
+    {
+     "name": "Department of Electrical Engineering",
+     "url": "https://www.iust.ac.in/centre-default?deptcode=CDYhSB6Bbw165/cvW3qCxw=="
+    },
+    {
+     "name": "Department of Mechanical Engineering",
+     "url": "https://www.iust.ac.in/centre-default?deptcode=2kuWb6Hgl0BXdiPB1nJgNw=="
+    },
+    {
+     "name": "Department of Chemistry",
+     "url": "https://www.iust.ac.in/centre-default?deptcode=/Wg/wiUvkM2AtcbBoOmylw=="
+    },
+    {
+     "name": "Department of Mathematical Sciences",
+     "url": "https://www.iust.ac.in/centre-default?deptcode=p2dlxpBJ1UXPZ7XWccq0Xg=="
+    },
+    {
+     "name": "Department of Physics",
+     "url": "https://www.iust.ac.in/centre-default?deptcode=GZ8MximmCglNBoniBdc9Fw=="
+    }
+   ]
+  },
+  "Q8045956": {
+   "checkedAt": "2026-12-13",
+   "headTitle": "Chairperson",
+   "departments": [
+    {
+     "name": "Computer Science and Engineering",
+     "url": "https://www.jcboseust.ac.in/teacher_profile?id=6",
+     "hod": {
+      "name": "Dr. Ashutosh Dixit",
+      "email": "dixit.ashutosh@jcboseust.ac.in",
+      "source": "https://www.jcboseust.ac.in/teacher_profile?id=6"
+     }
+    },
+    {
+     "name": "Computer Science and Applications",
+     "url": "https://www.jcboseust.ac.in/teacher_profile?id=42",
+     "hod": {
+      "name": "Dr. Shilpa Sethi",
+      "email": "munjal_shilpa@jcboseust.ac.in",
+      "source": "https://www.jcboseust.ac.in/teacher_profile?id=42"
+     }
+    },
+    {
+     "name": "Electrical Engineering",
+     "url": "https://www.jcboseust.ac.in/teacher_profile?id=65",
+     "hod": {
+      "name": "Dr. Rajesh Kumar Ahuja",
+      "email": "rajeshahuja@jcboseust.ac.in",
+      "source": "https://www.jcboseust.ac.in/teacher_profile?id=65"
+     }
+    },
+    {
+     "name": "Electronics Engineering",
+     "url": "https://www.jcboseust.ac.in/teacher_profile?id=88",
+     "hod": {
+      "name": "Dr. Munish Vashishath",
+      "email": "munishvashishath@jcboseust.ac.in",
+      "source": "https://www.jcboseust.ac.in/teacher_profile?id=88"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://www.jcboseust.ac.in/teacher_profile?id=139",
+     "hod": {
+      "name": "Dr. Hari Om",
+      "email": "hariom@jcboseust.ac.in",
+      "source": "https://www.jcboseust.ac.in/teacher_profile?id=139"
+     }
+    },
+    {
+     "name": "Management Studies",
+     "url": "https://www.jcboseust.ac.in/teacher_profile?id=51",
+     "hod": {
+      "name": "Dr. Rajiv Sindhwani",
+      "email": "rajiv_sindwani@jcboseust.ac.in",
+      "source": "https://www.jcboseust.ac.in/teacher_profile?id=51"
+     }
+    },
+    {
+     "name": "Environmental Sciences",
+     "url": "https://www.jcboseust.ac.in/teacher_profile?id=162",
+     "hod": {
+      "name": "Dr. Renuka Gupta",
+      "email": "renukagupta@jcboseust.ac.in",
+      "source": "https://www.jcboseust.ac.in/teacher_profile?id=162"
+     }
+    },
+    {
+     "name": "Civil Engineering",
+     "url": "https://www.jcboseust.ac.in/teacher_profile?id=162",
+     "hod": {
+      "name": "Dr. Renuka Gupta",
+      "email": "renukagupta@jcboseust.ac.in",
+      "source": "https://www.jcboseust.ac.in/teacher_profile?id=162"
+     }
+    },
+    {
+     "name": "Physics",
+     "url": "https://www.jcboseust.ac.in/teacher_profile?id=121",
+     "hod": {
+      "name": "Prof. Sonia",
+      "email": "soniabansal@jcboseust.ac.in",
+      "source": "https://www.jcboseust.ac.in/teacher_profile?id=121"
+     }
+    },
+    {
+     "name": "Chemistry",
+     "url": "https://www.jcboseust.ac.in/teacher_profile?id=31",
+     "hod": {
+      "name": "Dr. Ravi Kumar",
+      "email": "ravi.dhamija@jcboseust.ac.in",
+      "source": "https://www.jcboseust.ac.in/teacher_profile?id=31"
+     }
+    },
+    {
+     "name": "Mathematics",
+     "url": "https://www.jcboseust.ac.in/teacher_profile?id=75",
+     "hod": {
+      "name": "Prof. Neetu Gupta",
+      "email": "neetuymca@jcboseust.ac.in",
+      "source": "https://www.jcboseust.ac.in/teacher_profile?id=75"
+     }
+    },
+    {
+     "name": "Centre for Energy Studies",
+     "url": "https://www.jcboseust.ac.in/teacher_profile?id=90",
+     "hod": {
+      "name": "Dr. Neelam Turk",
+      "email": "neelamturk@jcboseust.ac.in",
+      "source": "https://www.jcboseust.ac.in/teacher_profile?id=90"
+     }
+    },
+    {
+     "name": "Communication & Media Technology"
+    },
+    {
+     "name": "Life Sciences"
+    }
+   ]
+  },
+  "nirf-jspm-s-rajarshi-shahu-college-engineering-maharashtra": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Civil Engineering",
+     "url": "https://www.jspmrscoe.edu.in/civil-engineering/contact-us",
+     "hod": {
+      "name": "Dr. J.R. Dhanuskar",
+      "email": "hod_civil@jspmrscoe.edu.in",
+      "source": "https://www.jspmrscoe.edu.in/civil-engineering/contact-us"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://www.jspmrscoe.edu.in/mechanical-engineering",
+     "hod": {
+      "name": "Dr. S N Khan",
+      "email": "hod_mech@jspmrscoe.edu.in",
+      "source": "https://www.jspmrscoe.edu.in/mechanical-engineering/contact-us"
+     }
+    },
+    {
+     "name": "Computer Engineering",
+     "url": "https://www.jspmrscoe.edu.in/ComputerEngineering",
+     "hod": {
+      "name": "Dr. Seema V. Kedar",
+      "email": "hod_comp@jspmrscoe.edu.in",
+      "source": "https://www.jspmrscoe.edu.in/ComputerEngineering/contact-us"
+     }
+    },
+    {
+     "name": "Electronics & Telecommunication Engineering",
+     "url": "https://www.jspmrscoe.edu.in/eandtc-engineering",
+     "hod": {
+      "name": "Dr.S.C.Wagaj",
+      "email": "scwagaj@gmail.com",
+      "source": "https://www.jspmrscoe.edu.in/eandtc-engineering/contact-us"
+     }
+    },
+    {
+     "name": "Information Technology",
+     "url": "https://www.jspmrscoe.edu.in/information-technology",
+     "hod": {
+      "name": "Dr. Nihar M. Ranjan",
+      "email": "hod_it@jspmrscoe.edu.in",
+      "source": "https://www.jspmrscoe.edu.in/information-technology/contact-us"
+     }
+    },
+    {
+     "name": "Electrical Engineering",
+     "url": "https://www.jspmrscoe.edu.in/electrical-engineering",
+     "hod": {
+      "name": "Dr. S. L. Chavan",
+      "email": "hod_elec@jspmrscoe.edu.in",
+      "source": "https://www.jspmrscoe.edu.in/electrical-engineering/contact-us"
+     }
+    },
+    {
+     "name": "Automation & Robotics",
+     "url": "https://www.jspmrscoe.edu.in/automation-and-robotics",
+     "hod": {
+      "name": "Dr. Avinash .M. Badadhe",
+      "email": "hod_ar@jspmrscoe.edu.in",
+      "source": "https://www.jspmrscoe.edu.in/automation-and-robotics/contact-us"
+     }
+    },
+    {
+     "name": "Computer Science & Business Systems",
+     "url": "https://www.jspmrscoe.edu.in/computerscience-and-businesssystems"
+    },
+    {
+     "name": "Engineering Science and Humanities",
+     "url": "https://www.jspmrscoe.edu.in/engineeringsciences-and-humanities"
+    },
+    {
+     "name": "MBA",
+     "url": "https://www.jspmrscoe.edu.in/mba"
+    },
+    {
+     "name": "MCA & BCA",
+     "url": "https://www.jspmrscoe.edu.in/dca"
+    }
+   ]
+  },
+  "nirf-C-46111": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Electronics & Communication Engineering",
+     "url": "https://www.kiet.edu/home/department_wise_detail/MQ==/hod",
+     "hod": {
+      "name": "Dr. Vibhav Kumar Sachan",
+      "email": "vibhav.sachan@kiet.edu",
+      "source": "https://www.kiet.edu/home/department_wise_detail/MQ==/hod"
+     }
+    },
+    {
+     "name": "Information Technology",
+     "hod": {
+      "email": "ak.pandey@kiet.edu",
+      "source": "https://www.kiet.edu/important-functionaries"
+     }
+    },
+    {
+     "name": "Civil Engineering",
+     "hod": {
+      "email": "shailendra.tiwary@kiet.edu",
+      "source": "https://www.kiet.edu/important-functionaries"
+     }
+    },
+    {
+     "name": "CSE (AI&ML) and CSE (AI)",
+     "hod": {
+      "email": "rekha.kashyap@kiet.edu",
+      "source": "https://www.kiet.edu/important-functionaries"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "hod": {
+      "email": "ashish.karnwal@kiet.edu",
+      "source": "https://www.kiet.edu/important-functionaries"
+     }
+    },
+    {
+     "name": "MBA",
+     "hod": {
+      "email": "binkey.srivastava@kiet.edu",
+      "source": "https://www.kiet.edu/important-functionaries"
+     }
+    },
+    {
+     "name": "Humanities & Social Science",
+     "hod": {
+      "email": "komal.mehrotra@kiet.edu",
+      "source": "https://www.kiet.edu/important-functionaries"
+     }
+    },
+    {
+     "name": "Applied Sciences & Humanities",
+     "url": "https://kiet.edu/home/department_wise_detail/OA==/hod",
+     "hod": {
+      "name": "Dr. Chandra Mohan Batra",
+      "email": "cm.batra@kiet.edu",
+      "source": "https://www.kiet.edu/important-functionaries"
+     }
+    },
+    {
+     "name": "Electrical & Electronics Engineering",
+     "url": "https://www.kiet.edu/home/department_wise_detail/NA==/hod",
+     "hod": {
+      "name": "DR. NEERAJ KUMAR GUPTA",
+      "source": "https://www.kiet.edu/home/department_wise_detail/NA==/hod"
+     }
+    },
+    {
+     "name": "Electrical and Computer Engineering (ELCE)",
+     "url": "https://www.kiet.edu/home/department_wise_detail/MjU=/hod",
+     "hod": {
+      "name": "Prof. (Dr) Neeraj Kumar Gupta",
+      "source": "https://www.kiet.edu/home/department_wise_detail/MjU=/hod"
+     }
+    },
+    {
+     "name": "Computer Applications",
+     "url": "https://www.kiet.edu/home/department_wise_detail/OQ==/hod",
+     "hod": {
+      "name": "Dr. Sachin Malhotra",
+      "source": "https://www.kiet.edu/home/department_wise_detail/OQ==/hod"
+     }
+    }
+   ]
+  },
+  "Q22080478": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "School of Computer Science and Engineering",
+     "url": "https://www.kletech.ac.in/hubballi/department.aspx?deptid=28",
+     "hod": {
+      "name": "Dr. Vijayalakshmi M",
+      "source": "https://www.kletech.ac.in/hubballi/academic/schools-departemts/socse"
+     }
+    },
+    {
+     "name": "School of Mechanical Engineering",
+     "url": "https://www.kletech.ac.in/hubballi/department.aspx?deptid=4",
+     "hod": {
+      "name": "Dr. G.U.Raju",
+      "source": "https://www.kletech.ac.in/hubballi/department.aspx?deptid=4"
+     }
+    },
+    {
+     "name": "School of Civil Engineering",
+     "url": "https://www.kletech.ac.in/hubballi/department.aspx?deptid=1",
+     "hod": {
+      "name": "Dr. M.R. Patil",
+      "source": "https://www.kletech.ac.in/about/board-of-governors/council/academic-council"
+     }
+    },
+    {
+     "name": "School of Electronics & Communication Engineering",
+     "url": "https://www.kletech.ac.in/hubballi/department.aspx?deptid=30",
+     "hod": {
+      "name": "Dr. Suneeta Budihal",
+      "source": "https://www.kletech.ac.in/about/board-of-governors/council/academic-council"
+     }
+    },
+    {
+     "name": "Department of Electrical and Electronics Engineering",
+     "url": "https://www.kletech.ac.in/hubballi/department.aspx?deptid=8",
+     "hod": {
+      "name": "Dr. Saroja Siddamal",
+      "source": "https://www.kletech.ac.in/about/board-of-governors/council/academic-council"
+     }
+    },
+    {
+     "name": "Department of Automation & Robotics",
+     "url": "https://www.kletech.ac.in/hubballi/department.aspx?deptid=10",
+     "hod": {
+      "name": "Dr. Vinayak Kulkarni",
+      "source": "https://www.kletech.ac.in/about/board-of-governors/council/academic-council"
+     }
+    },
+    {
+     "name": "Department of Biotechnology",
+     "url": "https://www.kletech.ac.in/hubballi/department.aspx?deptid=11",
+     "hod": {
+      "name": "Dr. B.S. Hungund",
+      "source": "https://www.kletech.ac.in/about/board-of-governors/council/academic-council"
+     }
+    },
+    {
+     "name": "School of Architecture",
+     "url": "https://www.kletech.ac.in/hubballi/department.aspx?deptid=7",
+     "hod": {
+      "name": "Prof. Vinaya Hiremath",
+      "source": "https://www.kletech.ac.in/about/board-of-governors/council/academic-council"
+     }
+    },
+    {
+     "name": "Department of Computer Application",
+     "url": "https://www.kletech.ac.in/hubballi/department.aspx?deptid=20",
+     "hod": {
+      "name": "Prof. P. R. Patil",
+      "source": "https://www.kletech.ac.in/about/board-of-governors/council/academic-council"
+     }
+    },
+    {
+     "name": "CSE Artificial Intelligence",
+     "hod": {
+      "name": "Dr. Narayan D.G",
+      "source": "https://www.kletech.ac.in/about/board-of-governors/council/academic-council"
+     }
+    },
+    {
+     "name": "Electronics Engineering VLSI Design & Technology",
+     "hod": {
+      "name": "Dr. Sujatha Kotabagi",
+      "source": "https://www.kletech.ac.in/about/board-of-governors/council/academic-council"
+     }
+    },
+    {
+     "name": "School of Management Studies and Research",
+     "url": "https://www.kletech.ac.in/hubballi/department.aspx?deptid=31"
+    },
+    {
+     "name": "Department of Commerce",
+     "url": "https://www.kletech.ac.in/hubballi/department.aspx?deptid=32"
+    }
+   ]
+  },
+  "Q6443532": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Mechatronics Engineering",
+     "url": "https://kct.ac.in/?p=231",
+     "hod": {
+      "name": "Dr. M. Saravana Mohan",
+      "email": "hod.mce@kct.ac.in",
+      "source": "https://kct.ac.in/?p=231"
+     }
+    },
+    {
+     "name": "Information Technology",
+     "url": "https://kct.ac.in/?p=227",
+     "hod": {
+      "name": "Dr. P. Shenbagam",
+      "email": "hod.it@kct.ac.in",
+      "source": "https://kct.ac.in/?p=227"
+     }
+    },
+    {
+     "name": "Computer Science and Engineering",
+     "url": "https://kct.ac.in/?p=216",
+     "hod": {
+      "name": "Dr. E A. Vimal",
+      "email": "hod.cse@kct.ac.in",
+      "source": "https://kct.ac.in/?p=216"
+     }
+    },
+    {
+     "name": "Electronics and Communication Engineering",
+     "url": "https://kct.ac.in/programmes/electronics-and-communication-engineering/",
+     "hod": {
+      "name": "Dr. M. Bharathi",
+      "email": "hod.ece@kct.ac.in",
+      "source": "https://kct.ac.in/programmes/electronics-and-communication-engineering/"
+     }
+    },
+    {
+     "name": "Electrical and Electronics Engineering",
+     "url": "https://kct.ac.in/programmes/electrical-and-electronics-engineering/",
+     "hod": {
+      "name": "Dr. P. Thirumoorthi",
+      "email": "hod.eee@kct.ac.in",
+      "source": "https://kct.ac.in/programmes/electrical-and-electronics-engineering/"
+     }
+    },
+    {
+     "name": "Civil Engineering (M.E. Construction Management)",
+     "url": "https://kct.ac.in/programmes/civil-engineering/",
+     "hod": {
+      "name": "Dr. V. Gayathri",
+      "email": "gayathri.v.ce@kct.ac.in",
+      "source": "https://kct.ac.in/programmes/civil-engineering/"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://kct.ac.in/programmes/mechanical-engineering/",
+     "hod": {
+      "name": "Dr. P. S. Samuel Ratna Kumar",
+      "email": "hod.mec@kct.ac.in",
+      "source": "https://kct.ac.in/?p=230"
+     }
+    },
+    {
+     "name": "Aeronautical Engineering",
+     "url": "https://kct.ac.in/programmes/aeronautical-engineering/",
+     "hod": {
+      "name": "Dr. M. Senthilkumar",
+      "email": "hod.aero@kct.ac.in",
+      "source": "https://kct.ac.in/programmes/aeronautical-engineering/"
+     }
+    },
+    {
+     "name": "Automobile Engineering",
+     "url": "https://kct.ac.in/programmes/automobile-engineering/",
+     "hod": {
+      "name": "Dr. J. D. Andrew Pon Abraham",
+      "email": "hod.auto@kct.ac.in",
+      "source": "https://kct.ac.in/programmes/automobile-engineering/"
+     }
+    },
+    {
+     "name": "Electronics & Instrumentation Engineering",
+     "url": "https://kct.ac.in/programmes/electronics-and-instrumentation-engineering/",
+     "hod": {
+      "name": "Dr. V. Dinesh Kumar",
+      "email": "hod.eie@kct.ac.in",
+      "source": "https://kct.ac.in/programmes/electronics-and-instrumentation-engineering/"
+     }
+    },
+    {
+     "name": "Artificial Intelligence and Data Science",
+     "url": "https://kct.ac.in/programmes/artificial-intelligence-data-science/",
+     "hod": {
+      "name": "Dr. D. Sudharson",
+      "email": "hod.ads@kct.ac.in",
+      "source": "https://kct.ac.in/programmes/artificial-intelligence-data-science/"
+     }
+    },
+    {
+     "name": "Textile Technology",
+     "url": "https://kct.ac.in/programmes/textile-technology/",
+     "hod": {
+      "name": "Dr. M. Saravanan",
+      "email": "hod.txt@kct.ac.in",
+      "source": "https://kct.ac.in/programmes/textile-technology/"
+     }
+    },
+    {
+     "name": "Fashion Technology",
+     "url": "https://kct.ac.in/programmes/fashion-technology/",
+     "hod": {
+      "name": "Dr. R. Priyadarshini",
+      "email": "hod.ft@kct.ac.in",
+      "source": "https://kct.ac.in/programmes/fashion-technology/"
+     }
+    },
+    {
+     "name": "Biotechnology",
+     "url": "https://kct.ac.in/programmes/bio-technology/",
+     "hod": {
+      "name": "Dr. Vinohar Stephen Rapheal",
+      "email": "hod.bt@kct.ac.in",
+      "source": "https://kct.ac.in/programmes/bio-technology/"
+     }
+    },
+    {
+     "name": "MCA - Masters in Computer Applications",
+     "hod": {
+      "name": "Dr. VIJILESH V",
+      "source": "https://kct.ac.in/wp-content/uploads/2025/09/Mandatory-Disclosure-2024-25.pdf"
+     }
+    },
+    {
+     "name": "MBA",
+     "hod": {
+      "name": "Dr. SANGEETHA S",
+      "source": "https://kct.ac.in/wp-content/uploads/2025/09/Mandatory-Disclosure-2024-25.pdf"
+     }
+    },
+    {
+     "name": "SFS - Mathematics",
+     "url": "https://kct.ac.in/programmes/school-of-foundational-sciences/",
+     "hod": {
+      "name": "Dr. J. Dhivya",
+      "email": "dhivya.j.sci@kct.ac.in",
+      "source": "https://kct.ac.in/programmes/school-of-foundational-sciences/"
+     }
+    },
+    {
+     "name": "SFS - Physics",
+     "url": "https://kct.ac.in/programmes/school-of-foundational-sciences/",
+     "hod": {
+      "name": "Dr. E. Shobhana",
+      "email": "shobhana.r.sci@kct.ac.in",
+      "source": "https://kct.ac.in/programmes/school-of-foundational-sciences/"
+     }
+    },
+    {
+     "name": "SFS - Chemistry",
+     "hod": {
+      "name": "Dr. KALAPRIYA K",
+      "source": "https://kct.ac.in/wp-content/uploads/2025/09/Mandatory-Disclosure-2024-25.pdf"
+     }
+    },
+    {
+     "name": "SFS - English",
+     "hod": {
+      "name": "Dr. SREEJANA S",
+      "source": "https://kct.ac.in/wp-content/uploads/2025/09/Mandatory-Disclosure-2024-25.pdf"
+     }
+    },
+    {
+     "name": "School of Foundational Sciences",
+     "url": "https://kct.ac.in/programmes/school-of-foundational-sciences/",
+     "hod": {
+      "name": "Dr. S. Sivakumar",
+      "email": "hod.sci@kct.ac.in",
+      "source": "https://kct.ac.in/programmes/school-of-foundational-sciences/"
+     }
+    }
+   ]
+  },
+  "Q3347298": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Department of Computer Science & Engineering",
+     "url": "https://makautwb.ac.in/page.php?id=286",
+     "hod": {
+      "name": "Mihir Sing",
+      "source": "https://www.makautwb.ac.in/page.php?id=286"
+     }
+    },
+    {
+     "name": "Department of Information Technology",
+     "url": "https://it.makautwb.ac.in/departmentofIT.php",
+     "hod": {
+      "name": "Dr. Somdatta Chakravortty",
+      "email": "hod.it@makautwb.ac.in",
+      "source": "https://it.makautwb.ac.in/faculty.php"
+     }
+    },
+    {
+     "name": "Department of Industrial Engineering and Management",
+     "url": "https://makautwb.ac.in/page.php?id=302",
+     "hod": {
+      "name": "Dr. Bivash Mallick",
+      "email": "hod.iem@makautwb.ac.in",
+      "source": "https://www.makautwb.ac.in/iem/hod.php"
+     }
+    },
+    {
+     "name": "Department of Microelectronics and VLSI Technology",
+     "url": "https://makautwb.ac.in/page.php?id=353",
+     "hod": {
+      "name": "Dr. Madhumita Das Sarkar",
+      "source": "https://makautwb.ac.in/page.php?id=353"
+     }
+    },
+    {
+     "name": "Department of Renewable Energy Engineering",
+     "url": "https://makautwb.ac.in/page.php?id=384",
+     "hod": {
+      "name": "Dr. Subhajit Saha",
+      "source": "https://www.makautwb.ac.in/page.php?id=384"
+     }
+    },
+    {
+     "name": "Department of Computer Applications",
+     "url": "https://it.makautwb.ac.in/departmentofCA.php",
+     "hod": {
+      "name": "Dr. Pabitra Pal",
+      "source": "https://it.makautwb.ac.in/faculty.php"
+     }
+    },
+    {
+     "name": "Department of Emerging Technologies",
+     "url": "https://it.makautwb.ac.in/departmentofET.php",
+     "hod": {
+      "name": "Dr. Somdatta Chakravortty",
+      "source": "https://it.makautwb.ac.in/faculty.php"
+     }
+    },
+    {
+     "name": "Department of Applied Mathematics & Statistics",
+     "url": "https://makautwb.ac.in/page.php?id=413",
+     "hod": {
+      "name": "Dr. Sankar Prasad Mondal",
+      "email": "hod.applmaths@makautwb.ac.in",
+      "source": "https://makautwb.ac.in/page.php?id=413"
+     }
+    }
+   ]
+  },
+  "Q17071424": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Civil Engineering",
+     "url": "https://www.mepcoeng.ac.in/civil/civilhome.aspx"
+    },
+    {
+     "name": "Electrical and Electronics Engineering",
+     "url": "https://www.mepcoeng.ac.in/eee/eeehome.aspx"
+    },
+    {
+     "name": "Electronics and Communication Engineering",
+     "url": "https://www.mepcoeng.ac.in/ece/ecehome.aspx"
+    },
+    {
+     "name": "Computer Science and Engineering",
+     "url": "https://www.mepcoeng.ac.in/cse/csehome.aspx",
+     "hod": {
+      "name": "Dr.J.Raja Sekar",
+      "email": "jrsekar@mepcoeng.ac.in",
+      "source": "https://www.mepcoeng.ac.in/FacultyList.aspx?deptid=4"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://www.mepcoeng.ac.in/mech/mechhome.aspx"
+    },
+    {
+     "name": "Information Technology",
+     "url": "https://www.mepcoeng.ac.in/it/ithome.aspx"
+    },
+    {
+     "name": "Bio Technology",
+     "url": "https://www.mepcoeng.ac.in/bt/bthome.aspx"
+    },
+    {
+     "name": "Artificial Intelligence and Data Science",
+     "url": "https://www.mepcoeng.ac.in/aids/AIhome.aspx"
+    },
+    {
+     "name": "BioMedical Engineering",
+     "url": "https://www.mepcoeng.ac.in/bme/bmehome.aspx"
+    },
+    {
+     "name": "School of Architecture",
+     "url": "https://www.mepcoeng.ac.in/architecture/archhome.aspx"
+    },
+    {
+     "name": "Computer Applications",
+     "url": "https://www.mepcoeng.ac.in/ca/cahome.aspx"
+    },
+    {
+     "name": "Management Studies",
+     "url": "https://www.mepcoeng.ac.in/mba/mbahome.aspx"
+    },
+    {
+     "name": "English",
+     "url": "https://www.mepcoeng.ac.in/english/enghome.aspx"
+    },
+    {
+     "name": "Maths",
+     "url": "https://www.mepcoeng.ac.in/maths/mathshome.aspx"
+    },
+    {
+     "name": "Physics",
+     "url": "https://www.mepcoeng.ac.in/physics/phyhome.aspx"
+    },
+    {
+     "name": "Chemistry",
+     "url": "https://www.mepcoeng.ac.in/chemistry/chemhome.aspx"
+    }
+   ]
+  },
+  "nirf-nmam-institute-technology-karnataka": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Artificial Intelligence & Data Science",
+     "url": "https://nitte.edu.in/nmamit/department-AI&DS.php",
+     "hod": {
+      "name": "Dr. Venugopala P S",
+      "source": "https://nitte.edu.in/board-of-studies.php"
+     }
+    },
+    {
+     "name": "Artificial Intelligence & Machine Learning",
+     "url": "https://nitte.edu.in/nmamit/department-AI&ML.php",
+     "hod": {
+      "name": "Dr. Sharada Udaya Shenoy",
+      "source": "https://nitte.edu.in/board-of-studies.php"
+     }
+    },
+    {
+     "name": "Biotechnology",
+     "url": "https://nitte.edu.in/nmamit/department-biotechnology.php",
+     "hod": {
+      "name": "Dr. Ujwal P",
+      "source": "https://nitte.edu.in/board-of-studies.php"
+     }
+    },
+    {
+     "name": "Civil Engineering",
+     "url": "https://nitte.edu.in/nmamit/department-civil.php",
+     "hod": {
+      "name": "Dr. Arun Kumar Bhat",
+      "source": "https://nitte.edu.in/board-of-studies.php"
+     }
+    },
+    {
+     "name": "Computer & Communication Engineering",
+     "url": "https://nitte.edu.in/nmamit/department-CCE.php",
+     "hod": {
+      "name": "Dr. Radha Krishna",
+      "source": "https://nitte.edu.in/board-of-studies.php"
+     }
+    },
+    {
+     "name": "Computer Science & Engineering",
+     "url": "https://nitte.edu.in/nmamit/department-computer-science.php",
+     "hod": {
+      "name": "Dr. RAJU K",
+      "source": "https://nitte.edu.in/nmamit/department-computer-science.php"
+     }
+    },
+    {
+     "name": "Computer Science & Engineering (Cyber Security)",
+     "url": "https://nitte.edu.in/nmamit/department-CyberSecurity.php",
+     "hod": {
+      "name": "Dr. Roshan Fernandes",
+      "source": "https://nitte.edu.in/board-of-studies.php"
+     }
+    },
+    {
+     "name": "Electrical & Electronics Engineering",
+     "url": "https://nitte.edu.in/nmamit/department-electrical-electronics.php",
+     "hod": {
+      "name": "Dr. Suryanarayana K",
+      "source": "https://nitte.edu.in/board-of-studies.php"
+     }
+    },
+    {
+     "name": "Electronics & Communication Engineering",
+     "url": "https://nitte.edu.in/nmamit/department-electronics-communication.php",
+     "hod": {
+      "name": "Dr. Veena Devi Shastrimath V",
+      "email": "veenadevi@nitte.edu.in",
+      "source": "https://nitte.edu.in/nmamit/img/Mandatory.pdf"
+     }
+    },
+    {
+     "name": "Electronics Engineering (VLSI Design & Technology)",
+     "url": "https://nitte.edu.in/nmamit/department-VLSI.php",
+     "hod": {
+      "name": "Dr. Sushma P S",
+      "source": "https://nitte.edu.in/board-of-studies.php"
+     }
+    },
+    {
+     "name": "Electronics & Communication (Advanced Communication Technology)",
+     "url": "https://nitte.edu.in/nmamit/department-Communication.php",
+     "hod": {
+      "name": "Dr. Durga Prasad",
+      "source": "https://nitte.edu.in/board-of-studies.php"
+     }
+    },
+    {
+     "name": "Information Science & Engineering",
+     "url": "https://nitte.edu.in/nmamit/department-information-science.php",
+     "hod": {
+      "name": "Dr. Ashwini B",
+      "source": "https://nitte.edu.in/board-of-studies.php"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://nitte.edu.in/nmamit/department-mechanical.php",
+     "hod": {
+      "name": "Dr. Srinivas Pai P",
+      "source": "https://nitte.edu.in/board-of-studies.php"
+     }
+    },
+    {
+     "name": "Robotics & Artificial Intelligence",
+     "url": "https://nitte.edu.in/nmamit/department-robotics.php",
+     "hod": {
+      "name": "Dr. Muralidhara",
+      "source": "https://nitte.edu.in/board-of-studies.php"
+     }
+    },
+    {
+     "name": "MCA",
+     "url": "https://nitte.edu.in/nmamit/department-mca.php",
+     "hod": {
+      "name": "Dr. Mamatha Balipa",
+      "source": "https://nitte.edu.in/board-of-studies.php"
+     }
+    },
+    {
+     "name": "Mathematics",
+     "url": "https://nitte.edu.in/nmamit/mathematics.php",
+     "hod": {
+      "name": "Dr. Vasanth K R",
+      "source": "https://nitte.edu.in/board-of-studies.php"
+     }
+    },
+    {
+     "name": "Humanities",
+     "url": "https://nitte.edu.in/nmamit/humanities.php",
+     "hod": {
+      "name": "Dr. Vishwanath",
+      "email": "Vishwanath_nmamit@nitte.edu.in",
+      "source": "https://nitte.edu.in/nmamit/img/Mandatory.pdf"
+     }
+    },
+    {
+     "name": "Physics",
+     "url": "https://nitte.edu.in/nmamit/physics.php"
+    },
+    {
+     "name": "Chemistry",
+     "url": "https://nitte.edu.in/nmamit/Chemistry.php"
+    }
+   ]
+  },
+  "Q6973643": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Civil Engineering",
+     "url": "https://nie.ac.in/civil-dept",
+     "hod": {
+      "name": "Dr. N C Balaji",
+      "source": "https://internal.nie.ac.in/governance"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://www.nie.ac.in/mechanical-department",
+     "hod": {
+      "name": "Dr. H N Divakar",
+      "source": "https://internal.nie.ac.in/governance"
+     }
+    },
+    {
+     "name": "Electrical and Electronics Engineering",
+     "url": "https://nie.ac.in/electrical-electronics-department",
+     "hod": {
+      "name": "Dr. H Pradeepa",
+      "source": "https://nie.ac.in/electrical-electronics-department"
+     }
+    },
+    {
+     "name": "Electronics and Communication Engineering",
+     "url": "https://www.nie.ac.in/electronics-communication-department",
+     "hod": {
+      "name": "Dr. Rajalekshmi Kishore",
+      "source": "https://internal.nie.ac.in/governance"
+     }
+    },
+    {
+     "name": "Computer Science and Engineering (and CSE AI&ML)",
+     "url": "https://www.nie.ac.in/cs-department",
+     "hod": {
+      "name": "Dr. Anitha R",
+      "source": "https://www.nie.ac.in/cs-department"
+     }
+    },
+    {
+     "name": "Information Science and Engineering",
+     "url": "https://www.nie.ac.in/ise-depratment",
+     "hod": {
+      "name": "Dr.Shashank D",
+      "source": "https://internal.nie.ac.in/governance"
+     }
+    },
+    {
+     "name": "Physics",
+     "hod": {
+      "name": "Dr. Neetha S",
+      "source": "https://internal.nie.ac.in/governance"
+     }
+    },
+    {
+     "name": "Mathematics",
+     "hod": {
+      "name": "Dr. Roopa S V",
+      "source": "https://internal.nie.ac.in/governance"
+     }
+    },
+    {
+     "name": "Applied Chemistry",
+     "url": "https://www.nie.ac.in/chemistry-department"
+    }
+   ]
+  },
+  "Q15261132": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Electronics & Communication Engineering",
+     "url": "https://ece.nitsikkim.ac.in/",
+     "hod": {
+      "name": "Dr. Hemant Kumar Kathania",
+      "email": "ece_hod@nitsikkim.ac.in",
+      "source": "https://ece.nitsikkim.ac.in/"
+     }
+    },
+    {
+     "name": "Electrical and Electronics Engineering",
+     "url": "https://eee.nitsikkim.ac.in/",
+     "hod": {
+      "name": "Dr. Nimai Charan Patel",
+      "email": "eee_hod@nitsikkim.ac.in",
+      "source": "https://eee.nitsikkim.ac.in/"
+     }
+    },
+    {
+     "name": "Civil Engineering",
+     "url": "https://ce.nitsikkim.ac.in/",
+     "hod": {
+      "name": "Dr. Ankit Bhardwaj",
+      "email": "ce_hod@nitsikkim.ac.in",
+      "source": "https://ce.nitsikkim.ac.in/"
+     }
+    },
+    {
+     "name": "Computer Science & Engineering",
+     "url": "https://cse.nitsikkim.ac.in/",
+     "hod": {
+      "name": "Dr. Sangram Ray",
+      "email": "cse_hod@nitsikkim.ac.in",
+      "source": "https://cse.nitsikkim.ac.in/"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://me.nitsikkim.ac.in/",
+     "hod": {
+      "name": "Dr. Jai Gopal Gupta",
+      "email": "me_hod@nitsikkim.ac.in",
+      "source": "https://me.nitsikkim.ac.in/"
+     }
+    },
+    {
+     "name": "Mathematics",
+     "url": "https://math.nitsikkim.ac.in/",
+     "hod": {
+      "name": "Dr. Om Prakash",
+      "email": "math_hod@nitsikkim.ac.in",
+      "source": "https://math.nitsikkim.ac.in/"
+     }
+    },
+    {
+     "name": "Physics",
+     "url": "https://physics.nitsikkim.ac.in/",
+     "hod": {
+      "name": "Dr. Anindya Biswas",
+      "email": "phy_hod@nitsikkim.ac.in",
+      "source": "https://physics.nitsikkim.ac.in/"
+     }
+    },
+    {
+     "name": "Chemistry",
+     "url": "https://chemistry.nitsikkim.ac.in/",
+     "hod": {
+      "name": "Dr. Sumit Saha",
+      "email": "hod.chemistry@nitsikkim.ac.in",
+      "source": "https://chemistry.nitsikkim.ac.in/"
+     }
+    },
+    {
+     "name": "Humanities and Social Sciences",
+     "url": "https://hss.nitsikkim.ac.in/",
+     "hod": {
+      "name": "Dr. Dhananjay Tripathi",
+      "email": "hss_hod@nitsikkim.ac.in",
+      "source": "https://hss.nitsikkim.ac.in/"
+     }
+    }
+   ]
+  },
+  "Q17078114": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Civil Engineering",
+     "url": "https://nituk.ac.in/civil-engineering",
+     "hod": {
+      "email": "hod_civil@nituk.ac.in",
+      "source": "https://nituk.ac.in/civil-engineering/contact"
+     }
+    },
+    {
+     "name": "Computer Science & Engineering",
+     "url": "https://nituk.ac.in/computer-science-engineering",
+     "hod": {
+      "email": "hod_cse@nituk.ac.in",
+      "source": "https://nituk.ac.in/computer-science-engineering/contact"
+     }
+    },
+    {
+     "name": "Electrical Engineering",
+     "url": "https://nituk.ac.in/electrical-engineering"
+    },
+    {
+     "name": "Electronics Engineering",
+     "url": "https://nituk.ac.in/electronics-engineering"
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://nituk.ac.in/mechanical-engineering",
+     "hod": {
+      "email": "hod_mec@nituk.ac.in",
+      "source": "https://nituk.ac.in/mechanical-engineering/contact"
+     }
+    },
+    {
+     "name": "Physics",
+     "url": "https://nituk.ac.in/physics"
+    },
+    {
+     "name": "Chemistry",
+     "url": "https://nituk.ac.in/chemistry"
+    },
+    {
+     "name": "Mathematics",
+     "url": "https://nituk.ac.in/mathematics"
+    },
+    {
+     "name": "Humanities and Social Sciences",
+     "url": "https://nituk.ac.in/humanities-and-social-science",
+     "hod": {
+      "email": "hod_hss@nituk.ac.in",
+      "source": "https://nituk.ac.in/humanities-and-social-science/contact"
+     }
+    }
+   ]
+  },
+  "Q17078135": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Civil Engineering",
+     "hod": {
+      "name": "Dr. Adani Azhoni",
+      "source": "https://new.nitmanipur.ac.in/sites/default/files/2026-05/RTI-Manual-final.pdf"
+     }
+    },
+    {
+     "name": "Electrical Engineering",
+     "hod": {
+      "name": "Dr. Benjamin A Shimray",
+      "source": "https://new.nitmanipur.ac.in/sites/default/files/2026-05/RTI-Manual-final.pdf"
+     }
+    },
+    {
+     "name": "Computer Science Engineering",
+     "hod": {
+      "name": "Dr. Yambem Jina Chanu",
+      "source": "https://new.nitmanipur.ac.in/sites/default/files/2026-05/RTI-Manual-final.pdf"
+     }
+    },
+    {
+     "name": "Electronics and Communication Engineering",
+     "hod": {
+      "name": "Dr. Ashish Ranjan",
+      "source": "https://new.nitmanipur.ac.in/sites/default/files/2026-05/RTI-Manual-final.pdf"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "hod": {
+      "name": "Dr. Prabhat Kumar",
+      "source": "https://new.nitmanipur.ac.in/sites/default/files/2026-05/RTI-Manual-final.pdf"
+     }
+    },
+    {
+     "name": "Mathematics",
+     "hod": {
+      "name": "Dr Sunil Panday",
+      "source": "https://new.nitmanipur.ac.in/sites/default/files/2026-05/RTI-Manual-final.pdf"
+     }
+    },
+    {
+     "name": "Physics",
+     "hod": {
+      "name": "Dr. Shagolsem Lenin Singh",
+      "source": "https://new.nitmanipur.ac.in/sites/default/files/2026-05/RTI-Manual-final.pdf"
+     }
+    },
+    {
+     "name": "Chemistry",
+     "hod": {
+      "name": "Dr. Th. David Singh",
+      "source": "https://new.nitmanipur.ac.in/sites/default/files/2026-05/RTI-Manual-final.pdf"
+     }
+    },
+    {
+     "name": "Humanities & Social Sciences",
+     "hod": {
+      "name": "Dr. Moirangthem Nirmalkumar Singh",
+      "source": "https://new.nitmanipur.ac.in/sites/default/files/2026-05/RTI-Manual-final.pdf"
+     }
+    }
+   ]
+  },
+  "nirf-new-horizon-college-engineering-karnataka": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Department of Applied Sciences",
+     "hod": {
+      "name": "Dr. Anusuya Devi V S",
+      "source": "https://newhorizoncollegeofengineering.in/key-executives"
+     }
+    },
+    {
+     "name": "Department of Artificial Intelligence and Machine Learning",
+     "hod": {
+      "name": "Dr. Vandana C P",
+      "source": "https://newhorizoncollegeofengineering.in/key-executives"
+     }
+    },
+    {
+     "name": "Department of Computer Science and Engineering Data Science",
+     "hod": {
+      "name": "Dr. Basawaraju Swathi",
+      "source": "https://newhorizoncollegeofengineering.in/key-executives"
+     }
+    },
+    {
+     "name": "Department of Computer Science and Engineering",
+     "url": "https://department-of-computer-science-engineering.newhorizoncollegeofengineering.in/",
+     "hod": {
+      "name": "Dr. Raja M",
+      "source": "https://newhorizoncollegeofengineering.in/key-executives"
+     }
+    },
+    {
+     "name": "Department of Electrical and Electronics Engineering",
+     "hod": {
+      "name": "Dr. Sujitha S",
+      "source": "https://newhorizoncollegeofengineering.in/key-executives"
+     }
+    },
+    {
+     "name": "Department of Mechanical Engineering",
+     "hod": {
+      "name": "Dr. D. V. Sreekanth",
+      "source": "https://newhorizoncollegeofengineering.in/key-executives"
+     }
+    },
+    {
+     "name": "Department of Electronics and Communication Engineering",
+     "hod": {
+      "name": "Dr.Manju Devi",
+      "source": "https://newhorizoncollegeofengineering.in/key-executives"
+     }
+    },
+    {
+     "name": "Master of Computer Applications",
+     "hod": {
+      "name": "Dr. Asha V",
+      "source": "https://newhorizoncollegeofengineering.in/key-executives"
+     }
+    },
+    {
+     "name": "Master of Business Administration",
+     "hod": {
+      "name": "Dr. Ashvin M Gutti",
+      "source": "https://newhorizoncollegeofengineering.in/key-executives"
+     }
+    }
+   ]
+  },
+  "Q7055282": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Agricultural Engineering",
+     "url": "https://nerist.ac.in/agricultural-engineering-department/",
+     "hod": {
+      "name": "Dr. Aditi Bhadra",
+      "email": "ab@nerist.ac.in",
+      "source": "https://nerist.ac.in/agricultural-engineering-department/faculty/"
+     }
+    },
+    {
+     "name": "Civil Engineering",
+     "url": "https://nerist.ac.in/civil-engineering/",
+     "hod": {
+      "name": "Dr. AJAY BHARTI",
+      "source": "https://nerist.ac.in/civil/faculties"
+     }
+    },
+    {
+     "name": "Computer Science and Engineering",
+     "url": "https://nerist.ac.in/computer-science-and-engineering-department/",
+     "hod": {
+      "name": "Dr. Margaret Kathing",
+      "email": "mk@nerist.ac.in",
+      "source": "https://nerist.ac.in/computer-science-and-engineering-department/faculty/"
+     }
+    },
+    {
+     "name": "Electrical Engineering",
+     "url": "https://nerist.ac.in/electrical-engineering/",
+     "hod": {
+      "name": "Prof. Radak Blange",
+      "email": "rb@nerist.ac.in",
+      "source": "https://nerist.ac.in/electrical-engineering/faculty/"
+     }
+    },
+    {
+     "name": "Electronics and Communication Engineering",
+     "url": "https://nerist.ac.in/electronics-and-communication-engineering/",
+     "hod": {
+      "name": "Dr.Joyatri Bora Hazarika",
+      "email": "jb@nerist.ac.in",
+      "source": "https://nerist.ac.in/electronics/faculties"
+     }
+    },
+    {
+     "name": "Food Engineering and Technology",
+     "url": "https://nerist.ac.in/department-of-food-engineering-and-technology/",
+     "hod": {
+      "name": "Dr. Arun Kumar Choudhary",
+      "email": "akc@nerist.ac.in",
+      "source": "https://nerist.ac.in/department-of-food-engineering-and-technology/faculty/"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://nerist.ac.in/mechanical-engineering/",
+     "hod": {
+      "name": "Dr. Sutanu Samanta",
+      "email": "ssa@nerist.ac.in",
+      "source": "https://nerist.ac.in/mechanical/faculties"
+     }
+    },
+    {
+     "name": "Chemistry",
+     "url": "https://nerist.ac.in/chemistry/",
+     "hod": {
+      "name": "Dr. Meera Yadav",
+      "email": "my@nerist.ac.in",
+      "source": "https://nerist.ac.in/chemistry/faculty/"
+     }
+    },
+    {
+     "name": "Forestry",
+     "url": "https://nerist.ac.in/forestry/",
+     "hod": {
+      "name": "Dr. Awadhesh Kumar",
+      "source": "https://nerist.ac.in/forestry/faculties"
+     }
+    },
+    {
+     "name": "Humanities and Social Sciences",
+     "url": "https://nerist.ac.in/humanities-and-social-sciences-department/",
+     "hod": {
+      "name": "Dr. Raju Barthakur",
+      "email": "raju@nerist.ac.in",
+      "source": "https://nerist.ac.in/humanities/faculties"
+     }
+    },
+    {
+     "name": "Mathematics",
+     "url": "https://nerist.ac.in/mathematics/",
+     "hod": {
+      "name": "Dr. Madan Mohan Dixit",
+      "email": "mmd@nerist.ac.in",
+      "source": "https://nerist.ac.in/mathematics/faculty/"
+     }
+    },
+    {
+     "name": "Physics",
+     "url": "https://nerist.ac.in/physics/",
+     "hod": {
+      "name": "Dr. Mukesh Upadhyay",
+      "email": "mu@nerist.ac.in",
+      "source": "https://nerist.ac.in/physics/faculties"
+     }
+    },
+    {
+     "name": "Centre for Management Studies",
+     "url": "https://nerist.ac.in/centre-for-management-studies/",
+     "hod": {
+      "name": "Dr. Shibabrata Choudhury",
+      "email": "sch@nerist.ac.in",
+      "source": "https://nerist.ac.in/centre-for-management-studies/faculty/"
+     }
+    }
+   ]
+  },
+  "Q7277040": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Civil Engineering",
+     "url": "https://www.rmkec.ac.in/2023/dep_civil_eng/about-the-department/",
+     "hod": {
+      "name": "Dr. l. Andal",
+      "source": "https://rmkec.ac.in/2023/dep_civil_eng/hod"
+     }
+    },
+    {
+     "name": "Computer Science and Engineering",
+     "url": "https://www.rmkec.ac.in/2023/computerscience_eng/about-the-department/",
+     "hod": {
+      "name": "Dr. T Sethukarasi",
+      "source": "https://www.rmkec.ac.in/2023/computerscience_eng/hod/"
+     }
+    },
+    {
+     "name": "Computer Science and Engineering (Artificial Intelligence)",
+     "url": "https://www.rmkec.ac.in/2023/aids/about-the-department/"
+    },
+    {
+     "name": "Computer Science and Engineering and Business Systems",
+     "url": "https://www.rmkec.ac.in/2023/btech/about-the-department/"
+    },
+    {
+     "name": "Computer Science and Engineering (AR/VR and Media Design)",
+     "url": "https://www.rmkec.ac.in/2023/cs_design/about-the-department/"
+    },
+    {
+     "name": "Electrical and Electronics Engineering",
+     "url": "https://www.rmkec.ac.in/2023/ee_eng/about-the-department/"
+    },
+    {
+     "name": "Electronics and Communication Engineering",
+     "url": "https://www.rmkec.ac.in/2023/ec_eng/about-the-department/"
+    },
+    {
+     "name": "Electronics and Communication Engineering (Advanced Communication Technology)",
+     "url": "https://www.rmkec.ac.in/2023/ece_act/electronics-and-communication-advanced-communication-technology/"
+    },
+    {
+     "name": "Electronics and Communication Engineering (VLSI Design and Technology)",
+     "url": "https://www.rmkec.ac.in/2023/eee_vlsi/electronics-engineeringvlsi-design-and-technology/"
+    },
+    {
+     "name": "Information Technology",
+     "url": "https://www.rmkec.ac.in/2023/infotech_eng/about-the-department/"
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://www.rmkec.ac.in/2023/mechanical_eng/about-the-department/"
+    },
+    {
+     "name": "Science and Humanities",
+     "url": "https://www.rmkec.ac.in/2023/science_humanities/about-the-department/"
+    },
+    {
+     "name": "Master of Business Administration (MBA)",
+     "url": "https://www.rmkec.ac.in/2023/mba_dept/master-of-business-administrationmba/"
+    }
+   ]
+  },
+  "Q7503849": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Department of Computer Science and Engineering",
+     "url": "https://rbunagpur.in/schools-departments/school-of-computer-science-engineering/department-of-computer-science-engineering-and-emerging-technologies/"
+    },
+    {
+     "name": "Department of Computer Science and Applications",
+     "url": "https://rbunagpur.in/schools-departments/school-of-computer-science-engineering/department-of-computer-science-and-applications/"
+    },
+    {
+     "name": "Department of Information Technology and Security",
+     "url": "https://rbunagpur.in/Departments/IT/people.aspx?d=2",
+     "hod": {
+      "name": "Dr. Padma Dattatraya Adane",
+      "email": "adanep@rknec.edu",
+      "source": "https://rbunagpur.in/Departments/IT/people.aspx?d=2"
+     }
+    },
+    {
+     "name": "Department of Electronics Engineering",
+     "url": "https://rbunagpur.in/schools-departments/school-of-electrical-electronic-engineering/department-of-electronics-engineering/"
+    },
+    {
+     "name": "Department of Electrical Engineering",
+     "url": "https://rbunagpur.in/schools-departments/school-of-electrical-electronic-engineering/department-of-electrical-engineering/"
+    },
+    {
+     "name": "Department of Electronics and Communication Engineering",
+     "url": "https://rbunagpur.in/schools-departments/school-of-electrical-electronic-engineering/department-of-electronics-and-communication-engineering/"
+    },
+    {
+     "name": "Department of Mechanical Engineering",
+     "url": "https://rbunagpur.in/schools-departments/school-of-engineering-sciences/department-of-mechanical-engineering/"
+    },
+    {
+     "name": "Department of Civil Engineering",
+     "url": "https://rbunagpur.in/schools-departments/school-of-engineering-sciences/department-of-civil-engineering/"
+    },
+    {
+     "name": "Department of Chemistry",
+     "url": "https://rbunagpur.in/schools-departments/school-of-humanities-sciences/department-of-chemistry/"
+    },
+    {
+     "name": "Department of Humanities",
+     "url": "https://rbunagpur.in/schools-departments/school-of-humanities-sciences/department-of-humanities/"
+    },
+    {
+     "name": "Department of Mathematics",
+     "url": "https://rbunagpur.in/schools-departments/school-of-humanities-sciences/department-of-mathematics/"
+    },
+    {
+     "name": "Department of Physics",
+     "url": "https://rbunagpur.in/schools-departments/school-of-humanities-sciences/department-of-physics/"
+    }
+   ]
+  },
+  "Q7503828": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "School of Electrical Engineering",
+     "url": "https://smvdu.ac.in/academics/faculty-of-engineering/school-of-electrical-engineering",
+     "hod": {
+      "name": "Dr. Kumud Ranjan Jha",
+      "email": "kumud.ranjan@smvdu.ac.in",
+      "source": "https://smvdu.ac.in/academics/faculty-of-engineering/school-of-electrical-engineering"
+     }
+    },
+    {
+     "name": "School of Computer Science & Engineering",
+     "url": "https://smvdu.ac.in/academics/faculty-of-engineering/school-of-computer-science-engineering/",
+     "hod": {
+      "name": "Dr. Sunanda",
+      "email": "sunanda.gupta@smvdu.ac.in",
+      "source": "https://smvdu.ac.in/academics/faculty-of-engineering/school-of-computer-science-engineering/"
+     }
+    },
+    {
+     "name": "School of Electronics & Communication Engineering",
+     "url": "https://smvdu.ac.in/academics/faculty-of-engineering/school-of-electronics-communication-engineering/",
+     "hod": {
+      "name": "Dr. Anil Kumar Bhardwaj",
+      "email": "anil.bhardwaj@smvdu.ac.in",
+      "source": "https://smvdu.ac.in/academics/faculty-of-engineering/school-of-electronics-communication-engineering/"
+     }
+    },
+    {
+     "name": "School of Mechanical Engineering",
+     "url": "https://smvdu.ac.in/academics/faculty-of-engineering/school-of-mechanical-engineering/",
+     "hod": {
+      "name": "Dr. YATHESHTH ANAND",
+      "email": "y.anand@smvdu.ac.in",
+      "source": "https://smvdu.ac.in/academics/faculty-of-engineering/school-of-mechanical-engineering/"
+     }
+    },
+    {
+     "name": "School of Civil Engineering",
+     "url": "https://smvdu.ac.in/academics/faculty-of-engineering/school-of-civil-engineering/",
+     "hod": {
+      "name": "Dr. V. K. Dogra",
+      "email": "vk.dogra@smvdu.ac.in",
+      "source": "https://smvdu.ac.in/academics/faculty-of-engineering/school-of-civil-engineering/"
+     }
+    },
+    {
+     "name": "School of Energy Management",
+     "url": "https://smvdu.ac.in/academics/faculty-of-engineering/school-of-energy-management/",
+     "hod": {
+      "name": "Dr. V.V Tyagi",
+      "source": "https://smvdu.ac.in/wp-content/uploads/2024/12/Telephone-Directory-2024-1.pdf"
+     }
+    },
+    {
+     "name": "School of Architecture & Landscape Design",
+     "url": "https://smvdu.ac.in/academics/faculty-of-engineering/school-of-architecture-landscape-design/",
+     "hod": {
+      "name": "Ar. Abiney Gupta",
+      "source": "https://smvdu.ac.in/wp-content/uploads/2024/12/Telephone-Directory-2024-1.pdf"
+     }
+    },
+    {
+     "name": "School of Physics",
+     "url": "https://smvdu.ac.in/academics/faculty-of-sciences/school-of-physics/",
+     "hod": {
+      "name": "Dr. Kamini pathania",
+      "source": "https://smvdu.ac.in/wp-content/uploads/2024/12/Telephone-Directory-2024-1.pdf"
+     }
+    },
+    {
+     "name": "School of Mathematics",
+     "url": "https://smvdu.ac.in/academics/faculty-of-sciences/school-of-mathematics/",
+     "hod": {
+      "name": "Dr. Kuldeep Raj",
+      "source": "https://smvdu.ac.in/wp-content/uploads/2024/12/Telephone-Directory-2024-1.pdf"
+     }
+    },
+    {
+     "name": "School of Biotechnology",
+     "url": "https://smvdu.ac.in/academics/faculty-of-sciences/school-of-biotechnology/"
+    }
+   ]
+  },
+  "nirf-sona-college-technology-tamil-nadu": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://www.sonatech.ac.in/mech"
+    },
+    {
+     "name": "Mechatronics Engineering",
+     "url": "https://www.sonatech.ac.in/mechatronics"
+    },
+    {
+     "name": "Electrical & Electronics Engineering",
+     "url": "https://www.sonatech.ac.in/eee"
+    },
+    {
+     "name": "Electronics & Communication Engineering",
+     "url": "https://www.sonatech.ac.in/ece"
+    },
+    {
+     "name": "Biomedical Engineering",
+     "url": "https://www.sonatech.ac.in/bio-medical"
+    },
+    {
+     "name": "Computer Science & Engineering",
+     "url": "https://www.sonatech.ac.in/cse",
+     "hod": {
+      "name": "Dr. B. Sathiyabhama",
+      "email": "sathiyabhama@sonatech.ac.in",
+      "source": "https://sonatech.ac.in/cse/sona-pg-faculty-cse.php"
+     }
+    },
+    {
+     "name": "Information Technology",
+     "url": "https://www.sonatech.ac.in/it"
+    },
+    {
+     "name": "Civil Engineering",
+     "url": "https://www.sonatech.ac.in/civil"
+    },
+    {
+     "name": "Fashion Technology",
+     "url": "https://www.sonatech.ac.in/ft"
+    },
+    {
+     "name": "Master of Business Administration",
+     "url": "https://www.sonabusinessschool.com/"
+    },
+    {
+     "name": "Master of Computer Applications",
+     "url": "https://www.sonatech.ac.in/mca"
+    },
+    {
+     "name": "Mathematics",
+     "url": "https://www.sonatech.ac.in/maths"
+    },
+    {
+     "name": "Science",
+     "url": "https://www.sonatech.ac.in/science"
+    },
+    {
+     "name": "English",
+     "url": "https://www.sonatech.ac.in/english"
+    },
+    {
+     "name": "General Engineering",
+     "url": "https://www.sonatech.ac.in/general-engineering"
+    }
+   ]
+  },
+  "Q7586207": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Civil Engineering",
+     "hod": {
+      "name": "Dr. E SAROJINI",
+      "source": "https://srec.ac.in/themes/frontend/document/nba/aicte-approvals/AICTE-Mandatory-Disclosure-2025-2026.pdf"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://srec.ac.in/department/mech",
+     "hod": {
+      "name": "Dr. P KARUPPUSWAMY",
+      "source": "https://srec.ac.in/themes/frontend/document/nba/aicte-approvals/AICTE-Mandatory-Disclosure-2025-2026.pdf"
+     }
+    },
+    {
+     "name": "Computer Science and Engineering",
+     "hod": {
+      "name": "Dr. M GEETHADEVASENA",
+      "source": "https://srec.ac.in/themes/frontend/document/nba/aicte-approvals/AICTE-Mandatory-Disclosure-2025-2026.pdf"
+     }
+    },
+    {
+     "name": "AI and Data Science",
+     "hod": {
+      "name": "Dr. V KARPAGAM",
+      "source": "https://srec.ac.in/themes/frontend/document/nba/aicte-approvals/AICTE-Mandatory-Disclosure-2025-2026.pdf"
+     }
+    },
+    {
+     "name": "M.Tech CSE",
+     "hod": {
+      "name": "Dr. A GRACESELVARANI",
+      "source": "https://srec.ac.in/themes/frontend/document/nba/aicte-approvals/AICTE-Mandatory-Disclosure-2025-2026.pdf"
+     }
+    },
+    {
+     "name": "Electronics and Communication Engg.",
+     "url": "https://srec.ac.in/department/ece",
+     "hod": {
+      "name": "Dr. M JAGADEESWARI",
+      "source": "https://srec.ac.in/themes/frontend/document/nba/aicte-approvals/AICTE-Mandatory-Disclosure-2025-2026.pdf"
+     }
+    },
+    {
+     "name": "Information Technology",
+     "url": "https://srec.ac.in/department/it",
+     "hod": {
+      "name": "Dr. N SUSILA",
+      "source": "https://srec.ac.in/themes/frontend/document/nba/aicte-approvals/AICTE-Mandatory-Disclosure-2025-2026.pdf"
+     }
+    },
+    {
+     "name": "Aeronautical Engineering",
+     "hod": {
+      "name": "Dr. P CHANDRAMOHAN",
+      "source": "https://srec.ac.in/themes/frontend/document/nba/aicte-approvals/AICTE-Mandatory-Disclosure-2025-2026.pdf"
+     }
+    },
+    {
+     "name": "Electrical & Electronics Engineering",
+     "url": "https://srec.ac.in/department/eee",
+     "hod": {
+      "name": "Dr. S. ALLIRANI",
+      "source": "https://srec.ac.in/department/eee"
+     }
+    },
+    {
+     "name": "Electronics and Instrumentation Engg.",
+     "hod": {
+      "name": "Dr. R SHANMUGASUNDARAM",
+      "source": "https://srec.ac.in/themes/frontend/document/nba/aicte-approvals/AICTE-Mandatory-Disclosure-2025-2026.pdf"
+     }
+    },
+    {
+     "name": "Biomedical Engineering",
+     "hod": {
+      "name": "Dr. N SATHISHKUMAR",
+      "source": "https://srec.ac.in/themes/frontend/document/nba/aicte-approvals/AICTE-Mandatory-Disclosure-2025-2026.pdf"
+     }
+    },
+    {
+     "name": "Nanoscience and Technology",
+     "hod": {
+      "name": "Dr. P MOORTHI",
+      "source": "https://srec.ac.in/themes/frontend/document/nba/aicte-approvals/AICTE-Mandatory-Disclosure-2025-2026.pdf"
+     }
+    },
+    {
+     "name": "Physics",
+     "hod": {
+      "name": "Dr. K UTHAYARANI",
+      "source": "https://srec.ac.in/themes/frontend/document/nba/aicte-approvals/AICTE-Mandatory-Disclosure-2025-2026.pdf"
+     }
+    },
+    {
+     "name": "English",
+     "hod": {
+      "name": "Dr. B VICHITRASIVAJI",
+      "source": "https://srec.ac.in/themes/frontend/document/nba/aicte-approvals/AICTE-Mandatory-Disclosure-2025-2026.pdf"
+     }
+    },
+    {
+     "name": "MBA",
+     "hod": {
+      "name": "Dr. R MARYMETILDA",
+      "source": "https://srec.ac.in/themes/frontend/document/nba/aicte-approvals/AICTE-Mandatory-Disclosure-2025-2026.pdf"
+     }
+    },
+    {
+     "name": "Robotics and Automation"
+    },
+    {
+     "name": "Chemistry"
+    },
+    {
+     "name": "Mathematics"
+    }
+   ]
+  },
+  "nirf-sri-sai-ram-institute-technology-tamil-nadu": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Computer Science Engineering",
+     "url": "https://cse.sairamit.edu.in/",
+     "hod": {
+      "name": "Dr. B. SREEDEVI",
+      "source": "https://sairamit.edu.in/administration/"
+     }
+    },
+    {
+     "name": "Electronics and Communication Engineering",
+     "url": "https://ece.sairamit.edu.in/",
+     "hod": {
+      "name": "Dr. G. THAMARAI SELVI",
+      "source": "https://sairamit.edu.in/administration/"
+     }
+    },
+    {
+     "name": "Electrical and Electronics Engineering",
+     "url": "https://eee.sairamit.edu.in/",
+     "hod": {
+      "name": "Dr. G. PRAKASH",
+      "source": "https://sairamit.edu.in/administration/"
+     }
+    },
+    {
+     "name": "Information Technology",
+     "url": "https://it.sairamit.edu.in/",
+     "hod": {
+      "name": "Dr. BRINDHA DEVI",
+      "source": "https://sairamit.edu.in/administration/"
+     }
+    },
+    {
+     "name": "Department of Humanities and Science",
+     "url": "https://hs.sairamit.edu.in/",
+     "hod": {
+      "name": "Mr. V. BALAJI",
+      "source": "https://sairamit.edu.in/administration/"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://mech.sairamit.edu.in/",
+     "hod": {
+      "name": "Dr.S.Murali",
+      "source": "https://sairamit.edu.in/administration/"
+     }
+    },
+    {
+     "name": "Computer and Communication Engineering (CCE)",
+     "url": "https://cce.sairamit.edu.in/"
+    },
+    {
+     "name": "Artificial Intelligence and Data Science",
+     "url": "https://ai.sairamit.edu.in/",
+     "hod": {
+      "name": "Dr.SUGANTHI.SU",
+      "source": "https://sairamit.edu.in/administration/"
+     }
+    },
+    {
+     "name": "CSE (Cyber Security)",
+     "url": "https://sc.sairamit.edu.in/"
+    },
+    {
+     "name": "Department of Management Studies",
+     "url": "https://mba.sairamit.edu.in/",
+     "hod": {
+      "name": "Dr. C.R. SENTHILNATHAN",
+      "source": "https://sairamit.edu.in/administration/"
+     }
+    }
+   ]
+  },
+  "nirf-sri-sairam-engineering-college-tamil-nadu": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "AI & DS",
+     "url": "https://ai.sairam.edu.in/",
+     "hod": {
+      "name": "Dr. Swagata Sarkar",
+      "email": "hod.ai@sairam.edu.in",
+      "source": "https://sairam.edu.in/people/"
+     }
+    },
+    {
+     "name": "ECE",
+     "url": "https://ece.sairam.edu.in/",
+     "hod": {
+      "name": "Dr. J. Thamil Selvi",
+      "email": "hod.ece@sairam.edu.in",
+      "source": "https://sairam.edu.in/people/"
+     }
+    },
+    {
+     "name": "MECH",
+     "url": "https://mech.sairam.edu.in/",
+     "hod": {
+      "name": "Dr. B. Vijaya Ramnath",
+      "email": "hod.mech@sairam.edu.in",
+      "source": "https://sairam.edu.in/wp-content/uploads/2026/02/SSEC-MD-Feb-2026.docx.pdf"
+     }
+    },
+    {
+     "name": "EIE",
+     "url": "https://eie.sairam.edu.in/",
+     "hod": {
+      "name": "Dr. K. Renganathan",
+      "email": "hod.ei@sairam.edu.in",
+      "source": "https://sairam.edu.in/people/"
+     }
+    },
+    {
+     "name": "CSE (IoT)",
+     "url": "https://iot.sairam.edu.in/"
+    },
+    {
+     "name": "M.Tech CSE",
+     "url": "https://mtechcse.sairam.edu.in/",
+     "hod": {
+      "name": "Dr.M.Nithya",
+      "email": "nithya.cse@sairam.edu.in",
+      "source": "https://sairam.edu.in/people/"
+     }
+    },
+    {
+     "name": "MZ (Mechatronics)",
+     "url": "https://mz.sairam.edu.in/"
+    },
+    {
+     "name": "CSBS",
+     "url": "https://csbs.sairam.edu.in/",
+     "hod": {
+      "name": "Dr. ANANTHI M",
+      "email": "hod.csbs@sairam.edu.in",
+      "source": "https://sairam.edu.in/people/"
+     }
+    },
+    {
+     "name": "IT",
+     "url": "https://it.sairam.edu.in/",
+     "hod": {
+      "name": "Dr. T. Sheela",
+      "email": "hod.it@sairam.edu.in",
+      "source": "https://sairam.edu.in/people/"
+     }
+    },
+    {
+     "name": "H & S",
+     "url": "https://hs.sairam.edu.in/",
+     "hod": {
+      "name": "Dr. S. Ramakrishnan",
+      "email": "hod.sh@sairam.edu.in",
+      "source": "https://sairam.edu.in/people/"
+     }
+    },
+    {
+     "name": "CIVIL",
+     "url": "https://civil.sairam.edu.in/",
+     "hod": {
+      "name": "Dr. R. Pamila",
+      "email": "hod.civil@sairam.edu.in",
+      "source": "https://sairam.edu.in/people/"
+     }
+    },
+    {
+     "name": "CSE (Cyber Security)",
+     "url": "https://sc.sairam.edu.in",
+     "hod": {
+      "name": "Dr.Soma Prathibha",
+      "email": "hod.sc@sairam.edu.in",
+      "source": "https://sairam.edu.in/people/"
+     }
+    },
+    {
+     "name": "MBA",
+     "url": "https://sims.sairam.edu.in/",
+     "hod": {
+      "name": "Dr. K. Maran",
+      "email": "hod.directorsims@sairam.edu.in",
+      "source": "https://sairam.edu.in/people/"
+     }
+    },
+    {
+     "name": "EEE",
+     "url": "https://eee.sairam.edu.in/",
+     "hod": {
+      "name": "Dr. R. Azhagumurugan",
+      "email": "hod.eee@sairam.edu.in",
+      "source": "https://sairam.edu.in/people/"
+     }
+    },
+    {
+     "name": "CSE",
+     "url": "https://cse.sairam.edu.in/",
+     "hod": {
+      "name": "Dr. B. Latha",
+      "email": "hod.cse@sairam.edu.in",
+      "source": "https://sairam.edu.in/people/"
+     }
+    },
+    {
+     "name": "ICE",
+     "url": "https://ice.sairam.edu.in/",
+     "hod": {
+      "name": "Ms. T. Mangayarkarasi",
+      "email": "hod.ice@sairam.edu.in",
+      "source": "https://sairam.edu.in/wp-content/uploads/2026/02/SSEC-MD-Feb-2026.docx.pdf"
+     }
+    },
+    {
+     "name": "CSE (AI & ML)",
+     "url": "https://aiml.sairam.edu.in/",
+     "hod": {
+      "name": "Dr. E. Priya",
+      "email": "hod.am@sairam.edu.in",
+      "source": "https://sairam.edu.in/wp-content/uploads/2026/02/SSEC-MD-Feb-2026.docx.pdf"
+     }
+    },
+    {
+     "name": "MU",
+     "url": "https://mu.sairam.edu.in/",
+     "hod": {
+      "name": "Dr. N. Mani",
+      "email": "hod.mu@sairam.edu.in",
+      "source": "https://sairam.edu.in/people/"
+     }
+    },
+    {
+     "name": "CCE",
+     "url": "https://cce.sairam.edu.in/"
+    }
+   ]
+  },
+  "Q7708635": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Applied Sciences",
+     "url": "http://www.tezu.ernet.in/appsc/",
+     "hod": {
+      "name": "Dr. Jwngsar Brahma",
+      "source": "https://www.tezu.ernet.in/soe/about-us.html"
+     }
+    },
+    {
+     "name": "Civil Engineering",
+     "url": "http://www.tezu.ernet.in/dcivil/",
+     "hod": {
+      "name": "Dr. Shailen Deka",
+      "email": "hodcivil@tezu.ernet.in",
+      "source": "https://www.tezu.ernet.in/dcivil/index.php"
+     }
+    },
+    {
+     "name": "Computer Sc. & Engineering",
+     "url": "http://www.tezu.ernet.in/dcompsc/",
+     "hod": {
+      "name": "Prof. Bhabesh Nath",
+      "source": "https://www.tezu.ernet.in/soe/about-us.html"
+     }
+    },
+    {
+     "name": "Design",
+     "url": "http://www.tezu.ernet.in/design/",
+     "hod": {
+      "name": "Prof. Partha Pratim Dutta",
+      "source": "https://www.tezu.ernet.in/soe/about-us.html"
+     }
+    },
+    {
+     "name": "Electrical Engineering",
+     "url": "http://www.tezu.ernet.in/dee/",
+     "hod": {
+      "name": "Dr. Md Rahat Mahboob",
+      "source": "https://www.tezu.ernet.in/soe/about-us.html"
+     }
+    },
+    {
+     "name": "Electronics & Comm. Engineering",
+     "url": "http://www.tezu.ernet.in/delect/",
+     "hod": {
+      "name": "Prof. Bhabesh Deka",
+      "email": "hod_ece@tezu.ernet.in",
+      "source": "http://www.tezu.ernet.in/delect/"
+     }
+    },
+    {
+     "name": "Energy",
+     "url": "http://www.tezu.ernet.in/dener/",
+     "hod": {
+      "name": "Prof. Rupam Kataki",
+      "source": "https://www.tezu.ernet.in/soe/about-us.html"
+     }
+    },
+    {
+     "name": "Food Engineering & Technology",
+     "url": "http://www.tezu.ernet.in/dfpt/",
+     "hod": {
+      "name": "Prof. Poonam Mishra",
+      "source": "https://www.tezu.ernet.in/soe/about-us.html"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "http://www.tezu.ernet.in/dmech/",
+     "hod": {
+      "name": "Prof. Tapan Kumar Gogoi",
+      "source": "https://www.tezu.ernet.in/soe/about-us.html"
+     }
+    },
+    {
+     "name": "Vocational Studies & Skill Development",
+     "url": "https://www.tezu.ernet.in/dvssd/",
+     "hod": {
+      "name": "Prof. Manuj Kumar Hazarika",
+      "source": "https://www.tezu.ernet.in/soe/about-us.html"
+     }
+    }
+   ]
+  },
+  "Q7907349": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "AE",
+     "url": "https://www.vnrvjiet.ac.in/departments/ae",
+     "hod": {
+      "name": "Dr. T. Srinivasa Rao",
+      "source": "https://vnrvjiet.ac.in/assets/images/ORGANIZATION-CHART.pdf"
+     }
+    },
+    {
+     "name": "CE",
+     "url": "https://www.vnrvjiet.ac.in/departments/civil",
+     "hod": {
+      "name": "Dr. A. Mallika",
+      "source": "https://vnrvjiet.ac.in/assets/images/ORGANIZATION-CHART.pdf"
+     }
+    },
+    {
+     "name": "ECE",
+     "url": "https://www.vnrvjiet.ac.in/departments/ece",
+     "hod": {
+      "name": "Dr. P.Kishore",
+      "email": "ecehead@vnrvjiet.in",
+      "source": "https://www.vnrvjiet.ac.in/departments/ece"
+     }
+    },
+    {
+     "name": "ME",
+     "url": "https://www.vnrvjiet.ac.in/departments/mech",
+     "hod": {
+      "name": "Dr.B. Satyanarayana",
+      "source": "https://vnrvjiet.ac.in/assets/images/ORGANIZATION-CHART.pdf"
+     }
+    },
+    {
+     "name": "EIE",
+     "url": "https://www.vnrvjiet.ac.in/departments/ei",
+     "hod": {
+      "name": "Dr. S. Rajendra Prasad",
+      "source": "https://vnrvjiet.ac.in/assets/images/ORGANIZATION-CHART.pdf"
+     }
+    },
+    {
+     "name": "IT",
+     "url": "https://www.vnrvjiet.ac.in/departments/it",
+     "hod": {
+      "name": "Dr. N Mangathayaru",
+      "email": "ithead@vnrvjiet.in",
+      "source": "https://www.vnrvjiet.ac.in/departments/it"
+     }
+    },
+    {
+     "name": "EEE",
+     "url": "https://www.vnrvjiet.ac.in/departments/eee",
+     "hod": {
+      "name": "Dr. V. Ramesh Babu",
+      "email": "eeehead@vnrvjiet.in",
+      "source": "https://www.vnrvjiet.ac.in/departments/eee"
+     }
+    },
+    {
+     "name": "H&S",
+     "hod": {
+      "name": "Dr. T. Jayashree",
+      "source": "https://vnrvjiet.ac.in/assets/images/ORGANIZATION-CHART.pdf"
+     }
+    },
+    {
+     "name": "CSE, CSBS",
+     "url": "https://www.vnrvjiet.ac.in/departments/cse",
+     "hod": {
+      "name": "Dr. Vadlana Baby",
+      "email": "csehead@vnrvjiet.in",
+      "source": "https://www.vnrvjiet.ac.in/departments/cse"
+     }
+    },
+    {
+     "name": "CSE (DS, CS & AIDS)",
+     "url": "https://www.vnrvjiet.ac.in/departments/cse-ds",
+     "hod": {
+      "name": "Dr. M. Raja Sekar",
+      "source": "https://vnrvjiet.ac.in/assets/images/ORGANIZATION-CHART.pdf"
+     }
+    },
+    {
+     "name": "CSE (AIML&IOT)",
+     "url": "https://www.vnrvjiet.ac.in/departments/cse-aiml",
+     "hod": {
+      "name": "Dr. N. Sandhya",
+      "source": "https://vnrvjiet.ac.in/assets/images/ORGANIZATION-CHART.pdf"
+     }
+    },
+    {
+     "name": "Biotechnology",
+     "url": "https://www.vnrvjiet.ac.in/departments/biotech"
+    },
+    {
+     "name": "Chemistry",
+     "url": "https://www.vnrvjiet.ac.in/departments/chemistry"
+    },
+    {
+     "name": "English",
+     "url": "https://www.vnrvjiet.ac.in/departments/english"
+    },
+    {
+     "name": "Mathematics & Management Sciences",
+     "url": "https://www.vnrvjiet.ac.in/departments/maths"
+    },
+    {
+     "name": "Physics",
+     "url": "https://www.vnrvjiet.ac.in/departments/physics"
+    }
+   ]
+  },
+  "nirf-vardhaman-college-engineering-telangana": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "CSE",
+     "hod": {
+      "name": "Dr. Y. Vijayalata",
+      "source": "https://vardhaman.org/the-core-team/"
+     }
+    },
+    {
+     "name": "INF",
+     "hod": {
+      "name": "Dr. Srinivasulu Gogula",
+      "source": "https://vardhaman.org/the-core-team/"
+     }
+    },
+    {
+     "name": "CSM",
+     "hod": {
+      "name": "Prof. M. A. Jabbar",
+      "source": "https://vardhaman.org/the-core-team/"
+     }
+    },
+    {
+     "name": "CSD",
+     "hod": {
+      "name": "Dr. Shanthi Makka",
+      "source": "https://vardhaman.org/the-core-team/"
+     }
+    },
+    {
+     "name": "ECE",
+     "hod": {
+      "name": "Dr. M. NAGARJUNA",
+      "source": "https://vardhaman.org/the-core-team/"
+     }
+    },
+    {
+     "name": "EEE",
+     "hod": {
+      "name": "Dr. S. Ravivarman",
+      "source": "https://vardhaman.org/the-core-team/"
+     }
+    },
+    {
+     "name": "MEC",
+     "hod": {
+      "name": "Dr. P. Venkateswar Reddy",
+      "source": "https://vardhaman.org/the-core-team/"
+     }
+    },
+    {
+     "name": "CIV",
+     "url": "https://civil.vardhaman.org/faculty/",
+     "hod": {
+      "name": "Dr. V. Srinivasa Reddy",
+      "source": "https://vardhaman.org/the-core-team/"
+     }
+    },
+    {
+     "name": "MBA",
+     "hod": {
+      "name": "Sri. Manish K Srivastava",
+      "source": "https://vardhaman.org/the-core-team/"
+     }
+    },
+    {
+     "name": "Physics",
+     "hod": {
+      "name": "Dr. Dadamiah PMD Shaik",
+      "source": "https://vardhaman.org/the-core-team/"
+     }
+    },
+    {
+     "name": "Chemistry",
+     "hod": {
+      "name": "Dr. A. Kishore Kumar",
+      "source": "https://vardhaman.org/the-core-team/"
+     }
+    },
+    {
+     "name": "English",
+     "hod": {
+      "name": "Dr. V Parvathi",
+      "source": "https://vardhaman.org/the-core-team/"
+     }
+    },
+    {
+     "name": "Mathematics",
+     "hod": {
+      "name": "Dr. Vanga Kavitha",
+      "source": "https://vardhaman.org/the-core-team/"
+     }
+    }
+   ]
+  },
+  "Q7918113": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Architecture",
+     "url": "https://www.vssut.ac.in/department/architecture/",
+     "hod": {
+      "name": "Dr. Bharati Mohapatra",
+      "email": "hod_architecture@vssut.ac.in",
+      "source": "https://www.vssut.ac.in/department/architecture/"
+     }
+    },
+    {
+     "name": "Biomedical Engineering",
+     "hod": {
+      "name": "Prof. Susanta Kumar Paikray",
+      "source": "https://vssut.ac.in/pages/head-of-department"
+     }
+    },
+    {
+     "name": "Chemical Engineering",
+     "url": "https://www.vssut.ac.in/department/chemical-engineering/",
+     "hod": {
+      "name": "Prof. Priyaranjan Mohapatra",
+      "email": "priya_chem@vssut.ac.in",
+      "source": "https://www.vssut.ac.in/department/chemical-engineering/"
+     }
+    },
+    {
+     "name": "Chemistry",
+     "url": "https://www.vssut.ac.in/department/chemistry/",
+     "hod": {
+      "name": "Dr. Trinath Biswal",
+      "email": "head_chem@vssut.ac.in",
+      "source": "https://www.vssut.ac.in/department/chemistry/"
+     }
+    },
+    {
+     "name": "Civil Engineering",
+     "url": "https://www.vssut.ac.in/department/civil-engineering/",
+     "hod": {
+      "name": "Prof. Anil Kumar Kar",
+      "email": "anilkarhy@gmail.com",
+      "source": "https://www.vssut.ac.in/department/civil-engineering/"
+     }
+    },
+    {
+     "name": "Computer Science & Engineering",
+     "url": "https://www.vssut.ac.in/department/computer-science-and-engineering/",
+     "hod": {
+      "name": "Prof. Himansu Sekhar Behera",
+      "email": "headcse@vssut.ac.in",
+      "source": "https://www.vssut.ac.in/department/computer-science-and-engineering/"
+     }
+    },
+    {
+     "name": "Electrical Engineering",
+     "url": "https://www.vssut.ac.in/department/electrical-engineering/",
+     "hod": {
+      "name": "Dr. Manish Tripathy",
+      "email": "mtripathy_ee@vssut.ac.in",
+      "source": "https://www.vssut.ac.in/department/electrical-engineering/"
+     }
+    },
+    {
+     "name": "Electrical & Electronics Engineering",
+     "url": "https://www.vssut.ac.in/department/electrical-electronics-engineering/",
+     "hod": {
+      "name": "Dr. Gyan Ranjan Biswal",
+      "email": "hod_eee@vssut.ac.in",
+      "source": "https://www.vssut.ac.in/department/electrical-electronics-engineering/"
+     }
+    },
+    {
+     "name": "Electronics & TC Engineering",
+     "url": "https://www.vssut.ac.in/department/electronics-and-tele-communication/",
+     "hod": {
+      "name": "Dr. Nilamani Bhoi",
+      "email": "nbhoi_etc@vssut.ac.in",
+      "source": "https://www.vssut.ac.in/department/electronics-and-tele-communication/"
+     }
+    },
+    {
+     "name": "Humanities",
+     "url": "https://www.vssut.ac.in/department/humanities/",
+     "hod": {
+      "name": "Dr. Debasis Mishra",
+      "email": "debasisuce@gmail.com",
+      "source": "https://www.vssut.ac.in/department/humanities/"
+     }
+    },
+    {
+     "name": "Mathematics",
+     "url": "https://www.vssut.ac.in/department/mathematics/",
+     "hod": {
+      "name": "Prof. Jayaprakash Panda",
+      "email": "jppanda_math@vssut.ac.in",
+      "source": "https://www.vssut.ac.in/department/mathematics/"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://www.vssut.ac.in/department/mechanical-engineering/",
+     "hod": {
+      "name": "Dr. Prasanta Kumar Pradhan",
+      "email": "pkpradhan_me@vssut.ac.in",
+      "source": "https://www.vssut.ac.in/department/mechanical-engineering/"
+     }
+    },
+    {
+     "name": "Metallurgy & Material Engineering",
+     "url": "https://www.vssut.ac.in/department/metallurgical-materials-engineering/",
+     "hod": {
+      "name": "Dr. Sushant Kumar BadJena",
+      "email": "head_metallurgy@vssut.ac.in",
+      "source": "https://www.vssut.ac.in/department/metallurgical-materials-engineering/"
+     }
+    },
+    {
+     "name": "Physics",
+     "url": "https://www.vssut.ac.in/department/physics/",
+     "hod": {
+      "name": "Dr. Sunanda Kumari Patri",
+      "email": "head_phy@vssut.ac.in",
+      "source": "https://www.vssut.ac.in/department/physics/"
+     }
+    },
+    {
+     "name": "Production Engineering",
+     "url": "https://www.vssut.ac.in/department/production-engineering/",
+     "hod": {
+      "name": "Dr. Pankaj Charan Jena",
+      "email": "pcjena_pe@vssut.ac.in",
+      "source": "https://www.vssut.ac.in/department/production-engineering/"
+     }
+    },
+    {
+     "name": "Safety and Fire Engineering",
+     "hod": {
+      "name": "Prof. Siddharth Panda",
+      "source": "https://vssut.ac.in/pages/head-of-department"
+     }
+    }
+   ]
+  },
+  "nirf-velagapudi-ramakrishna-siddhartha-engineering-college-andhra-pradesh": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Department of Computer Science and Engineering",
+     "url": "https://siddhartha.edu.in/departments/cse/",
+     "hod": {
+      "name": "Dr. D. Rajeswara Rao",
+      "email": "hodcse@vrsiddhartha.ac.in",
+      "source": "https://siddhartha.edu.in/wp-content/uploads/2025/09/1.-Dr.-D.-Rajeswara-Rao1.pdf"
+     }
+    },
+    {
+     "name": "Department of Electronics and Communication Engineering",
+     "url": "https://siddhartha.edu.in/departments/ece",
+     "hod": {
+      "name": "Dr. D. Venkata Rao",
+      "email": "hodece@vrsiddhartha.ac.in",
+      "source": "https://siddhartha.edu.in/wp-content/uploads/2025/09/Dr.-D-Venkata-Rao.pdf"
+     }
+    },
+    {
+     "name": "Department of Electrical and Electronics Engineering",
+     "url": "https://siddhartha.edu.in/departments/eee",
+     "hod": {
+      "name": "Dr. P V R L Narasimham",
+      "source": "https://siddhartha.edu.in/departments/eee"
+     }
+    },
+    {
+     "name": "Department of Electronics and Instrumentation Engineering",
+     "url": "https://siddhartha.edu.in/departments/eie",
+     "hod": {
+      "name": "Dr. G.N. Swamy",
+      "email": "hodeie@vrsiddhartha.ac.in",
+      "source": "https://siddhartha.edu.in/wp-content/uploads/2025/09/1.Dr_.G.N.Swamy_.pdf"
+     }
+    },
+    {
+     "name": "Department of Mechanical Engineering",
+     "url": "https://siddhartha.edu.in/departments/me",
+     "hod": {
+      "name": "Dr. N. Ravi Kumar",
+      "email": "nravikumar@vrsiddhartha.ac.in",
+      "source": "https://siddhartha.edu.in/wp-content/uploads/2025/12/Dr.-N.-RAVI-KUMAR.pdf"
+     }
+    },
+    {
+     "name": "Department of Civil Engineering",
+     "url": "https://siddhartha.edu.in/departments/ce",
+     "hod": {
+      "name": "Dr. V. Mallikarjuna",
+      "email": "hodce@vrsiddhartha.ac.in",
+      "source": "https://siddhartha.edu.in/wp-content/uploads/2026/07/Faculty-Profile-Dr.-V.-Mallikarjuna.pdf"
+     }
+    },
+    {
+     "name": "Department of Artificial Intelligence",
+     "url": "https://siddhartha.edu.in/departments/ai",
+     "hod": {
+      "name": "Dr. M. Suneetha",
+      "source": "https://siddhartha.edu.in/departments/ai"
+     }
+    },
+    {
+     "name": "Department of Chemistry",
+     "url": "https://siddhartha.edu.in/departments/chemistry/",
+     "hod": {
+      "name": "Dr. Ch. Kavitha",
+      "source": "https://siddhartha.edu.in/deans/"
+     }
+    },
+    {
+     "name": "Department of Mathematics",
+     "url": "https://siddhartha.edu.in/departments/maths/",
+     "hod": {
+      "name": "Dr. Ch. Baby Rani",
+      "source": "https://siddhartha.edu.in/deans/"
+     }
+    },
+    {
+     "name": "Department of Physics",
+     "url": "https://siddhartha.edu.in/departments/physics/",
+     "hod": {
+      "name": "Dr. K. Narendra",
+      "source": "https://siddhartha.edu.in/deans/"
+     }
+    },
+    {
+     "name": "Department of English",
+     "url": "https://siddhartha.edu.in/departments/english/"
+    },
+    {
+     "name": "Department of Computer Applications (MCA)",
+     "url": "https://siddhartha.edu.in/departments/mca",
+     "hod": {
+      "name": "Dr. V. Esther Jyothi",
+      "source": "https://siddhartha.edu.in/deans/"
+     }
+    }
+   ]
+  },
+  "nirf-U-0491": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Department of Artificial Intelligence and Machine Learning",
+     "hod": {
+      "name": "Dr. K. Ulaga Priya",
+      "source": "https://vistas.ac.in/school-of-engineering-technology/"
+     }
+    },
+    {
+     "name": "Department of Bioengineering",
+     "hod": {
+      "name": "Dr. P. Brindha Devi",
+      "source": "https://vistas.ac.in/school-of-engineering-technology/"
+     }
+    },
+    {
+     "name": "Department of Biomedical Engineering",
+     "hod": {
+      "name": "Dr. R.J. Hemalatha",
+      "source": "https://vistas.ac.in/school-of-engineering-technology/"
+     }
+    },
+    {
+     "name": "Department of Civil Engineering",
+     "hod": {
+      "name": "Dr. M.K. Soundarya",
+      "source": "https://vistas.ac.in/school-of-engineering-technology/"
+     }
+    },
+    {
+     "name": "Department of Computer Science and Engineering",
+     "hod": {
+      "name": "Dr. S. Sridevi",
+      "source": "https://vistas.ac.in/school-of-engineering-technology/"
+     }
+    },
+    {
+     "name": "Department of Data Science and Information Technology",
+     "hod": {
+      "name": "Dr. A. Packialatha",
+      "source": "https://vistas.ac.in/school-of-engineering-technology/"
+     }
+    },
+    {
+     "name": "Department of Electrical and Electronics Engineering",
+     "hod": {
+      "name": "Dr. S. Pradeep Kumar",
+      "source": "https://vistas.ac.in/school-of-engineering-technology/"
+     }
+    },
+    {
+     "name": "Department of Electronics and Communication Engineering",
+     "hod": {
+      "name": "Dr. A. Vijayalakshmi",
+      "source": "https://vistas.ac.in/school-of-engineering-technology/"
+     }
+    },
+    {
+     "name": "Department of Mechanical Engineering",
+     "hod": {
+      "name": "Dr. R. Sridhar",
+      "source": "https://vistas.ac.in/school-of-engineering-technology/"
+     }
+    }
+   ]
+  },
+  "nirf-vignan-institute-technology-and-science-telangana": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "CSE",
+     "url": "https://vignanits.ac.in/academics/departments/cse.php"
+    },
+    {
+     "name": "CSE (AI & ML)",
+     "url": "https://vignanits.ac.in/academics/departments/cse-aiml.php"
+    },
+    {
+     "name": "CSE (Data Science)",
+     "url": "https://vignanits.ac.in/academics/departments/cse-ds.php"
+    },
+    {
+     "name": "CSE (IT)",
+     "url": "https://vignanits.ac.in/academics/departments/cse-it.php"
+    },
+    {
+     "name": "AI & ML",
+     "url": "https://vignanits.ac.in/academics/departments/aiml.php"
+    },
+    {
+     "name": "AI & DS",
+     "url": "https://vignanits.ac.in/academics/departments/aids.php"
+    },
+    {
+     "name": "EIE",
+     "url": "https://vignanits.ac.in/academics/departments/eie.php"
+    },
+    {
+     "name": "ECE",
+     "url": "https://vignanits.ac.in/academics/departments/ece.php"
+    },
+    {
+     "name": "EEE",
+     "url": "https://vignanits.ac.in/academics/departments/eee.php"
+    },
+    {
+     "name": "Mechanical",
+     "url": "https://vignanits.ac.in/academics/departments/mech.php"
+    },
+    {
+     "name": "Civil",
+     "url": "https://vignanits.ac.in/academics/departments/civil.php"
+    },
+    {
+     "name": "BS&H",
+     "url": "https://vignanits.ac.in/academics/departments/bsh.php"
+    }
+   ]
+  },
+  "Q7936658": {
+   "checkedAt": "2026-12-13",
+   "headTitle": "Chairperson",
+   "departments": [
+    {
+     "name": "Aerospace Engineering",
+     "url": "https://vtu.ac.in/%e0%b2%8f%e0%b2%b0%e0%b3%8b%e0%b2%b8%e0%b3%8d%e0%b2%aa%e0%b3%87%e0%b2%b8%e0%b3%8d-%e0%b2%8e%e0%b2%82%e0%b2%9c%e0%b2%bf%e0%b2%a8%e0%b2%bf%e0%b2%af%e0%b2%b0%e0%b2%bf%e0%b2%82%e0%b2%97%e0%b3%8d-kn/"
+    },
+    {
+     "name": "Applied Sciences",
+     "url": "https://vtu.ac.in/%e0%b2%85%e0%b2%a8%e0%b3%8d%e0%b2%b5%e0%b2%af%e0%b2%bf%e0%b2%95-%e0%b2%b5%e0%b2%bf%e0%b2%9c%e0%b3%8d%e0%b2%9e%e0%b2%be%e0%b2%a8-kn/"
+    },
+    {
+     "name": "Civil Engineering",
+     "url": "https://vtu.ac.in/%e0%b2%b8%e0%b2%bf%e0%b2%b5%e0%b2%bf%e0%b2%b2%e0%b3%8d-%e0%b2%8e%e0%b2%82%e0%b2%9c%e0%b2%bf%e0%b2%a8%e0%b2%bf%e0%b2%af%e0%b2%b0%e0%b2%bf%e0%b2%82%e0%b2%97%e0%b3%8d-kn/"
+    },
+    {
+     "name": "Computer Science and Engineering",
+     "url": "https://vtu.ac.in/%e0%b2%95%e0%b2%82%e0%b2%aa%e0%b3%8d%e0%b2%af%e0%b3%82%e0%b2%9f%e0%b2%b0%e0%b3%8d-%e0%b2%b8%e0%b2%be%e0%b2%af%e0%b2%bf%e0%b2%a8%e0%b3%8d%e0%b2%b8%e0%b3%8d-%e0%b2%ae%e0%b2%a4%e0%b3%8d%e0%b2%a4%e0%b3%81/",
+     "hod": {
+      "name": "ಡಾ.ಎಸ್.ಎ.ಅಂಗಡಿ",
+      "email": "chair.cse@vtu.ac.in",
+      "source": "https://vtu.ac.in/%e0%b2%95%e0%b2%82%e0%b2%aa%e0%b3%8d%e0%b2%af%e0%b3%82%e0%b2%9f%e0%b2%b0%e0%b3%8d-%e0%b2%b8%e0%b2%be%e0%b2%af%e0%b2%bf%e0%b2%a8%e0%b3%8d%e0%b2%b8%e0%b3%8d-%e0%b2%ae%e0%b2%a4%e0%b3%8d%e0%b2%a4%e0%b3%81/"
+     }
+    },
+    {
+     "name": "Electronics and Communication Engineering",
+     "url": "https://vtu.ac.in/%e0%b2%8e%e0%b2%b2%e0%b3%86%e0%b2%95%e0%b3%8d%e0%b2%9f%e0%b3%8d%e0%b2%b0%e0%b2%be%e0%b2%a8%e0%b2%bf%e0%b2%95%e0%b3%8d%e0%b2%b8%e0%b3%8d-%e0%b2%ae%e0%b2%a4%e0%b3%8d%e0%b2%a4%e0%b3%81-%e0%b2%95%e0%b2%ae/",
+     "hod": {
+      "name": "ಡಾ.ಮೇಘನಾ ಕುಲಕರ್ಣಿ",
+      "email": "meghanak@vtu.ac.in",
+      "source": "https://vtu.ac.in/%e0%b2%8e%e0%b2%b2%e0%b3%86%e0%b2%95%e0%b3%8d%e0%b2%9f%e0%b3%8d%e0%b2%b0%e0%b2%be%e0%b2%a8%e0%b2%bf%e0%b2%95%e0%b3%8d%e0%b2%b8%e0%b3%8d-%e0%b2%ae%e0%b2%a4%e0%b3%8d%e0%b2%a4%e0%b3%81-%e0%b2%95%e0%b2%ae/"
+     }
+    },
+    {
+     "name": "Mechanical Engineering",
+     "url": "https://vtu.ac.in/%e0%b2%ae%e0%b3%86%e0%b2%95%e0%b3%8d%e0%b2%af%e0%b2%be%e0%b2%a8%e0%b2%bf%e0%b2%95%e0%b2%b2%e0%b3%8d-%e0%b2%8e%e0%b2%82%e0%b2%9c%e0%b2%bf%e0%b2%a8%e0%b2%bf%e0%b2%af%e0%b2%b0%e0%b2%bf%e0%b2%82%e0%b2%97/"
+    },
+    {
+     "name": "Management Studies",
+     "url": "https://vtu.ac.in/%e0%b2%ae%e0%b3%8d%e0%b2%af%e0%b2%be%e0%b2%a8%e0%b3%87%e0%b2%9c%e0%b2%ae%e0%b3%86%e0%b2%82%e0%b2%9f-%e0%b2%b8%e0%b3%8d%e0%b2%9f%e0%b2%a1%e0%b3%80%e0%b2%b8%e0%b3%8d/"
+    }
+   ]
+  },
+  "Q8052911": {
+   "checkedAt": "2026-12-13",
+   "departments": [
+    {
+     "name": "Computer Technology",
+     "url": "https://ycce.edu/computer-technology-about-department/",
+     "hod": {
+      "name": "Dr. Kavita R. Singh",
+      "source": "https://ycce.edu/computer-technology-about-department/"
+     }
+    },
+    {
+     "name": "Applied Sciences",
+     "url": "https://ycce.edu/applied-sciences-about-department/"
+    }
+   ]
   }
  }
 }
