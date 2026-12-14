@@ -57,7 +57,7 @@ Pushing works again as of 2026-12-13. The site is served from `main`. A session 
 | Path | What it is |
 |---|---|
 | `index.html`, `app.js`, `style.css` | The site. Three.js 0.170 from jsDelivr via importmap. |
-| `data/institutes.json` | 734 colleges. Built by `scripts/fetch-institutes.mjs` from Wikipedia ranking infoboxes (NIRF) and Wikidata (website, location, logo). |
+| `data/institutes.json` | 2,248 universities and colleges. Built by `scripts/fetch-institutes.mjs` from Wikipedia ranking infoboxes (NIRF) and Wikidata (website, location, logo). |
 | `data/submissions.json` | Approved community entries, merged by name at load time. Approve by pasting the issue's JSON here. |
 | `data/departments.json` | Departments and head (HOD) names and emails for 328 colleges: 287 of the 300 colleges in NIRF Engineering 2025 (ranks 1 to 100 and the 101-150, 151-200 and 201-300 bands) and 41 of the 42 other colleges in the NIRF Overall 2025 top 100, read from each college's own site on 2026-12-13 and 14 (each college's date is in `checkedAt`), with a source link per entry (format in README). |
 | `data/departments-review.md` | Colleges with missing or doubtful department data, to fix by hand. **Keep it up to date with every new batch** (owner's request); the owner will fill it in at the end. |
