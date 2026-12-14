@@ -4,7 +4,7 @@ Kept up to date with every batch of department data (last batch read 2026-12-14)
 
 Status: **missing** = nothing could be read; **gaps** = some departments have no head email; **check** = all departments have an email but something looks off.
 
-Colleges covered so far: all 300 of NIRF Engineering 2025 (ranks 1 to 100 and the 101-150, 151-200 and 201-300 bands) and the 42 other colleges in NIRF Overall 2025 ranks 1 to 100 that had no department data (342 colleges; ICT Mumbai is in both lists and is listed here under its Overall rank). With data: 328. Departments: 4811. With a head email: 1950. Entries headed "Overall N" are NIRF Overall 2025 ranks; the rest are NIRF Engineering 2025 ranks.
+Colleges covered so far: all 300 of NIRF Engineering 2025 (ranks 1 to 100 and the 101-150, 151-200 and 201-300 bands), the 42 other colleges in NIRF Overall 2025 ranks 1 to 100 that had no department data, and the 53 colleges in the NIRF Overall 2025 101-150 and 151-200 bands that had none (392 colleges; ICT Mumbai and Banasthali Vidyapith are in both the Engineering and the Overall lists and are listed here under their Overall rank or band). With data: 376. Departments: 6186. With a head email: 2463. Entries headed "Overall N" are NIRF Overall 2025 ranks, and "Overall 101-150" or "Overall 151-200" its bands; the rest are NIRF Engineering 2025 ranks.
 
 ## 1. Indian Institute of Technology Madras (gaps)
 Official site: https://www.iitm.ac.in
@@ -456,12 +456,6 @@ Official site: https://www.nsut.ac.in
 - Information Technology (Main Campus): The page shows 'sushma[dot]nagpal[at]nsut[dot]ac[dot]in' (converted here). The name is spelled 'Sushama' but the email reads 'sushma'.
 - Instrumentation and Control Engineering (Main Campus): Obfuscated on the page as 'asha[dot]rani[at]nsut[dot]ac[dot]in' (converted). Designation 'Professor and Head'.
 - Pages used: https://nsut.ac.in/en/department/contact/40 , https://nsut.ac.in/en/department/contact/42
-
-## 71. Banasthali Vidyapith (missing)
-Official site: https://www.banasthali.org/
-
-- Nothing could be read: fetch_refused.
-- Site was unreachable by fetch and browser; try the department contact_us pages under banasthali.org/banasthali/wcms/en/home/lower-menu/faculties/ by hand.
 
 ## 72. Indian Institute of Technology Bhilai (gaps)
 Official site: https://www.iitbhilai.ac.in
@@ -1702,12 +1696,6 @@ Official site: https://msubaroda.ac.in
 - Water Resources Engineering and Management Institute (WREMI): Head is titled Director, not HOD.
 - Pages used: https://msubaroda.ac.in/academics/FTE/HeadsoftheDepartments
 
-## Band 101-150: Maharishi Markandeshwar University, Mullana (missing)
-Official site: https://www.mmumullana.org/
-
-- Nothing could be read: no_department_list_found.
-- HOD data may be in the MMEC mandatory disclosure PDF (https://mmumullana.org/wp-content/uploads/2026/02/Mandatory-disclosure-2025.pdf), which could not be read.
-
 ## Band 201-300: Maharshi Dayanand University (gaps)
 Official site: https://mdu.ac.in
 
@@ -1756,12 +1744,6 @@ Official site: https://mallareddyecw.com
 - No head email for 10 of 10: Computer Science and Engineering, CSE - Artificial Intelligence & Machine Learning, CSE - Data Science, CSE - Cyber Security, CSE - Internet of Things, Information Technology, Electronics and Communication Engineering, Electrical and Electronics Engineering, Humanities and Sciences (H & S), Master of Business Administration.
 - No HOD emails on the HOD pages checked (names only); HOD pages of the other 8 departments not checked.
 - Pages used: https://mallareddyecw.com/Home/CSEHOD , https://mallareddyecw.com/Home/ECEHOD
-
-## Band 101-150: Manav Rachna International Institute of Research and Studies (missing)
-Official site: https://manavrachna.edu.in/
-
-- Nothing could be read: fetch_refused.
-- Retry the per-department hods-message pages (CSE, ME, Applied Science, Biotechnology, ECE, Civil) when the redirect loop is fixed.
 
 ## Band 201-300: Manav Rachna University (gaps)
 Official site: https://manavrachna.edu.in/mru
@@ -3091,3 +3073,662 @@ Official site: https://aiimsbhubaneswar.nic.in
 - Heads for the remaining 38 departments are on each department page (category_department/<name>/); department pages show no head emails.
 - Pediatrics: Head and email read from the RTI designated-officers list (undated, uploaded 2026-06), not from the department page.
 - Pages used: https://aiimsbhubaneswar.nic.in/category_department/anatomy/ , https://aiimsbhubaneswar.nic.in/category_department/biochemistry/ , https://aiimsbhubaneswar.nic.in/category_department/general-medicine/
+
+## Overall 101-150: Acharya Nagarjuna University (missing)
+Official site: https://www.nagarjunauniversity.ac.in
+
+- Nothing could be read: The anu.ac.in address on record shows a suspended hosting account; nagarjunauniversity.ac.in is a JavaScript app that WebFetch cannot read, and the cloud browser was shown a page saying the request was blocked..
+- Open nagarjunauniversity.ac.in in a normal browser and copy the university college departments and their heads; confirm whether acharyanagarjunauniversity.in is an official university domain.
+
+## Overall 101-150: All India Institute of Medical Sciences Raipur (gaps)
+Official site: https://www.aiimsraipur.edu.in/
+
+- No head email for 42 of 43: Anatomy, Physiology, Biochemistry, Pharmacology, Microbiology, Pathology and Laboratory Medicine, Forensic Medicine and Toxicology, Community and Family Medicine, Transfusion Medicine and Blood Bank, General Surgery, Obstetrics and Gynaecology, Paediatrics, Orthopaedics, Ophthalmology, ENT (Otorhinolaryngology), Anaesthesiology, Dermatology, Psychiatry, Pulmonary Medicine and TB, Radio-Diagnosis, Radiotherapy (Radiation Oncology), Dentistry, Trauma and Emergency, Physical Medicine and Rehabilitation, Nuclear Medicine, Cardiology, Cardiothoracic and Vascular Surgery, Neurology, Neurosurgery, Nephrology, Urology, Neonatology, Paediatric Surgery, Endocrinology and Metabolism, Gastroenterology, Surgical Gastroenterology, Medical Oncology, Surgical Oncology, Clinical Haematology, Burns and Plastic Surgery, School of Public Health, Ayush (Ayurveda, Yoga and Naturopathy, Unani, Siddha, Homoeopathy).
+- Heads of most departments are not marked on the public faculty pages; a person would need to check each department's page or the latest annual report for current heads.
+- Anatomy; Physiology: Pre-clinical. The faculty list for this department marks no one as head and prints no emails.
+- Biochemistry: Pre-clinical. Described as Professor and Head of Biochemistry on the Deans page, where she is also Dean (Academics); her Dean address dean@aiimsraipur.edu.in is on the contact page but is an office address.
+- Pharmacology; Community and Family Medicine: Para-clinical. The faculty list for this department marks no one as head and prints no emails.
+- Microbiology; Pathology and Laboratory Medicine; Forensic Medicine and Toxicology: Para-clinical. Head not identified on the pages read.
+- Transfusion Medicine and Blood Bank; Orthopaedics; Ophthalmology; ENT (Otorhinolaryngology); Anaesthesiology; Dermatology; Psychiatry; Pulmonary Medicine and TB; Radio-Diagnosis; Radiotherapy (Radiation Oncology); Dentistry; Trauma and Emergency; Physical Medicine and Rehabilitation; Nuclear Medicine: Clinical. Head not identified on the pages read.
+- General Medicine: Clinical. Marked Professor and Head on the faculty list.
+- General Surgery; Obstetrics and Gynaecology; Paediatrics: Clinical. The faculty list for this department marks no one as head and prints no emails.
+- Cardiology; Cardiothoracic and Vascular Surgery; Neurology; Neurosurgery; Nephrology; Urology; Neonatology; Paediatric Surgery; Endocrinology and Metabolism; Gastroenterology; Surgical Gastroenterology; Medical Oncology; Surgical Oncology; Clinical Haematology; Burns and Plastic Surgery: Super-specialty. Head not identified on the pages read.
+- School of Public Health; Ayush (Ayurveda, Yoga and Naturopathy, Unani, Siddha, Homoeopathy): Other. Head not identified on the pages read.
+- Pages used: https://www.aiimsraipur.edu.in/user/deans_and_associate_deans.php , https://www.aiimsraipur.edu.in/user/faculty-members.php?depart=General+Medicine
+
+## Overall 101-150: All India Institute of Medical Sciences, Bhopal (missing)
+Official site: https://aiimsbhopal.edu.in
+
+- Nothing could be read: Official site did not answer: the cloud browser got a connection timeout and the fetch tool could not read the site's robots.txt; only a stored copy of the home page (no links) came back..
+- Open aiimsbhopal.edu.in from a normal connection and copy the departments and heads from the Departments menu.
+
+## Overall 101-150: All India Institute of Medical Sciences, Jodhpur (gaps)
+Official site: https://aiimsjodhpur.edu.in
+
+- No head email for 1 of 17: Surgical Gastroenterology.
+- Open https://aiimsjodhpur.edu.in/departments.php when the site is up to fill the roughly 25 departments missing here (e.g. Anatomy, Pathology, Microbiology, Pharmacology, General Medicine, Paediatrics, Obstetrics and Gynaecology, Orthopaedics, ENT, Radiology) and to confirm the heads below are current.
+- 8 head email(s) are personal webmail addresses (gmail, yahoo and the like) as printed on the official page; check they are current: Biochemistry, Cardiothoracic and Vascular Surgery, Dentistry, Endocrinology, Paediatric Surgery, Physiology, Psychiatry, Urology.
+- Printed with a likely typo on the official page, kept as printed: jhadk@aiimsjohdpur.edu.in.
+- Anaesthesiology and Critical Care; Biochemistry; Cardiology; Cardiothoracic and Vascular Surgery; College of Nursing; Dentistry; Dermatology, Venereology and Leprology; Endocrinology; Neurology; Ophthalmology; Paediatric Surgery; Psychiatry; Surgical Gastroenterology; Urology: Read from a stored copy of the departments page of unknown date; live site was unreachable.
+- General Surgery: Printed with a stray space inside the domain; space removed. Read from a stored copy of the departments page of unknown date; live site was unreachable.
+- Neurosurgery: Domain printed as 'aiimsjohdpur', likely a typo for aiimsjodhpur; kept as printed. Read from a stored copy of the departments page of unknown date; live site was unreachable.
+- Physiology: Printed as physiologyaiimsj[at]gmail[dot]com. Read from a stored copy of the departments page of unknown date; live site was unreachable.
+- Pages used: https://aiimsjodhpur.edu.in/departments.php
+
+## Overall 101-150: All India Institute of Medical Sciences, Patna (check)
+Official site: https://aiimspatna.edu.in/
+
+- Open each department page in a browser and expand the Faculty panel to find the Professor and Head; the Faculty page may also fill in with JavaScript. The emails here are department mailboxes.
+- Anaesthesiology, Pain Medicine and Critical Care; Anatomy; Biochemistry; Burns and Plastic Surgery; Cardiology; Cardiothoracic Surgery; Clinical Haematology; College of Nursing; Community and Family Medicine; Dentistry; Dermatology; Emergency Medicine; ENT (Otorhinolaryngology); Forensic Medicine and Toxicology; Gastroenterology; General Medicine; General Surgery; Hospital Administration; Medical Education; Microbiology; Neonatology; Nephrology; Neurology; Neurosurgery; Nuclear Medicine; Obstetrics and Gynaecology; Ophthalmology; Orthopaedics; Pathology and Laboratory Medicine; Paediatrics; Paediatric Surgery; Pharmacology; Physical Medicine and Rehabilitation; Physiology; Psychiatry; Pulmonary Medicine; Radiodiagnosis; Radiation Oncology; Surgical Gastroenterology; Surgical Oncology; Transfusion Medicine and Blood Bank; Trauma and Emergency; Urology: Only the department's general contact email is published; head not named.
+- Pages used: https://aiimspatna.edu.in/department
+
+## Overall 101-150: Assam University (check)
+Official site: https://www.aus.ac.in/
+
+- The Who's Who list carries no date, so heads may have rotated; a spot check of a few department pages is worth doing. Mapping of role mailboxes to departments was done by department name (for example hod_ete for Electronics and Communication Engineering, hod_fa for Visual Arts).
+- 26 head email(s) are personal webmail addresses (gmail, yahoo and the like) as printed on the official page; check they are current: Agricultural Engineering, Applied Science and Humanities, Bengali, Biotechnology, Business Administration, Central Instrumentation Laboratory, Chemistry, Commerce, Computer Science, Earth Science, Ecology and Environmental Science, Education, Electronics and Communication Engineering, Hospitality and Tourism Management, Library and Information Science, Life Science and Bioinformatics, Mass Communication, Mathematics, Microbiology, Performing Arts, Political Science, Sanskrit, Sociology, Statistics, Urdu, Visual Arts.
+- Urdu: Name printed as 'Dr. Jawaid Rahmani Jawaid (i/c)' on the page.
+- Indian Comparative Literature; French / Foreign Languages: Head not named on the Who's Who page; only the official HOD mailbox is listed.
+- Anthropology (Diphu Campus); Assamese (Diphu Campus); Commerce (Diphu Campus); English (Diphu Campus); Geography (Diphu Campus); Hindi (Diphu Campus); History (Diphu Campus); Life Science (Diphu Campus); Physics (Diphu Campus); Political Science (Diphu Campus): Diphu campus department; head not named, only the official HOD mailbox is listed.
+- Pages used: https://www.aus.ac.in/official-webmail-ids-of-head-of-the-departments-of-assam-university/ , https://www.aus.ac.in/whos-who/
+
+## Overall 101-150: Banasthali Vidyapith (missing)
+Official site: http://www.banasthali.org/
+
+- Nothing could be read: Official site did not respond: fetch could not read robots.txt on banasthali.org and banasthali.ac.in, and the browser got an upstream connection error.
+- Open banasthali.org later when it is up. The Academic Council PDF (about-us/management/Academic_Council.pdf) likely names all heads, and each department has a contact_us page under lower-menu/faculties.
+
+## Overall 101-150: Bangalore University (missing)
+Official site: https://bangaloreuniversity.ac.in
+
+- Nothing could be read: Official site did not answer: the fetch tool could not read its robots.txt and the cloud browser got a tunnel connection failure on both bangaloreuniversity.ac.in and www.bangaloreuniversity.ac.in..
+- Open bangaloreuniversity.ac.in from a normal connection and copy the list of postgraduate departments and their chairpersons.
+
+## Overall 101-150: Bharati Vidyapeeth (gaps)
+Official site: https://www.bvuniversity.edu.in/
+
+- No head email for 41 of 41: School for Skill Development and Allied Health Sciences, Pune, School of Physiotherapy, Pune, School of Photography, Pune, School of Optometry, Pune, College of Architecture, Pune, College of Ayurved, Pune, College of Engineering, Pune, College of Nursing, Pune, College of Physical Education, Pune, Dental College and Hospital, Pune, Homoeopathic Medical College, Pune, Institute of Environment Education and Research, Pune, Institute of Hotel Management and Catering Technology, Pune, Interactive Research School for Health Affairs, Pune, Medical College, Pune, Rajiv Gandhi Institute of Information Technology and Biotechnology, Pune, School of Visual Arts, Pune, School of Audiology and Speech Language Pathology, Pune, Centre for Health Management Studies and Research, Pune, School of Performing Arts, Pune, Institute of Management and Entrepreneurship Development, Pune, New Law College, Pune, Poona College of Pharmacy, Research and Development Centre in Pharmaceutical Sciences and Applied Chemistry, Pune, Social Sciences Centre (MSW), Pune, Yashwantrao Chavan Institute of Social Science Studies and Research, Pune, Yashwantrao Mohite College of Arts, Science and Commerce, Pune, Institute of Management and Research, New Delhi, Department of Law, New Delhi, College of Nursing, Navi Mumbai, Dental College and Hospital, Navi Mumbai, Department of Engineering and Technology, Navi Mumbai, Department of Management Studies, Navi Mumbai, Yashwantrao Mohite Institute of Management, Karad, College of Nursing, Sangli, Dental College and Hospital, Sangli, Medical College and Hospital, Sangli, School of Physiotherapy, Sangli, Institute of Management and Rural Development Administration, Sangli, Institute of Management, Kolhapur, Abhijit Kadam Institute of Management and Social Sciences, Solapur.
+- Principal or director names and personal emails for each of the 41 institutes need to be taken from each institute's own About or Principal page (they load in a browser). Office emails are noted in the doubt field only.
+- School for Skill Development and Allied Health Sciences, Pune; School of Physiotherapy, Pune; School of Photography, Pune; School of Visual Arts, Pune; Poona College of Pharmacy; Research and Development Centre in Pharmaceutical Sciences and Applied Chemistry, Pune; Department of Law, New Delhi; Department of Engineering and Technology, Navi Mumbai; Department of Management Studies, Navi Mumbai: Head not named on the university pages read.
+- School of Optometry, Pune: Head not named on the university pages read. Institute office email on the university contact page: optometry@bharatividyapeeth.edu (an office address, not the head's own).
+- College of Architecture, Pune: Head not named on the university pages read. Institute office email on the university contact page: coarcpune@bharatividyapeeth.edu (an office address, not the head's own).
+- College of Ayurved, Pune: Head not named on the university pages read. Institute office email on the university contact page: coayurved@bharatividyapeeth.edu (an office address, not the head's own).
+- College of Engineering, Pune: Named as Dean in the faculty carousel on the college home page (read in browser); no email shown there.
+- College of Nursing, Pune: Head not named on the university pages read. Institute office email on the university contact page: conpune@bharatividyapeeth.edu (an office address, not the head's own).
+- College of Physical Education, Pune: Head not named on the university pages read. Institute office email on the university contact page: bvducopes@gmail.com (an office address, not the head's own).
+- Dental College and Hospital, Pune: Head not named on the university pages read. Institute office email on the university contact page: dchpune@bharatividyapeeth.edu (an office address, not the head's own).
+- Homoeopathic Medical College, Pune: Head not named on the university pages read. Institute office email on the university contact page: hmc.pune@bharatividyapeeth.edu (an office address, not the head's own).
+- Institute of Environment Education and Research, Pune: Head not named on the university pages read. Institute office email on the university contact page: admin@bvieer.edu.in (an office address, not the head's own).
+- Institute of Hotel Management and Catering Technology, Pune: Head not named on the university pages read. Institute office email on the university contact page: ihmct@bharatividyapeeth.edu (an office address, not the head's own).
+- Interactive Research School for Health Affairs, Pune: Head not named on the university pages read. Institute office email on the university contact page: director.irsha@bharatividyapeeth.edu (an office address, not the head's own).
+- Medical College, Pune: Head not named on the university pages read. Institute office email on the university contact page: mcpune@bharatividyapeeth.edu (an office address, not the head's own).
+- Rajiv Gandhi Institute of Information Technology and Biotechnology, Pune: Head not named on the university pages read. Institute office email on the university contact page: rgitbt@bharatividyapeeth.edu (an office address, not the head's own).
+- School of Audiology and Speech Language Pathology, Pune: Head not named on the university pages read. Institute office email on the university contact page: aslp@bharatividyapeeth.edu (an office address, not the head's own).
+- Centre for Health Management Studies and Research, Pune: Head not named on the university pages read. Institute office email on the university contact page: chmsr@bharatividyapeeth.edu (an office address, not the head's own).
+- School of Performing Arts, Pune: Head not named on the university pages read. Institute office email on the university contact page: bvduspa@gmail.com (an office address, not the head's own).
+- Institute of Management and Entrepreneurship Development, Pune: Head not named on the university pages read. Institute office email on the university contact page: imed@bharatividyapeeth.edu (an office address, not the head's own).
+- New Law College, Pune: Head not named on the university pages read. Institute office email on the university contact page: newlawcollege@yahoo.co.in (an office address, not the head's own).
+- Social Sciences Centre (MSW), Pune: Head not named on the university pages read. Institute office email on the university contact page: mswpune@bharatividyapeeth.edu (an office address, not the head's own).
+- Yashwantrao Chavan Institute of Social Science Studies and Research, Pune: Head not named on the university pages read. Institute office email on the university contact page: ycisssr@bharatividyapeeth.edu (an office address, not the head's own).
+- Yashwantrao Mohite College of Arts, Science and Commerce, Pune: Head not named on the university pages read. Institute office email on the university contact page: ymc@bharatividyapeeth.edu (an office address, not the head's own).
+- Institute of Management and Research, New Delhi: Head not named on the university pages read. Institute office email on the university contact page: imr@bharatividyapeeth.edu (an office address, not the head's own).
+- College of Nursing, Navi Mumbai: Head not named on the university pages read. Institute office email on the university contact page: con.mumbai@bharatividyapeeth.edu (an office address, not the head's own).
+- Dental College and Hospital, Navi Mumbai: The university contact page lists the Navi Mumbai nursing college addresses against this college too, so no reliable office email.
+- Yashwantrao Mohite Institute of Management, Karad: Head not named on the university pages read. Institute office email on the university contact page: ymimkarad@bharatividyapeeth.edu (an office address, not the head's own).
+- College of Nursing, Sangli: Head not named on the university pages read. Institute office email on the university contact page: consangli@bharatividyapeeth.edu (an office address, not the head's own).
+- Dental College and Hospital, Sangli: Head not named on the university pages read. Institute office email on the university contact page: dchsangli@bharatividyapeeth.edu (an office address, not the head's own).
+- Medical College and Hospital, Sangli: Head not named on the university pages read. Institute office email on the university contact page: mchsangli@bharatividyapeeth.edu (an office address, not the head's own).
+- School of Physiotherapy, Sangli: Head not named on the university pages read. Institute office email on the university contact page: sopt.sangli@bharatividyapeeth.edu (an office address, not the head's own).
+- Institute of Management and Rural Development Administration, Sangli: Head not named on the university pages read. Institute office email on the university contact page: imrda@bharatividyapeeth.edu (an office address, not the head's own).
+- Institute of Management, Kolhapur: Head not named on the university pages read. Institute office email on the university contact page: ravindra.marathe@bharatividyapeeth.edu (an office address, not the head's own).
+- Abhijit Kadam Institute of Management and Social Sciences, Solapur: Head not named on the university pages read. Institute office email on the university contact page: akim@bharatividyapeeth.edu (an office address, not the head's own).
+- Pages used: https://www.bvuniversity.edu.in/coepune/
+
+## Overall 101-150: Central University of Punjab (gaps)
+Official site: https://cup.edu.in
+
+- No head email for 2 of 2: Education, English.
+- Open the telephone directory PDF (as on 09.10.2025) on cup.edu.in by hand; it should list all 31 departments with heads and emails.
+- Education; English: Read from a stored copy of the page; date unknown.
+- Pages used: https://cup.edu.in/education.php/dept_education.php , https://cup.edu.in/lang_lit_culture.php/dept_english.php
+
+## Overall 101-150: Central University of Rajasthan (gaps)
+Official site: https://www.curaj.ac.in/
+
+- No head email for 31 of 35: Statistics, Mathematics, Chemistry, Computer Science, Computer Science and Engineering, Economics, English, Architecture, Culture and Media Studies, Hindi, Physics, Commerce, Biochemistry, Microbiology, Pharmacy, Public Policy, Law and Governance, Social Work, Education, Atmospheric Sciences, Yoga, Data Science and Analytics, Sports Bioscience, Sports Biomechanics, Society-Technology Interface, Electronics and Communication Engineering, Linguistics, Biomedical Engineering, Vocational Studies and Skill Development, Health Sciences, Hotel and Tourism Management, Theatre and Performing Arts.
+- Heads for most departments still need to be read from each page at curaj.ac.in/departments/department-<name>; many departments print an hod.<dept>@curaj.ac.in address there. The RTI list of heads is an image and could be read by eye.
+- Statistics; Mathematics; Computer Science; Computer Science and Engineering; Economics; English; Architecture; Culture and Media Studies; Hindi; Commerce; Biochemistry; Microbiology; Public Policy, Law and Governance; Social Work; Education; Atmospheric Sciences; Yoga; Data Science and Analytics; Sports Bioscience; Sports Biomechanics; Society-Technology Interface; Linguistics; Biomedical Engineering; Vocational Studies and Skill Development; Health Sciences; Hotel and Tourism Management; Theatre and Performing Arts: Head not read; department listed in the university's 2025 RTI disclosure.
+- Chemistry: Department page read but it names no head.
+- Management: Faculty list shows him as Assistant Professor and Head; hod.mba is printed under the Head heading without a name. Read from a stored copy of the page whose date is not shown, so check it is current.
+- Biotechnology: Shown as Associate Professor and Head; hod.biotech listed as the department contact. Read from a stored copy of the page whose date is not shown, so check it is current.
+- Environmental Science: Shown as Associate Professor and Head; hod.envs address given under the Head of the Department heading. Read from a stored copy of the page whose date is not shown, so check it is current.
+- Physics: Department page names no head; it shows Prof. Manish Dev Shrimali as Dean, School of Physical Sciences.
+- Pharmacy; Electronics and Communication Engineering: Shown as Professor and Head; no email on the page. Read from a stored copy of the page whose date is not shown, so check it is current.
+- Sports Psychology: Shown as Professor and Head; the hod address is the department's head contact. Read from a stored copy of the page whose date is not shown, so check it is current.
+- Pages used: https://www.curaj.ac.in/departments/department-biotechnology , https://www.curaj.ac.in/departments/department-electronics-and-communication-engineering-ece , https://www.curaj.ac.in/departments/department-environmental-science
+
+## Overall 101-150: Central University of Tamil Nadu (check)
+Official site: https://cutn.ac.in
+
+- The heads page is dated July 2023, so heads may have changed; the role emails (hod...@cutn.ac.in) should still reach the current head, but names are worth checking on each department page.
+- Applied Psychology; Biotechnology; Chemistry; Commerce; Computer Science; English Studies; Economics; Education; Epidemiology and Public Health; Geography; Geology; Hindi; History; Horticulture; Law; Library and Information Science; Management; Mathematics; Materials Science; Media and Communication; Microbiology; Music and Fine Arts; Physical Education and Sports; Physics; Social Work; Statistics and Applied Mathematics; Tamil; Tourism and Hospitality Management: central heads page carries a 2023 date; head may have rotated since
+- Pages used: https://cutn.ac.in/department-of-geology/ , https://cutn.ac.in/head-of-the-department/
+
+## Overall 101-150: Chaudhary Charan Singh Haryana Agricultural University (check)
+Official site: https://hau.ac.in
+
+- College of Agriculture departments not reached include Plant Pathology, Nematology, Agricultural Meteorology, Forestry, Vegetable Science and Business Management, plus the other Hisar colleges (Basic Sciences, Community Science, Agricultural Engineering, Biotechnology, Fisheries); their pages follow the hau.ac.in/department/<college>/<dept> pattern.
+- Agricultural Economics; Agronomy; Entomology: email is the department address
+- Agricultural Extension Education: email is the department mailing address
+- Horticulture: no title printed; the head's role address implies he is head
+- Bajra (Pearl Millet) Section: a crop section, not a full department; no title printed
+- Oilseeds Section: a section within Genetics and Plant Breeding; no title printed
+- Pages used: https://hau.ac.in/department/Mg==/MQ== , https://hau.ac.in/department/Mg==/MTE= , https://hau.ac.in/department/Mg==/MTI=
+
+## Overall 101-150: Chettinad Academy of Research and Education (gaps)
+Official site: https://care.edu.in
+
+- No head email for 39 of 39: Anatomy, Physiology, Biochemistry, Pharmacology, Pathology, Microbiology, Community Medicine, Forensic Medicine and Toxicology, General Medicine, Paediatrics, Pulmonology (TB and Chest), Dermatology and Venereology, Psychiatry, General Surgery, Orthopaedics, Ophthalmology, Otorhinolaryngology (ENT), Anaesthesiology, Radiology, Obstetrics and Gynaecology, Sports Medicine, Nuclear Medicine, Radiation Oncology, Cardiology, Neurology, Medical Gastroenterology, Neonatology, Cardiothoracic Surgery, Neurosurgery, Urology, Surgical Oncology, Medical Oncology, Nephrology, Transfusion Medicine (Blood Bank), Medical Surgical Nursing (Chettinad College of Nursing), Obstetrical and Gynaecological Nursing (Chettinad College of Nursing), Child Health Nursing (Chettinad College of Nursing), Mental Health Nursing (Chettinad College of Nursing), Community Health Nursing (Chettinad College of Nursing).
+- No HOD emails on the site; clinical department heads come from an older UGC disclosure page and should be checked against the full Teaching Faculty List (only its first part could be read). Allied Health, Pharmacy, Architecture, Law, Physiotherapy and Occupational Therapy schools were not covered.
+- Pharmacology: Listed as Professor & HOD and Vice Principal; the Faculty of Medicine page also names Dr. Arunkumar R as Dean.
+- Paediatrics; Pulmonology (TB and Chest); Dermatology and Venereology; Psychiatry; Orthopaedics; Ophthalmology; Otorhinolaryngology (ENT); Anaesthesiology; Radiology; Obstetrics and Gynaecology; Sports Medicine: From older UGC disclosure page; not confirmed on the August 2025 faculty list.
+- General Surgery: Department page names him as head; the older UGC page names Dr. Nagarajan D. He is also Medical Superintendent.
+- Nuclear Medicine; Radiation Oncology; Cardiology; Neurology; Medical Gastroenterology; Neonatology; Cardiothoracic Surgery; Neurosurgery; Urology; Surgical Oncology; Medical Oncology; Nephrology; Transfusion Medicine (Blood Bank): Head not read.
+- Medical Surgical Nursing (Chettinad College of Nursing); Obstetrical and Gynaecological Nursing (Chettinad College of Nursing); Child Health Nursing (Chettinad College of Nursing); Mental Health Nursing (Chettinad College of Nursing); Community Health Nursing (Chettinad College of Nursing): From UGC disclosure page, which may be older.
+- Pages used: https://care.edu.in/?p=2314 , https://care.edu.in/general-hospital/departments/department-of-general-surgery/ , https://care.edu.in/teaching-faculty-list/
+
+## Overall 101-150: G. B. Pant University of Agriculture and Technology (gaps)
+Official site: https://www.gbpuat.ac.in/
+
+- No head email for 41 of 52: Farm Machinery and Power Engineering, Irrigation and Drainage Engineering, Soil and Water Conservation Engineering, Post Harvest Process and Food Engineering, Civil Engineering, Computer Engineering, Electrical Engineering, Electronics and Communication Engineering, Industrial and Production Engineering, Information Technology, Mechanical Engineering, Biochemistry, Biological Sciences, Chemistry, Environmental Science, Humanities and Social Sciences, Mathematics, Statistics and Computer Science, Microbiology, Molecular Biology and Genetic Engineering, Physics, Plant Physiology, Radiations and Isotopic Tracers Laboratory, Animal Nutrition, Animal Genetics and Breeding, Livestock Production Management, Veterinary Anatomy, Veterinary Microbiology, Veterinary Parasitology, Veterinary Pathology, Veterinary Pharmacology and Toxicology, Veterinary Physiology and Biochemistry, Veterinary Public Health and Epidemiology, Veterinary Surgery and Radiology, Veterinary Gynaecology and Obstetrics, Veterinary Medicine, Veterinary and Animal Husbandry Extension Education, Livestock Products Technology, Veterinary Clinical Complex, College of Community Science, College of Fisheries, College of Agribusiness Management.
+- Heads for the Technology, Basic Sciences and Veterinary college departments can be read from each department page (same layout as Agriculture). The Veterinary college page names a different Dean in one table, so check which is current.
+- 10 head email(s) are personal webmail addresses (gmail, yahoo and the like) as printed on the official page; check they are current: Agricultural Communication, Agricultural Economics, Agrometeorology, Agronomy, Entomology, Food Science and Technology, Genetics and Plant Breeding, Plant Pathology, Soil Science, Vegetable Science.
+- Agricultural Communication; Agricultural Economics; Agrometeorology; Entomology; Food Science and Technology; Genetics and Plant Breeding; Horticulture; Plant Pathology; Soil Science; Vegetable Science: College of Agriculture.
+- Agronomy: College of Agriculture. The same person is listed as Dean of the College of Agriculture.
+- Farm Machinery and Power Engineering; Irrigation and Drainage Engineering; Soil and Water Conservation Engineering; Post Harvest Process and Food Engineering: College of Technology. The college page links this and three other agricultural engineering departments to one shared page; head not read.
+- Civil Engineering; Computer Engineering; Electrical Engineering; Electronics and Communication Engineering; Industrial and Production Engineering; Information Technology; Mechanical Engineering: College of Technology. Department page not read, so head not recorded.
+- Biochemistry; Biological Sciences; Chemistry; Environmental Science; Humanities and Social Sciences; Mathematics, Statistics and Computer Science; Microbiology; Molecular Biology and Genetic Engineering; Physics; Plant Physiology; Radiations and Isotopic Tracers Laboratory: College of Basic Sciences and Humanities. Department page not read, so head not recorded.
+- Animal Nutrition; Animal Genetics and Breeding; Livestock Production Management; Veterinary Anatomy; Veterinary Microbiology; Veterinary Parasitology; Veterinary Pathology; Veterinary Pharmacology and Toxicology; Veterinary Physiology and Biochemistry; Veterinary Public Health and Epidemiology; Veterinary Surgery and Radiology; Veterinary Gynaecology and Obstetrics; Veterinary Medicine; Veterinary and Animal Husbandry Extension Education; Livestock Products Technology; Veterinary Clinical Complex: College of Veterinary and Animal Sciences. Department page not read, so head not recorded.
+- College of Community Science; College of Fisheries; College of Agribusiness Management: Listed as a whole college with its Dean as head; its departments were not read.
+- Pages used: https://www.gbpuat.ac.in/administratives/setup/index.html , https://www.gbpuat.ac.in/colleges/COA/D1/index.html , https://www.gbpuat.ac.in/colleges/COA/D10/index.html
+
+## Overall 101-150: Gujarat University (gaps)
+Official site: https://www.gujaratuniversity.ac.in
+
+- No head email for 1 of 1: Zoology, Biomedical Technology and Human Genetics (University School of Sciences).
+- Retry later: the page https://www.gujaratuniversity.ac.in/directors and the school pages (all-department?schoolid=N) should list departments and heads once the site is reachable.
+- Zoology, Biomedical Technology and Human Genetics (University School of Sciences): Head not shown on the cached page.
+
+## Overall 101-150: Indian Statistical Institute (gaps)
+Official site: https://www.isical.ac.in
+
+- No head email for 10 of 10: Statistical Sciences Division (formerly Applied Statistics Division), Theoretical Statistics and Mathematics Division, Biological Sciences Division, Computer and Communication Sciences Division, Physics and Earth Sciences Division, Social Sciences Division, Statistical Quality Control and Operations Research Division, ISI Delhi Centre, ISI Bangalore Centre, ISI Chennai Centre.
+- Confirm the division heads are still current (the source covers up to March 2025) and add their emails from the ISI faculty directory. Unit-level heads (for example the Applied Statistics Unit) are not listed on the official pages read; the Tezpur centre head was not found.
+- Statistical Sciences Division (formerly Applied Statistics Division): Professor-in-Charge from 18 Sep 2024 per the Annual Report 2024-25; the report lists division entries without clearly marking periods. May have changed since.
+- Theoretical Statistics and Mathematics Division; Biological Sciences Division; Computer and Communication Sciences Division; Physics and Earth Sciences Division; Social Sciences Division; Statistical Quality Control and Operations Research Division; ISI Delhi Centre; ISI Bangalore Centre: From the Annual Report 2024-25 (officers as of 18 Sep 2024 to 31 Mar 2025); may have changed since.
+- ISI Chennai Centre: Listed as Acting Head. From the Annual Report 2024-25 (officers as of 18 Sep 2024 to 31 Mar 2025); may have changed since.
+- Pages used: https://smd.isical.ac.in/isical_web/files/about/publications/annual-reports/Annual_Report_2024-25.pdf
+
+## Overall 101-150: Madras Medical College and Government General Hospital, Chennai (gaps)
+Official site: https://mmcrgggh.tn.gov.in
+
+- No head email for 20 of 20: Anatomy, Anaesthesia and Critical Care, Biochemistry, Cardiology, Clinical Haematology, Community Medicine, Critical Care Medicine, Cardiovascular and Thoracic Surgery, Dermatology, Venereology, Diabetology, Emergency Medicine, Endocrine Surgery, Endocrinology, Otorhinolaryngology, Forensic Medicine, General Surgery, Orthopaedics, Pharmacology, Hepatology.
+- The governance page's heads list continues past Otorhinolaryngology (medicine, surgery, paediatrics, pathology and others are missing) and should be read in full in a normal browser; it is dated December 2023 and carries no emails, so department emails would have to come from each department page.
+- Anatomy: list is titled as on December 2023; Professor and Director, Institute of Anatomy
+- Anaesthesia and Critical Care: list is titled as on December 2023; Professor and Director, Institute of Anesthesia and Critical Care
+- Biochemistry: list is titled as on December 2023; Professor and Director, Institute of Biochemistry
+- Cardiology: list is titled as on December 2023; Professor and Director, Institute of Cardiology
+- Clinical Haematology; Endocrinology: list is titled as on December 2023; Associate Professor and Head in charge
+- Community Medicine: list is titled as on December 2023; Professor and Director, Institute of Community Medicine
+- Critical Care Medicine; Dermatology; Diabetology; Endocrine Surgery: list is titled as on December 2023; Professor and Head
+- Cardiovascular and Thoracic Surgery: list is titled as on December 2023; Professor and Director
+- Venereology: list is titled as on December 2023; Professor and Director, Institute of Venereology
+- Emergency Medicine: list is titled as on December 2023; Associate Professor of Anaesthesia and Head, Emergency Medicine
+- Otorhinolaryngology: list is titled as on December 2023; Professor and Director, Institute of Oto-Rhino-Laryngology
+- Forensic Medicine; General Surgery; Orthopaedics; Pharmacology; Hepatology: department page found by search but the site could not be reached to read it
+- Two buildings for this college: Q3520640 (Wikipedia) and nirf-C-49008 (NIRF ranks). The same departments are stored under both; merge the buildings by hand.
+- Pages used: https://mmcrgggh.tn.gov.in/ords/r/wsmmc/mmc12055555/mmc-body-of-governance
+
+## Overall 101-150: Madurai Kamaraj University (gaps)
+Official site: https://mkuniversity.ac.in
+
+- No head email for 10 of 21: School of Biomedical Sciences, School of Earth and Atmospheric Sciences, School of Education, School of Historical Studies, School of Indian Languages, School of Linguistics and Communication, School of Performing Arts, School of Religion, Philosophy and Humanist Thought, School of Tamil Studies, School of Youth Empowerment.
+- Eight school pages (Earth and Atmospheric Sciences, Historical Studies, Indian Languages, Linguistics and Communication, Performing Arts, Religion Philosophy and Humanist Thought, Tamil Studies, Youth Empowerment) were not read; open them for the chairpersons. Department-level heads would need each department page (e.g. school/sbs/dept_of_bioc.php).
+- 3 head email(s) are personal webmail addresses (gmail, yahoo and the like) as printed on the official page; check they are current: School of Business Studies, School of English and Foreign Languages, School of Mathematics.
+- School of Biological Sciences: School-level unit; head is the School Chairperson. Constituent departments: Animal Behaviour and Physiology, Biochemistry, Genetics, Immunology, Microbial Technology, Molecular Biology, Plant Sciences, Plant Morphology and Algology. The email is the school's general address.
+- School of Biomedical Sciences: School-level unit. No chairperson named; only a course coordinator for M.Sc Biomedical Sciences, Dr. Ramasamy Subbiah (subbiahr@nrcbsmku.org), is shown.
+- School of Biotechnology: School-level unit; head is the School Chairperson. Constituent departments: Genetic Engineering, Molecular Microbiology, Plant Biotechnology.
+- School of Business Studies: School-level unit; head is the School Chairperson. Constituent departments: Commerce, Entrepreneurship Studies, Management Studies.
+- School of Chemistry: School-level unit; head is the School Chairperson. Constituent departments: Inorganic Chemistry, Organic Chemistry, Physical Chemistry, Natural Products Chemistry, Materials Science.
+- School of Earth and Atmospheric Sciences; School of Historical Studies; School of Indian Languages; School of Linguistics and Communication; School of Performing Arts; School of Religion, Philosophy and Humanist Thought; School of Tamil Studies; School of Youth Empowerment: School-level unit. Not read (fetch budget).
+- School of Economics: School-level unit; head is the School Chairperson. Constituent departments: Econometrics, Environmental Economics, Mathematical Economics, Agricultural Economics, Human Resource Development Economics, Rural Development Economics, Industrial Economics. Chairperson in charge.
+- School of Education: School-level unit; head is the School Chairperson. Constituent departments: Education, Physical Education. Page shows the chairperson title but the name and email fields are blank.
+- School of Energy, Environment and Natural Resources: School-level unit; head is the School Chairperson. Constituent departments: Bioenergy, Solar Energy, Environmental Studies, Natural Resources and Waste Recycling, Marine and Coastal Studies. Chairperson in charge.
+- School of English and Foreign Languages: School-level unit; head is the School Chairperson. Constituent departments: English and Comparative Literature, English Language Studies, French. Chairperson in charge.
+- School of Information Technology: School-level unit; head is the School Chairperson. Constituent departments: Computer Applications, Computer Science, Library and Information Science.
+- School of Mathematics: School-level unit; head is the School Chairperson. Constituent departments: Applied Mathematics, Mathematics.
+- School of Physics: School-level unit; head is the School Chairperson. Constituent departments: Computational Physics, Laser Studies, Physics, Theoretical Physics.
+- School of Social Sciences: School-level unit; head is the School Chairperson. Constituent departments: Political Science, Sociology.
+- Pages used: https://mkuniversity.ac.in/new/school/sbs/index , https://mkuniversity.ac.in/new/school/sbt/index , https://mkuniversity.ac.in/new/school/sbuss/index
+
+## Overall 101-150: Maharishi Markandeshwar University, Mullana (gaps)
+Official site: https://www.mmumullana.org/
+
+- No head email for 11 of 23: Engineering - Computer Science and Engineering, Engineering - Bio-Sciences and Technology, Engineering - Civil Engineering, Engineering - Mechanical Engineering, Engineering - Electrical Engineering, Engineering - Electronics and Communication Engineering, Engineering - Physics, Engineering - Mathematics, Engineering - Chemistry, Paramedical Sciences, Media and Creative Arts.
+- Department-level heads (engineering departments and the medical college's clinical and pre-clinical departments) need to be read in a browser from each department page or the MMIMSR site.
+- MM Engineering College (Engineering); MM Institute of Computer Technology and Business Management (Computer Applications); MM College of Dental Sciences and Research; MM Institute of Physiotherapy and Rehabilitation; Hotel Management; MM Institute of Medical Sciences and Research (Medical); MM Institute of Management; MM College of Nursing; MM College of Pharmacy; MM Institute of Nursing; Faculty of Law; Faculty of Agriculture: Institute head (dean, principal or director), not a department head.
+- Engineering - Computer Science and Engineering; Engineering - Bio-Sciences and Technology; Engineering - Civil Engineering; Engineering - Mechanical Engineering; Engineering - Electrical Engineering; Engineering - Electronics and Communication Engineering; Engineering - Physics; Engineering - Mathematics; Engineering - Chemistry: Department page did not show a head in a plain fetch.
+- Pages used: https://www.mmumullana.org/deans-directors/
+
+## Overall 101-150: Manonmaniam Sundaranar University (gaps)
+Official site: https://www.msuniv.ac.in
+
+- No head email for 27 of 27: Geo-Technology, Renewable Energy Science, Archaeology, Biotechnology, Plant Science, Chemistry, Commerce, Communication, Computer Science and Engineering, Criminology and Criminal Justice, Economics, Education, English, Environmental Sciences (Sri Paramakalyani Centre of Excellence), History, Information Technology and Engineering (Centre), Management Studies, Mathematics, Marine Science and Technology (Centre), Pharmaceutical Chemistry, Physical Education and Sports, Physics, Psychology, Sociology, Statistics, Tamil, Animal Science.
+- Lists are from early 2025 and give no emails; check each department page on msuniv.ac.in for the current head and email.
+- Geo-Technology; Biotechnology; Plant Science; Chemistry; Commerce; Communication; Computer Science and Engineering; English; Environmental Sciences (Sri Paramakalyani Centre of Excellence); Management Studies; Mathematics; Marine Science and Technology (Centre); Physics; Statistics; Animal Science: From the SCAA member list dated 27.01.2025, which may be out of date.
+- Renewable Energy Science; Archaeology; Criminology and Criminal Justice; Economics; Education; History; Information Technology and Engineering (Centre); Pharmaceutical Chemistry; Physical Education and Sports; Psychology; Sociology; Tamil: Head in charge. From the SCAA member list dated 27.01.2025, which may be out of date.
+- Pages used: https://www.msuniv.ac.in/images/authorities/SCAA_LIST.pdf
+
+## Overall 101-150: Mizoram University (gaps)
+Official site: https://mzu.edu.in/
+
+- No head email for 35 of 36: Department of Education, Department of English and Culture Studies, Department of Mizo, Department of Hindi, Department of Economics, Department of Library and Information Science, Department of Commerce, Department of Mass Communication, Department of Tourism and Hospitality Management, Department of Psychology, Department of Public Administration, Department of Political Science, Department of History and Ethnography, Department of Social Work, Department of Sociology, Department of Forestry, Department of Geography and Resource Management, Department of Environmental Science, Department of Horticulture, Aromatic and Medicinal Plants, Department of Geology, Department of Extension Education and Rural Development, Department of Biotechnology, Department of Botany, Department of Zoology, Department of Chemistry, Department of Mathematics and Computer Science, Department of Industrial Chemistry, Department of Information Technology, Department of Electronics and Communication Engineering, Department of Computer Engineering, Department of Electrical Engineering, Department of Civil Engineering, Department of Food Technology, Department of Planning and Architecture, Department of Clinical Psychology.
+- Open each department page at mzu.edu.in/department-of-<name>/ and copy the head's name from the header block; official head addresses seem to follow hod.<dept>@mzu.edu.in but only the Management one was read on the page.
+- Department of Education; Department of English and Culture Studies; Department of Hindi; Department of Economics; Department of Library and Information Science; Department of Commerce; Department of Mass Communication; Department of Tourism and Hospitality Management; Department of Psychology; Department of Public Administration; Department of Political Science; Department of History and Ethnography; Department of Social Work; Department of Sociology; Department of Forestry; Department of Geography and Resource Management; Department of Environmental Science; Department of Geology; Department of Extension Education and Rural Development; Department of Biotechnology; Department of Botany; Department of Zoology; Department of Mathematics and Computer Science; Department of Industrial Chemistry; Department of Information Technology; Department of Electronics and Communication Engineering; Department of Computer Engineering; Department of Electrical Engineering; Department of Civil Engineering; Department of Food Technology; Department of Planning and Architecture; Department of Clinical Psychology: Head not named on the pages read.
+- Department of Mizo: Department page does not mark a head; department email mizo@mzu.edu.in.
+- Department of Management: The page header gives this name with the official address hod.management@mzu.edu.in; it does not use the word Head in plain text.
+- Department of Horticulture, Aromatic and Medicinal Plants: Listed on the council page as HAMP; full name expanded from the usual department title.
+- Department of Chemistry: Department page does not mark a head; department email chemistry@mzu.edu.in.
+- Pages used: https://mzu.edu.in/department-of-management/
+
+## Overall 101-150: Mysore University (gaps)
+Official site: https://uni-mysore.ac.in/
+
+- No head email for 54 of 56: Department of Studies in Ancient History and Archaeology, Department of Studies in Anthropology, Department of Studies in Christianity, Department of Studies in Jainology and Prakrit, Department of Studies in Communication and Journalism, Department of Studies in Economics and Co-operation, Department of Studies in English, Department of Studies in Geography, Department of Studies in Hindi, Department of Studies in History, Department of Studies in Philosophy, Department of Studies in Political Science, Department of Studies in Sanskrit, Department of Studies in Sociology, Department of Studies in Social Work, Department of Studies in Urdu, Department of Studies in Commerce, Department of Studies in Education, Department of Studies in Law, Department of Studies in Biotechnology, Department of Studies in Biochemistry, Department of Studies in Botany, Department of Studies in Microbiology, Department of Studies in Chemistry, Department of Studies in Computer Science, Department of Studies in Food Science and Nutrition, Department of Studies in Earth Science, Department of Studies in Library and Information Science, Department of Studies in Mathematics, Department of Studies in Physics, Department of Studies in Environmental Science, Department of Studies in Psychology, Department of Studies in Sericulture Science, Department of Studies in Statistics, Department of Studies in Zoology, Department of Studies in Public Administration, Department of Studies in Genetics and Genomics, Department of Studies in Organic Chemistry, Department of Studies in Molecular Biology, Dr. B.R. Ambedkar Research and Extension Centre, Centre for Information Science and Technology, School of Design and Architecture, Centre for Social Inclusion and Exclusion Policy, Centre for Women's Studies, Institute of Development Studies, Kuvempu Institute of Kannada Studies, Oriental Research Institute, Centre for Gandhian Studies (Gandhi Bhavan), School of Foreign Languages, Education Multimedia Research Centre, University School of Engineering, Dr. Babu Jagjivan Ram Studies, Research and Extension Centre, Centre for Materials Science and Technology, B.N. Bahadur Institute of Management Sciences.
+- Chair names come from a list that is probably from 2023, so each should be checked against the current department page; almost no emails are published centrally, so department emails need to be gathered from each department page or brochure.
+- 2 head email(s) are personal webmail addresses (gmail, yahoo and the like) as printed on the official page; check they are current: Department of Studies in Business Administration, Department of Studies in Physical Education and Sports Science.
+- Department of Studies in Ancient History and Archaeology; Department of Studies in Anthropology; Department of Studies in Christianity; Department of Studies in Jainology and Prakrit; Department of Studies in Communication and Journalism; Department of Studies in Economics and Co-operation; Department of Studies in English; Department of Studies in Geography; Department of Studies in Hindi; Department of Studies in History; Department of Studies in Philosophy; Department of Studies in Political Science; Department of Studies in Sociology; Department of Studies in Social Work; Department of Studies in Urdu; Department of Studies in Commerce; Department of Studies in Education; Department of Studies in Law; Department of Studies in Biotechnology; Department of Studies in Biochemistry; Department of Studies in Botany; Department of Studies in Microbiology; Department of Studies in Food Science and Nutrition; Department of Studies in Earth Science; Department of Studies in Library and Information Science; Department of Studies in Mathematics; Department of Studies in Physics; Department of Studies in Environmental Science; Department of Studies in Psychology; Department of Studies in Sericulture Science; Department of Studies in Statistics; Department of Studies in Zoology; Department of Studies in Public Administration; Department of Studies in Genetics and Genomics; Department of Studies in Organic Chemistry; Department of Studies in Molecular Biology: Taken from an undated list of RTI public information officers whose file name suggests September 2023; the head may have changed.
+- Department of Studies in Sanskrit: Taken from an undated list of RTI public information officers whose file name suggests September 2023; the head may have changed. Same person listed for several departments, possibly as additional charge.
+- Department of Studies in Business Administration; Department of Studies in Physical Education and Sports Science: Taken from an undated list of RTI public information officers whose file name suggests September 2023; the head may have changed. The email is printed against this person in the Academic Council members list of 17 April 2025 (https://uni-mysore.ac.in/english-version/pdf/AC%20Members%20List-17-04-2025.pdf).
+- Department of Studies in Chemistry: Taken from an undated list of RTI public information officers whose file name suggests September 2023; the head may have changed. The April 2025 Academic Council list also shows Prof. H.D. Revanasiddappa from this department.
+- Department of Studies in Computer Science: Taken from an undated list of RTI public information officers whose file name suggests September 2023; the head may have changed. The Academic Council list of April 2025 shows Prof. Suresh against this department, so the chair may have changed.
+- Dr. B.R. Ambedkar Research and Extension Centre; Centre for Information Science and Technology; School of Design and Architecture; Centre for Social Inclusion and Exclusion Policy; Centre for Women's Studies; Institute of Development Studies; Kuvempu Institute of Kannada Studies; Oriental Research Institute; Centre for Gandhian Studies (Gandhi Bhavan); School of Foreign Languages; Education Multimedia Research Centre: Taken from an undated list of RTI public information officers whose file name suggests September 2023; the head may have changed. Listed as director or head.
+- University School of Engineering: Shown as Dean of the Faculty of University School of Engineering in the Academic Council list of April 2025.
+- Dr. Babu Jagjivan Ram Studies, Research and Extension Centre; Centre for Materials Science and Technology; B.N. Bahadur Institute of Management Sciences: Listed as a university unit on the university's department table; head not found in the pages read.
+- Two buildings for this college: Q1370721 (Wikipedia) and nirf-U-0235 (NIRF ranks). The same departments are stored under both; merge the buildings by hand.
+- Pages used: https://uni-mysore.ac.in/english-version/pdf/AC%20Members%20List-17-04-2025.pdf , https://uni-mysore.ac.in/english-version/sites/default/files/content/rti_officers_english-0923.pdf
+
+## Overall 101-150: NITTE (gaps)
+Official site: https://nitte.edu.in/
+
+- No head email for 11 of 46: KSHEMA - General Surgery, KSHEMA - Orthopaedics, KSHEMA - Ophthalmology, KSHEMA - Otorhinolaryngology (ENT), KSHEMA - Dermatology, KSHEMA - Anaesthesiology, KSHEMA - Psychiatry, KSHEMA - Radiodiagnosis and Imaging, Nitte Institute of Architecture, Nitte Institute of Communication (Mass Communication and Journalism), NUCSER (Biological Sciences).
+- Board of Studies and department pages disagree for KSHEMA Anatomy and General Medicine; check which is current. KSHEMA clinical departments left blank, NMIT Bengaluru and the dental, pharmacy and nursing institutes need their own department pages read.
+- KSHEMA - Anatomy: Board of Studies page instead names Dr. Pretty Rathnakar as Professor and Head of Anatomy (hod.anat.kshema@nitte.edu.in, prettyrathnakar@nitte.edu.in); the department page was used as more likely current. The department page also carries a stray Professor and Head profile (Dr. Sudhindra Rao M) that seems misplaced.
+- KSHEMA - Physiology: Taken from the university Board of Studies member list, not the department page; may be out of date.
+- KSHEMA - Biochemistry: Taken from the Board of Studies member list, not the department page; may be out of date.
+- KSHEMA - Pathology; KSHEMA - Microbiology; KSHEMA - Pharmacology; KSHEMA - Forensic Medicine and Toxicology; KSHEMA - Community Medicine; KSHEMA - Pulmonary Medicine; KSHEMA - Urology; ABSMIDS (Dental) - Conservative Dentistry and Endodontics; ABSMIDS (Dental) - Oral and Maxillofacial Surgery: Taken from the Board of Studies member list; may be out of date.
+- KSHEMA - General Medicine: Board of Studies page names Dr. Sudhindra Rao as Professor and Head of General Medicine (hod.genmed.kshema@nitte.edu.in); department page used. Check which is current.
+- KSHEMA - General Surgery: Email field is blank on the department page.
+- Nitte Institute of Architecture: Listed as Professor and Director (institute head), not a department head.
+- Nitte Institute of Hospitality Services: Principal of the institute, listed as Board of Studies chair.
+- Nitte Institute of Communication (Mass Communication and Journalism): Head of the institute per Board of Studies list.
+- NUCSER (Biological Sciences): Listed as Director, NUCSER and Dean of Biological Sciences.
+- Two buildings for this college: Q16895874 (Wikipedia) and nirf-U-0239 (NIRF ranks). The same departments are stored under both; merge the buildings by hand.
+- Pages used: https://nitte.edu.in/board-of-studies.php , https://nitte.edu.in/kshema/anatomy.php , https://nitte.edu.in/kshema/department-general-medicine.php
+
+## Overall 101-150: Sri Balaji Vidyapeeth Mahatma Gandhi Medical College Campus (gaps)
+Official site: https://mgmcri.ac.in/
+
+- No head email for 21 of 21: Anatomy, Biochemistry, Physiology, Pathology, Microbiology, Pharmacology, Forensic Medicine, Community Medicine, Anaesthesiology, Dermatology, Venereology and Leprosy, Emergency Medicine, General Medicine, General Surgery, Obstetrics and Gynaecology, Orthopaedics, Ophthalmology, Paediatrics, Psychiatry, Pulmonary Medicine, Otorhinolaryngology (ENT), Radiodiagnosis.
+- Open each department's Faculty page (pattern mgmcri.ac.in/mgm-dept/<dept>-faculty/) and read the embedded PDF for the row marked Professor & HOD. Heads' emails are not on the site.
+- Pages used: https://mgmcri.ac.in/mgm-dept/mgm-anatomy-faculty/ , https://mgmcri.ac.in/mgm-dept/mgm-biochemistry-faculty/
+
+## Overall 101-150: Sri Ramachandra Institute of Higher Education and Research (gaps)
+Official site: https://sriramachandra.edu
+
+- No head email for 73 of 73: Anaesthesiology (Medical College), Anatomy (Medical College), Arthroscopy and Sports Medicine (Medical College), Biochemistry (Medical College), Cardiac Anaesthesia (Medical College), Cardiothoracic and Vascular Surgery (Medical College), Cardiology (Medical College), Clinical Immunology and Rheumatology (Medical College), Community Medicine (Medical College), Critical Care Medicine (Medical College), Dermatology (Medical College), Emergency Medicine (Medical College), Endocrinology (Medical College), ENT, Head and Neck Surgery (Medical College), Forensic Medicine (Medical College), General Medicine (Medical College), General Surgery (Medical College), Geriatric Medicine (Medical College), Hand Surgery (Medical College), Hepatology (Medical College), Laboratory Medicine (Medical College), Medical Gastroenterology (Medical College), Medical Oncology (Medical College), Microbiology (Medical College), Neonatology (Medical College), Nephrology (Medical College), Neurosurgery (Medical College), Neurology (Medical College), Neuroradiology (Medical College), Obstetrics and Gynaecology (Medical College), Ophthalmology (Medical College), Orthopaedics (Medical College), Paediatric Medicine (Medical College), Paediatric Oncology (Medical College), Paediatric Surgery (Medical College), Pathology (Medical College), Pharmacology (Medical College), Physiology (Medical College), Plastic Surgery (Medical College), Psychiatry (Medical College), Radiation Oncology (Medical College), Radiology and Imaging Sciences (Medical College), Reproductive Medicine and Surgery (Medical College), Respiratory Medicine (Medical College), Surgical Gastroenterology (Medical College), Surgical Oncology (Medical College), Transfusion Medicine (Medical College), Urology (Medical College), Vascular Surgery (Medical College), Oral Pathology (Dental College), Periodontology (Dental College), Orthodontics (Dental College), Prosthodontics (Dental College), Oral and Maxillofacial Surgery (Dental College), Conservative Dentistry and Endodontics (Dental College), Oral Medicine and Radiology (Dental College), Public Health Dentistry (Dental College), Community Health Nursing (Nursing), Obstetrics and Gynaecology Nursing (Nursing), Nursing Foundation (Nursing), Medical Surgical Nursing (Nursing), Paediatric Nursing (Nursing), Speech Language and Hearing Sciences / Speech Language Pathology, Audiology, Artificial Intelligence and Data Science (Engineering and Technology), Environmental Health Engineering (Public Health), Clinical Nutrition, Biotechnology (Biomedical Sciences), Human Genetics (Biomedical Sciences), Biomedical Sciences, Clinical Psychology, Occupational Therapy (Faculty), Clinical Research (Faculty).
+- Department emails on srmcri.sriramachandra.edu are shown only after the page's script runs, so they should be copied by hand in a normal browser. Head names come from Board of Studies lists, not a heads directory; several departments show two different heads on that page and many clinical departments name none.
+- Community Medicine (Medical College): the same page names Dr. Pankaj Badamilal Shah as head of Community Medicine on another board
+- Microbiology (Medical College): another board on the same page names Dr. M. Shanthi as head of Microbiology
+- Pharmacology (Medical College): another board on the same page names Dr. K. Punnagai as head of Pharmacology
+- Physiology (Medical College): the faculty list shows a different Physiology head (Dr. Muthu Prathibha K), so this may be out of date
+- Oral Pathology (Dental College): also Dean of the dental college
+- Public Health Dentistry (Dental College): listed as head in charge
+- Speech Language and Hearing Sciences / Speech Language Pathology: another board names Dr. R.C. Perumal as head of Speech Language Pathology
+- Artificial Intelligence and Data Science (Engineering and Technology): also written as Dr. Uma S Ranjan
+- Biotechnology (Biomedical Sciences): also Principal of the faculty
+- Occupational Therapy (Faculty); Clinical Research (Faculty): head of the faculty
+- Pages used: https://sriramachandra.edu/authorities/board-of-studies-2/
+
+## Overall 101-150: Tata Institute of Social Sciences (gaps)
+Official site: https://tiss.ac.in
+
+- No head email for 23 of 23: Jamsetji Tata School of Disaster Studies, School of Development Studies, School of Education, School of Habitat Studies, School of Health Systems Studies, School of Human Ecology, School of Law, Rights and Constitutional Governance, School of Management and Labour Studies, School of Media and Cultural Studies, School of Skill Education, School of Social Work (Mumbai), School of Rural Development (Tuljapur), School of Educational Studies (Hyderabad), School of Gender and Livelihoods (Hyderabad), School of Gender Studies (Hyderabad), School of Public Policy and Governance (Hyderabad), School of Social Sciences and Humanities (Guwahati), School of Social Work (Guwahati), School of Research Methodology, Centre for Study of Social Exclusion and Inclusive Policies, Centre for Library and Information Management Studies, Centre for Excellence in CSR, Centre for Undergraduate Studies (Guwahati).
+- No dean emails are published; a person could collect the chair-...@tiss.edu role addresses from each centre's Contact page. Deans for the Hyderabad, Guwahati and Tuljapur schools and for Health Systems Studies need checking, and the Media and Cultural Studies dean pairing looks doubtful.
+- Jamsetji Tata School of Disaster Studies: Academic Council page calls it the School of Disaster Management
+- School of Health Systems Studies: no dean named for this school on the Academic Council page
+- School of Human Ecology; School of Law, Rights and Constitutional Governance: listed as Officiating Dean
+- School of Management and Labour Studies: listed as Dean, SMLS
+- School of Media and Cultural Studies: the same page elsewhere ties this person to the School of Health Systems Studies, so the pairing may be a slip on the page
+- School of Rural Development (Tuljapur): no school dean shown; campus director is Prof. Bal Nagorao Rakshase
+- School of Educational Studies (Hyderabad): no school dean shown; Hyderabad campus director is Prof. Aseem Prakash
+- School of Gender and Livelihoods (Hyderabad); School of Gender Studies (Hyderabad); School of Public Policy and Governance (Hyderabad); School of Social Work (Guwahati): no school dean shown
+- School of Social Sciences and Humanities (Guwahati): no school dean shown; Guwahati campus director is Prof. Jagannath Ambagudia
+- Centre for Study of Social Exclusion and Inclusive Policies; Centre for Library and Information Management Studies: independent centre; chairperson
+- Centre for Excellence in CSR; Centre for Undergraduate Studies (Guwahati): independent centre; head not read
+- Pages used: https://tiss.ac.in/ac/
+
+## Overall 101-150: University of Agricultural Sciences, Bengaluru (check)
+Official site: https://www.uasbangalore.edu.in
+
+- Other constituent colleges (for example at Mandya and Hassan) were not covered. Check the Chintamani Crop Improvement head, since the same person is named Vice-Chancellor on the home page.
+- 26 head email(s) are personal webmail addresses (gmail, yahoo and the like) as printed on the official page; check they are current: Agricultural Economics (College of Agriculture, GKVK), Agricultural Entomology (College of Agriculture, GKVK), Agricultural Extension (College of Agriculture, GKVK), Agricultural Meteorology (College of Agriculture, GKVK), Agricultural Microbiology (College of Agriculture, GKVK), Agricultural Statistics, Applied Mathematics and Computer Science (College of Agriculture, GKVK), Agronomy (College of Agriculture, GKVK), Animal Science (College of Agriculture, GKVK), Apiculture (College of Agriculture, GKVK), Crop Improvement and Crop Production (College of Sericulture, Chintamani), Crop Physiology (College of Agriculture, GKVK), Crop Protection and Sericulture (College of Sericulture, Chintamani), Farm Machinery and Power Engineering (College of Agricultural Engineering), Food Science and Nutrition (College of Agriculture, GKVK), Forestry and Environmental Science (College of Agriculture, GKVK), Genetics and Plant Breeding (College of Agriculture, GKVK), Horticulture (College of Agriculture, GKVK), Institute of Agri-Business Management (College of Agriculture, GKVK), Plant Biotechnology (College of Agriculture, GKVK), Plant Pathology (College of Agriculture, GKVK), Processing and Food Engineering (College of Agricultural Engineering), Seed Science and Technology (College of Agriculture, GKVK), Sericulture (College of Agriculture, GKVK), Social Sciences (College of Sericulture, Chintamani), Soil Science and Agricultural Chemistry (College of Agriculture, GKVK), Soil and Water Engineering (College of Agricultural Engineering).
+- Printed with a likely typo on the official page, kept as printed: hod.swe.coae@gmai.com.
+- Crop Improvement and Crop Production (College of Sericulture, Chintamani): Directory shows him as Dean (Sericulture) and HoD; the university home page names Dr. P. Venkataravana as Vice-Chancellor, so this entry may be out of date.
+- Soil and Water Engineering (College of Agricultural Engineering): First address printed as 'gmai.com', probably a typo for gmail.com; kept as printed.
+- Pages used: https://www.uasbangalore.edu.in/wp-content/uploads/2025/11/TD25.pdf
+
+## Overall 151-200: Ashoka University (gaps)
+Official site: https://www.ashoka.edu.in
+
+- No head email for 20 of 20: Biology, Economics, History, Performing Arts, Psychology and Cognitive Sciences, Chemistry, English, International Relations, Philosophy, Sanskrit Studies, Computer Science, Entrepreneurship and Management, Mathematics, Physics, Sociology and Anthropology, Creative Writing, Environmental Studies, Media Studies, Political Science, Visual Arts.
+- Ten department pages were not read (Performing Arts, Psychology, Chemistry, International Relations, Philosophy, Sanskrit Studies, Entrepreneurship, Creative Writing, Media Studies, Visual Arts) and Computer Science's head was not visible. Emails may be on each head's profile page.
+- History: Mahesh Rangarajan is listed separately as an honorary History Chair.
+- Performing Arts; Psychology and Cognitive Sciences; Chemistry; International Relations; Philosophy; Sanskrit Studies; Entrepreneurship and Management; Creative Writing; Media Studies; Visual Arts: Not read (fetch budget).
+- Computer Science: Page read but no head of department shown in the part the tool could read.
+- Environmental Studies: Name read on the Sociology and Anthropology page, which shows him as Head of the Department, Environmental Studies; Environmental Studies page itself not read.
+- Pages used: https://www.ashoka.edu.in/department/department-of-biology/ , https://www.ashoka.edu.in/department/department-of-economics/ , https://www.ashoka.edu.in/department/department-of-english/
+
+## Overall 151-200: Avinashilingam Institute for Home Science and Higher Education for Women (gaps)
+Official site: https://avinuty.ac.in
+
+- No head email for 15 of 41: Information Technology, French, Biomedical Instrumentation Engineering, Civil Engineering, Computer Science and Engineering, Electronics and Communication Engineering, Food Processing and Preservation Technology, Printing Technology, Science and Humanities (Engineering), Physician Assistant, Audiology and Speech Language Pathology, Physiotherapy, Optometry, Clinical Embryology, Clinical Psychology.
+- Heads of the 7 engineering departments, Information Technology and the 6 allied health departments are not published in the lists read; the school deans' role emails are given in doubt notes as a fallback.
+- Human Development: the April 2026 teaching list named Dr. Ramya Bhaskar (HOD in charge); the August 2026 directory is newer
+- Mathematics: head in charge; the April 2026 list named Dr. D. Jayanthi
+- Computer Science: the April 2026 list named Dr. B. Kalpana
+- Information Technology: no head shown in the staff lists read
+- Botany; Music; Psychology; Visual Communication; Education; Special Education: head in charge
+- Biochemistry, Biotechnology and Bioinformatics: the directory calls it Biochemistry
+- Hindi: also Dean of the School of Arts and Social Sciences
+- French: listed in the staff directory with no head marked
+- Commerce: the April 2026 list named Dr. K. Kanniammal, now Dean of the school
+- Business Administration: the April 2026 list named Dr. K. Ramya
+- Biomedical Instrumentation Engineering: engineering heads are not on the staff directory or department page; school dean is Dr. S. Sivakumari, dean_engineering@avinuty.ac.in
+- Civil Engineering; Computer Science and Engineering; Electronics and Communication Engineering: department page shows no head
+- Science and Humanities (Engineering): supporting department
+- Physician Assistant: allied health school is led by a Director, Dr. K. Sambath Rani, director_ahs@avinuty.ac.in
+- Pages used: https://avinuty.ac.in/sites/avinuty.ac.in/files/2026-08/Staff%20Directory%20as%20on%2001.08.2026.pdf
+
+## Overall 151-200: Calicut University, Thenhipalem, Malapuram (gaps)
+Official site: https://uoc.ac.in/
+
+- No head email for 3 of 37: Academic Staff College (UGC-HRDC), School of Distance Education, Life Long Learning and Extension.
+- The page has no date for the head list; rotating headships may have changed. The IQAC subdomain page showed a defacement title, so it was not used as a source.
+- 5 head email(s) are personal webmail addresses (gmail, yahoo and the like) as printed on the official page; check they are current: Arabic, Drama and Fine Arts (School of Drama and Fine Arts, Thrissur), Environmental Sciences, Malayalam and Kerala Studies, Sociology.
+- Environmental Sciences: Listed as Professor and Co-ordinator.
+- Geology: Listed as Assistant Professor and Co-ordinator.
+- Institute of Tribal Studies and Research; Physical Education: Listed as Director.
+- Law: Listed as Co-ordinator in charge.
+- Political Science: Listed as Associate Professor (on deputation); check whether still head.
+- Sociology: Listed as Assistant Professor and Coordinator.
+- Academic Staff College (UGC-HRDC): Director; no email printed.
+- School of Distance Education: No email printed.
+- Life Long Learning and Extension: In charge; no email printed.
+- Two buildings for this college: Q7895155 (Wikipedia) and nirf-U-0251 (NIRF ranks). The same departments are stored under both; merge the buildings by hand.
+- Pages used: https://uoc.ac.in/index.php/the-university/people/heads-of-departments
+
+## Overall 151-200: Central Agricultural University (gaps)
+Official site: https://cau.ac.in
+
+- No head email for 13 of 13: Agricultural Engineering, Agronomy, Agricultural Economics, Animal Sciences, Basic Sciences and Humanities, Biochemistry, Physiology, Microbiology and Environmental Science, Entomology, Extension Education, Genetics and Plant Breeding, Horticulture, Plant Pathology, Soil Science and Agricultural Chemistry, Multi Technology Testing Centre and Vocational Training Centre.
+- No head emails are published on the pages read; the Faculty Strength page may show emails in a normal browser. Departments of the other constituent colleges (Umiam, Ranipool, Pasighat, Selesih and others) are not included.
+- Animal Sciences: no head named; only one faculty member shown
+- Multi Technology Testing Centre and Vocational Training Centre: a training centre listed among the departments
+- Pages used: https://cau.ac.in/departments-coa-imphal/
+
+## Overall 151-200: Dibrugarh University (gaps)
+Official site: https://www.dibru.ac.in
+
+- No head email for 36 of 36: Anthropology, Applied Geology, Applied Psychology, Assamese, Bodo, Chemistry, Commerce, Economics, Education, English, Geography, History, Life Sciences, Mathematics, Petroleum Technology, Pharmaceutical Sciences, Physics, Political Science, Sociology, Statistics, Dibrugarh University Institute of Engineering and Technology (Computer Science and Engineering, Mechanical, Electronics and Communication, Petroleum Engineering, Basic Science and Humanities), Centre for Atmospheric Studies, Centre for Biotechnology and Bioinformatics, Centre for Computer Science and Applications, Centre for Distance and Online Education, Dr. Bhupen Hazarika Centre for Studies in Performing Arts, Centre for Juridical Studies, Centre for Library and Information Science Studies, Centre for Management Studies, Centre for Social Work Studies, Centre for Studies in Journalism and Mass Communication, Centre for Studies in Languages, Centre for Studies in Philosophy, Centre for Studies in Physical Education and Sports, Centre for Tea and Agro Studies, Centre for Women's Studies.
+- Heads are not named on the current official site. Each department page has a department email (for example physics@dibru.ac.in) under Contact; a person could collect those, or check the old website archive (oldweb.dibru.ac.in), which may be out of date.
+- Anthropology; Applied Geology; Applied Psychology; Assamese; Bodo; Chemistry; Commerce; Economics; Education; English; Geography; History; Life Sciences; Mathematics; Petroleum Technology; Pharmaceutical Sciences; Political Science; Sociology; Statistics; Dibrugarh University Institute of Engineering and Technology (Computer Science and Engineering, Mechanical, Electronics and Communication, Petroleum Engineering, Basic Science and Humanities); Centre for Atmospheric Studies; Centre for Biotechnology and Bioinformatics; Centre for Computer Science and Applications; Centre for Distance and Online Education; Dr. Bhupen Hazarika Centre for Studies in Performing Arts; Centre for Juridical Studies; Centre for Library and Information Science Studies; Centre for Management Studies; Centre for Social Work Studies; Centre for Studies in Journalism and Mass Communication; Centre for Studies in Languages; Centre for Studies in Philosophy; Centre for Studies in Physical Education and Sports; Centre for Tea and Agro Studies; Centre for Women's Studies: No head named on the official site.
+- Physics: No head named; the department page gives a department address, physics@dibru.ac.in, not tied to a named head.
+
+## Overall 151-200: Dr Rajendra Prasad Central Agricultural University (gaps)
+Official site: https://rpcau.ac.in
+
+- No head email for 16 of 37: Agricultural Economics, Forestry, Plant Pathology and Nematology, Microbiology, Aquatic Animal Health Management, Aquatic Environment Management, Fish Processing Technology, Fisheries Engineering, Fisheries Economics, Extension and Statistics, Entomology (TCA), Horticulture (TCA), Agricultural Economics (TCA), Agricultural Engineering (TCA), Extension Education (TCA), Agricultural Statistics (TCA), Plant Physiology (TCA).
+- College of Community Science, School of Agribusiness and Rural Management and the College of Horticulture and Forestry (Piprakothi) were not read. Several departments show no designated head.
+- Agricultural Economics; Forestry; Plant Pathology and Nematology: Post Graduate College of Agriculture. No head named.
+- Agricultural Extension Education; Agronomy; Entomology; Horticulture; Genetics and Plant Breeding; Soil Science: Post Graduate College of Agriculture.
+- Seed Science and Technology: Post Graduate College of Agriculture. Same person heads Genetics and Plant Breeding.
+- Agricultural Biotechnology and Molecular Biology; Statistics and Computer Applications: College of Basic Sciences and Humanities.
+- Microbiology: College of Basic Sciences and Humanities. No head named.
+- Botany, Plant Physiology and Biochemistry: College of Basic Sciences and Humanities. Listed as in charge, not Head.
+- Soil and Water Conservation Engineering; Irrigation and Drainage Engineering; Farm Machinery and Power Engineering; Processing and Food Engineering: College of Agricultural Engineering and Technology.
+- Food Technology: College of Agricultural Engineering and Technology. Officer in charge, not Head.
+- Aquaculture; Fisheries Resource Management: College of Fisheries.
+- Aquatic Animal Health Management; Aquatic Environment Management; Fish Processing Technology; Fisheries Engineering; Fisheries Economics, Extension and Statistics: College of Fisheries. No head named.
+- Plant Breeding and Genetics (TCA); Agronomy (TCA); Soil Science (TCA); Plant Pathology (TCA): Tirhut College of Agriculture.
+- Entomology (TCA); Horticulture (TCA); Agricultural Economics (TCA); Agricultural Engineering (TCA); Extension Education (TCA); Agricultural Statistics (TCA); Plant Physiology (TCA): Tirhut College of Agriculture. No head named.
+- Two buildings for this college: Q7285978 (Wikipedia) and nirf-U-0075 (NIRF ranks). The same departments are stored under both; merge the buildings by hand.
+- Pages used: https://rpcau.ac.in/?p=21202 , https://rpcau.ac.in/academics/colleges/college-of-basic-sciences-humanities/ , https://rpcau.ac.in/academics/colleges/college-of-fisheries/
+
+## Overall 151-200: Dr. Y.S. Parmar University of Horticulture and Forestry (check)
+Official site: https://www.uhf.ac.in/
+
+- Department lists for the colleges at Neri (Hamirpur) and Thunag (Mandi) were not read.
+- Biotechnology; Entomology; Floriculture and Landscaping; Fruit Science; Plant Pathology; Food Science and Technology; Seed Science and Technology; Vegetable Science; Agribusiness Management: College of Horticulture, Nauni. Email is the department head's office address listed on the contact page.
+- Silviculture and Agroforestry; Forest Products; Soil Science and Water Management; Tree Improvement and Genetic Resources; Agrometeorology and Environmental Science; Social Sciences: College of Forestry, Nauni. Email is the department head's office address listed on the contact page.
+- Basic Sciences: College of Forestry, Nauni. Email is the department head's office address listed on the contact page. The department page also names Dr Ashu Chandel as Professor and Head.
+- Two buildings for this college: Q5304488 (Wikipedia) and nirf-U-0181 (NIRF ranks). The same departments are stored under both; merge the buildings by hand.
+- Pages used: https://www.uhf.ac.in/contact-us
+
+## Overall 151-200: Indian Institute of Science Education and Research, Thiruvananthapuram (gaps)
+Official site: https://www.iisertvm.ac.in/
+
+- No head email for 4 of 9: School of Chemistry, Humanities, Centre for High Performance Computing, Centre for Advanced Materials Research with International Engagement (CAMRIE).
+- Confirm the heads of Mathematics and Data Science (the Head pages do not use the word Head) and find the Chemistry school head.
+- School of Mathematics: He is the person shown on the school's Head page, but the page lists him only as Associate Professor without the word Head.
+- School of Data Science: He is the person shown on the school's Head page, listed as Associate Professor and Associate Dean (P and D), School of Physics, without the word Head.
+- School of Earth, Environmental and Sustainability Sciences: The page shows the email in an encoded form that reads as this address.
+- School of Chemistry: School site did not name a head; school office email pasoc@iisertvm.ac.in.
+- Humanities: Head not found.
+- Centre for High Performance Computing; Centre for Advanced Materials Research with International Engagement (CAMRIE): Centre page not read.
+- Pages used: https://biology.iisertvm.ac.in/people/head , https://datascience.iisertvm.ac.in/people/head , https://eess.iisertvm.ac.in/people/head
+
+## Overall 151-200: KLE Academy of Higher Education and Research (gaps)
+Official site: https://kaher.edu.in
+
+- No head email for 1 of 1: General Medicine (J.N. Medical College, Belagavi).
+- Check the department and faculty pages of J.N. Medical College (jnmc.edu) and the other constituent college sites listed on the KAHER Academic Affairs page in a normal browser; the KAHER Annual Report 2025 PDF on kaher.edu.in may also list department heads.
+- General Medicine (J.N. Medical College, Belagavi): Page says this head took over on 1 October 2014; very likely out of date.
+- Pages used: https://jnmc.edu/m-b-b-s-phase-iii-part-ii/department-of-medicine/
+
+## Overall 151-200: Kalinga University (gaps)
+Official site: https://kalingauniversity.ac.in
+
+- No head email for 11 of 11: Faculty of Arts and Humanities, Faculty of Commerce and Management, Faculty of Education, Faculty of Information Technology, Faculty of Law, Faculty of Pharmacy, Faculty of Science, Faculty of Technology, Chemistry, Biochemistry, Management.
+- The full department list and heads should be read from the Academics page in a normal browser, where it loads by script; no head emails were found, only the registrar's address.
+- Faculty of Arts and Humanities; Faculty of Technology: Dean of the faculty
+- Faculty of Science: Dean in charge of the faculty (also Deputy Dean of Academic Affairs)
+- Chemistry: department head, named as a committee member
+- Biochemistry: department head (also Chief Proctor), named as a committee member
+- Management: department page names the head role only, with no name
+- Pages used: https://kalingauniversity.ac.in/other-committees
+
+## Overall 151-200: Kerala Agricultural University (gaps)
+Official site: https://kau.in
+
+- No head email for 21 of 21: Agricultural Economics (College of Agriculture, Vellanikkara), Agricultural Engineering (College of Agriculture, Vellanikkara), Agricultural Entomology (College of Agriculture, Vellanikkara), Agricultural Extension (College of Agriculture, Vellanikkara), Agricultural Meteorology (College of Agriculture, Vellanikkara), Agricultural Microbiology (College of Agriculture, Vellanikkara), Agricultural Statistics (College of Agriculture, Vellanikkara), Agronomy (College of Agriculture, Vellanikkara), Community Science (College of Agriculture, Vellanikkara), Floriculture and Landscaping (College of Agriculture, Vellanikkara), Fruit Science (College of Agriculture, Vellanikkara), Physical Education (College of Agriculture, Vellanikkara), Plant Breeding and Genetics (College of Agriculture, Vellanikkara), Plant Pathology (College of Agriculture, Vellanikkara), Plant Physiology (College of Agriculture, Vellanikkara), Plantation Crops and Spices (College of Agriculture, Vellanikkara), Post Harvest Technology (College of Agriculture, Vellanikkara), Seed Science and Technology (College of Agriculture, Vellanikkara), Soil Science and Agricultural Chemistry (College of Agriculture, Vellanikkara), Vegetable Science (College of Agriculture, Vellanikkara), Nano Science and Technology (College of Agriculture, Vellanikkara).
+- Head emails are missing; the KAU handbook 2025-26 PDF (kau.in/sites/default/files/documents/kauhandbook_2025.pdf) likely lists them and could be checked by hand. Eight departments show no head on the teacher list. Other colleges (Vellayani, Tavanur, Forestry, etc.) were not covered.
+- Agricultural Entomology (College of Agriculture, Vellanikkara): Department page gives a department address, cohent@kau.in, not tied to the head by name.
+- Agricultural Extension (College of Agriculture, Vellanikkara); Agricultural Meteorology (College of Agriculture, Vellanikkara); Agricultural Statistics (College of Agriculture, Vellanikkara); Agronomy (College of Agriculture, Vellanikkara); Fruit Science (College of Agriculture, Vellanikkara); Physical Education (College of Agriculture, Vellanikkara); Seed Science and Technology (College of Agriculture, Vellanikkara); Nano Science and Technology (College of Agriculture, Vellanikkara): No one is marked as Head on the college's teacher list.
+- Pages used: https://cohvka.kau.in/view/teacher-profiles
+
+## Overall 151-200: Krishna Vishwa Vidyapeeth, Karad, Maharashtra (gaps)
+Official site: https://kvv.edu.in
+
+- No head email for 33 of 38: Physiology, Biochemistry, Microbiology, Forensic Medicine and Toxicology, Community Medicine, Pharmacology, Obstetrics and Gynaecology, Ophthalmology, Anaesthesiology, Radio-diagnosis, Orthopaedics, Dermatology, Venereology and Leprosy, Psychiatry, Respiratory Medicine, Neurosurgery, Plastic and Reconstructive Surgery, Cardiology, Urology, Otorhinolaryngology (ENT), Critical Care Medicine, Neuro-anaesthesia, Emergency Medicine, Medical Gastroenterology, Medical Oncology, Oral Medicine and Radiology (School of Dental Sciences), Conservative Dentistry and Endodontics (School of Dental Sciences), Prosthodontics and Crown and Bridge (School of Dental Sciences), Oral Pathology and Microbiology (School of Dental Sciences), Periodontology (School of Dental Sciences), Public Health Dentistry (School of Dental Sciences), Orthodontics and Dentofacial Orthopaedics (School of Dental Sciences), Paedodontics and Preventive Dentistry (School of Dental Sciences), Oral and Maxillofacial Surgery (School of Dental Sciences).
+- Most medical heads come from a July 2024 list; Pathology has already changed, so open each department page for the current head and HOD email. Dental, nursing, physiotherapy, pharmacy and allied sciences heads still to be filled.
+- Anatomy: Page meta description names Dr. Megha Arun Doshi instead; HOD section used.
+- Physiology; Biochemistry; Microbiology; Forensic Medicine and Toxicology; Community Medicine; Pharmacology; Obstetrics and Gynaecology; Ophthalmology; Anaesthesiology; Radio-diagnosis; Orthopaedics; Dermatology, Venereology and Leprosy; Psychiatry; Respiratory Medicine; Neurosurgery; Plastic and Reconstructive Surgery; Cardiology; Urology; Otorhinolaryngology (ENT); Critical Care Medicine; Neuro-anaesthesia; Emergency Medicine; Medical Gastroenterology: Name from the HOD and unit head list dated 31.07.2024; department page not read.
+- Pathology: HOD profile says head since 01/07/2025; older text on the page and the July 2024 list name Dr. S. R. Kanetkar.
+- General Surgery: Page meta description names Dr. Hemant Janugade instead; HOD section used.
+- Paediatrics: Page meta description names Dr. V Y Kshirsagar instead; HOD section used.
+- Medical Oncology: Not in the July 2024 HOD list; page not read.
+- Oral Medicine and Radiology (School of Dental Sciences); Conservative Dentistry and Endodontics (School of Dental Sciences); Prosthodontics and Crown and Bridge (School of Dental Sciences); Oral Pathology and Microbiology (School of Dental Sciences); Periodontology (School of Dental Sciences); Public Health Dentistry (School of Dental Sciences); Orthodontics and Dentofacial Orthopaedics (School of Dental Sciences); Paedodontics and Preventive Dentistry (School of Dental Sciences); Oral and Maxillofacial Surgery (School of Dental Sciences): Dental department page not read; head not shown on the dental faculty page.
+- Pages used: https://kvv.edu.in/faculty-medical-sciences/Pathology/ , https://kvv.edu.in/faculty-medical-sciences/Pediatrics/ , https://kvv.edu.in/faculty-medical-sciences/anatomy/
+
+## Overall 151-200: Manav Rachna International Institute of Research and Studies (gaps)
+Official site: https://manavrachna.edu.in/mriirs
+
+- No head email for 19 of 20: Computer Science and Engineering, Civil Engineering, Electronics and Communication Engineering, Applied Sciences, Biotechnology, Computer Applications, Management Studies, Commerce, Economics, Nutrition and Dietetics, Physiotherapy, Applied Psychology, Design, Hotel Management, Dental Sciences, English, Journalism and Mass Communication, Social and Political Studies, Neuro Rehabilitation.
+- Emails need each head's profile page (they are behind email protection). Heads for CSE, Civil, English, Journalism, Social and Political Studies and Neuro Rehabilitation were not shown; check department pages.
+- Computer Science and Engineering: No head of department shown in the faculty list; Dr. Rashima Mahajan is listed as Professor and Dean IQAC in this department.
+- Civil Engineering: No head shown in the faculty list.
+- Electronics and Communication Engineering: Main site lists Dr. Abhiruchi Passi as Professor and HOD; the rd.manavrachna.edu.in copy instead lists Dr. Ashu Gautam as Professor and Head. Check which is current.
+- Mechanical Engineering: Email is hidden behind the site's email protection and was decoded from the link, not shown as plain text.
+- Management Studies: Listed as Director and HOD; Dr. Deepti Dabas Hazarika is Professor and Dean in the same department (rd copy).
+- Commerce: CS Dr. Monika Goel is listed as Professor and Dean in Commerce (rd copy).
+- Design: Only on the rd.manavrachna.edu.in copy of the faculty list (HOD, Design); Dr. Pardeep Kumar is Dean, School of Design.
+- Hotel Management: Listed as Dean and Director, School of Culinary and Hotel Management, not as HOD (rd copy).
+- Dental Sciences: Listed as Prof. and Head, Department of Dental Sciences.
+- English; Journalism and Mass Communication; Social and Political Studies; Neuro Rehabilitation: No head shown.
+- Pages used: https://manavrachna.edu.in/mriirs/academics/teaching-faculty , https://manavrachna.edu.in/mriirs/academics/teaching-faculty/manoj-nayak , https://rd.manavrachna.edu.in/mriirs/academics/teaching-faculty
+
+## Overall 151-200: Meenakshi Academy of Higher Education and Research (gaps)
+Official site: https://maher.ac.in
+
+- No head email for 31 of 31: Oral and Maxillofacial Surgery, Periodontology, Conservative Dentistry and Endodontics, Oral Pathology and Microbiology, Orthodontics and Dentofacial Orthopedics, Prosthodontics and Crown and Bridge, Pedodontics and Preventive Dentistry, Public Health Dentistry, Oral Medicine and Radiology, Anatomy (dental college), Physiology (dental college), Biochemistry (dental college), General Pathology (dental college), Microbiology (dental college), Pharmacology (dental college), Anatomy, Physiology, Biochemistry, Pharmacology, Microbiology, Forensic Medicine, Pathology, Community Medicine, General Medicine, Respiratory Medicine, Psychiatry, Dermatology, General Surgery, Orthopaedics, Ophthalmology, Otorhinolaryngology (ENT).
+- Finish the medical college departments after ENT on mmchri.ac.in/faculty, and check the other constituent colleges (nursing, pharmacy, engineering, allied health, physiotherapy, arts and science). No HOD emails are published.
+- Oral and Maxillofacial Surgery; Periodontology; Conservative Dentistry and Endodontics; Oral Pathology and Microbiology; Orthodontics and Dentofacial Orthopedics; Prosthodontics and Crown and Bridge; Pedodontics and Preventive Dentistry; Public Health Dentistry; Oral Medicine and Radiology; Biochemistry (dental college); General Pathology (dental college); Pharmacology (dental college): Meenakshi Ammal Dental College.
+- Anatomy (dental college); Physiology (dental college); Microbiology (dental college): Meenakshi Ammal Dental College. No head shown.
+- Anatomy; Physiology; Biochemistry; Pharmacology; Microbiology; Forensic Medicine; General Medicine; Dermatology; General Surgery; Orthopaedics; Ophthalmology; Otorhinolaryngology (ENT): Meenakshi Medical College Hospital and Research Institute.
+- Pathology: Meenakshi Medical College Hospital and Research Institute. No HOD marked; V Eswari is listed as Vice Principal and Professor.
+- Community Medicine; Respiratory Medicine; Psychiatry: Meenakshi Medical College Hospital and Research Institute. No HOD marked.
+- Pages used: https://madch.edu.in/bms/ , https://madch.edu.in/clinical/ , https://mmchri.ac.in/faculty/
+
+## Overall 151-200: NIMS University (gaps)
+Official site: https://nimsuniversity.org/
+
+- No head email for 20 of 20: NIMS Institute of Engineering and Technology, NIMS School of Computing and Artificial Intelligence, NIMS School of Business, NIMS School of Law, NIMS Institute of Hotel Management, NIMS School of Allied Science and Technology, NIMS School of Humanities and Liberal Arts, NIMS Institute of Aviation, NIMS Institute of Fashion, NIMS Institute of Tourism Management, NIMS Institute of Journalism and Mass Communication, NIMS Institute of Public Health and Governance, National Institute of Medical Sciences (Medical College), NIMS Dental College, NIMS College of Allied and Health Care Sciences, NIMS College of Physiotherapy and Occupational Therapy, NIMS Institute of Pharmacy, NIMS Nursing College, NIMS School of Forensic Science, NIMS Axel Pries Institute of Public Health and Biomedical Sciences.
+- Heads for the remaining institutes and any emails need to come from each institute page or by contacting the university; the medical college has its own site that was not read.
+- NIMS Institute of Engineering and Technology: Page read; no head named.
+- NIMS School of Computing and Artificial Intelligence; NIMS Institute of Hotel Management; NIMS School of Allied Science and Technology; NIMS School of Humanities and Liberal Arts; NIMS Institute of Aviation; NIMS Institute of Fashion; NIMS Institute of Tourism Management; NIMS Institute of Journalism and Mass Communication; NIMS Institute of Public Health and Governance; NIMS College of Allied and Health Care Sciences; NIMS School of Forensic Science; NIMS Axel Pries Institute of Public Health and Biomedical Sciences: Institute page not read; head not recorded.
+- NIMS School of Business: Shown as Principal, caption reads Principal / HOD; no email.
+- NIMS School of Law: Shown as Head of Department under the HOD's message; no email.
+- National Institute of Medical Sciences (Medical College): Separate website for the medical college; not read.
+- NIMS Dental College; NIMS College of Physiotherapy and Occupational Therapy; NIMS Nursing College: Shown as Principal; no email.
+- NIMS Institute of Pharmacy: Shown as Director; no email.
+- Pages used: https://nimsuniversity.org/nims-college-of-physiotherapy-and-occupational-therapy , https://nimsuniversity.org/nims-institute-of-dental , https://nimsuniversity.org/nims-institute-of-pharmacy
+
+## Overall 151-200: Odisha University of Agriculture and Technology (gaps)
+Official site: https://ouat.ac.in/
+
+- No head email for 11 of 16: Soil Science, Agricultural Economics, Plant Pathology, Entomology, Nematology, Agricultural Extension Education, Vegetable Science, Floriculture and Landscaping, Plant Physiology, Molecular Biology and Biotechnology, Fruit Science.
+- Check each remaining department page of the College of Agriculture (Plant Pathology, Entomology, Extension, Horticulture branches, Agricultural Economics) for the current head and email; the Board of Faculty list appears out of date.
+- Agronomy: Undated Board of Faculty page names Prof. Prasannajit Mishra instead; department page used as more likely current.
+- Agricultural Meteorology: Undated Board of Faculty page names Prof. Tushar Ranjan Mohanty instead; department page used. Second email spelled 'mohaptra' as printed.
+- Soil Science: No email on the department page.
+- Agricultural Economics: From the undated Board of Faculty list; department page could not be fetched.
+- Plant Pathology; Entomology; Nematology; Agricultural Extension Education; Vegetable Science; Floriculture and Landscaping; Plant Physiology; Molecular Biology and Biotechnology; Fruit Science: From the undated Board of Faculty list; may be out of date (two departments checked showed a different head).
+- Pages used: https://ouat.ac.in/college-of-agriculture-bhubaneswar/board-of-faculty/ , https://ouat.ac.in/college-of-agriculture-bhubaneswar/department-of-agricultural-meteorology/ , https://ouat.ac.in/college-of-agriculture-bhubaneswar/department-of-agricultural-statistics/
+
+## Overall 151-200: Periyar University (gaps)
+Official site: https://www.periyaruniversity.ac.in
+
+- No head email for 28 of 28: Biochemistry, Biotechnology, Microbiology, Computer Science, Library and Information Science, Mathematics, Statistics, Physics, Chemistry, Geology, Commerce, Economics, Management Studies, English, Tamil, Education, Food Science and Nutrition, Textiles and Apparel Design, Sociology, Psychology, Journalism and Mass Communication, History, Botany, Zoology, Nutrition and Dietetics, Energy Science and Technology, Environmental Science, Physical Education.
+- Heads and emails for 23 departments need to be copied by hand from each department page once the site loads; only four heads are known, from the Deans page, and none has an email.
+- Microbiology: also Dean, Research Affairs; read from the Deans page
+- Geology: Senior Professor and Head, also Dean, Student Affairs; read from the Deans page
+- Economics: also Dean, Faculty of Arts; read from the Deans page
+- Zoology: also Dean, Faculty of Science; read from the Deans page
+- Pages used: https://www.periyaruniversity.ac.in/Dean.php
+
+## Overall 151-200: Pondicherry University (gaps)
+Official site: https://www.pondiuni.edu.in/
+
+- No head email for 35 of 53: Electronic Media and Mass Communication, Applied Psychology, Banking Technology, Commerce (Karaikal Campus), International Business, Management Studies (Karaikal Campus), Management Studies (Port Blair Campus), Tourism Studies, Coastal Disaster Management, Biochemistry and Molecular Biology, Bioinformatics, Ecology and Environmental Sciences, Food Science and Technology, Ocean Studies and Marine Biology, Centre for Foreign Languages, French, Hindi, Philosophy, Physical Education and Sports, Sanskrit, Centre for European Studies, Centre for Maritime Studies, Centre for Study of Social Inclusion, Centre for Women's Studies, UMISARC - Centre for South Asian Studies, Centre for Pollution Control and Environmental Engineering, Computer Science (Karaikal Campus), Centre for Adult and Continuing Education, Performing Arts, Library and Information Science, Centre for Nano Sciences and Technology, Green Energy Technology, Tamil (Subramania Bharathi School of Tamil Language and Literature), Education, Law.
+- About 33 departments and centres still need their head read from their own page (pattern pondiuni.edu.in/department/<slug>/), where a head.<code>@pondiuni.ac.in mailbox is usually shown.
+- Earth Sciences; Mathematics: Head (in charge).
+- Electronic Media and Mass Communication; Applied Psychology: Head (in charge) named on the home page; email not read from the department page.
+- Banking Technology; Commerce (Karaikal Campus); International Business; Management Studies (Karaikal Campus); Management Studies (Port Blair Campus); Tourism Studies; Coastal Disaster Management; Biochemistry and Molecular Biology; Bioinformatics; Ecology and Environmental Sciences; Food Science and Technology; Ocean Studies and Marine Biology; Centre for Foreign Languages; French; Hindi; Philosophy; Physical Education and Sports; Sanskrit; Centre for European Studies; Centre for Maritime Studies; Centre for Study of Social Inclusion; Centre for Women's Studies; UMISARC - Centre for South Asian Studies; Centre for Pollution Control and Environmental Engineering; Computer Science (Karaikal Campus); Centre for Adult and Continuing Education; Performing Arts; Library and Information Science; Centre for Nano Sciences and Technology; Green Energy Technology: Department page not read within budget.
+- Tamil (Subramania Bharathi School of Tamil Language and Literature); Education; Law: School page not read within budget.
+- Pages used: https://www.pondiuni.edu.in/ , https://www.pondiuni.edu.in/department/department-of-anthropology/ , https://www.pondiuni.edu.in/department/department-of-biotechnology/
+
+## Overall 151-200: Pt. Bhagwat Dayal Sharma University of Health Sciences (gaps)
+Official site: https://www.uhsr.ac.in/
+
+- No head email for 16 of 16: Conservative Dentistry, Orthodontics, Prosthodontics, Pedodontics and Preventive Dentistry, Oral Anatomy, Dental Materials, Public Health Dentistry, Periodontics, Oral and Maxillofacial Surgery, Oral Medicine and Radiology, Oral Pathology, Post Graduate Institute of Medical Sciences (PGIMS) - medical college departments, College of Pharmacy, College of Nursing, College of Physiotherapy, State Institute of Mental Health (SIMH).
+- Retry pgimsrohtak.ac.in later for the PGIMS department heads; the PGIDS faculty list is a scanned PDF that could be read by eye for heads.
+- Conservative Dentistry; Orthodontics; Pedodontics and Preventive Dentistry; Oral Anatomy; Dental Materials; Public Health Dentistry; Periodontics; Oral and Maxillofacial Surgery; Oral Medicine and Radiology; Oral Pathology: Post Graduate Institute of Dental Sciences (PGIDS). Department page not read; the PGIDS faculty list PDF has no readable text.
+- Prosthodontics: PGIDS. The home page describes the Principal, Dr. Manu Rathee, as Senior Professor and Head, Prosthodontics. The site's query address principal.pgids@uhsr.ac.in is the Principal's office address.
+- Post Graduate Institute of Medical Sciences (PGIMS) - medical college departments: The PGIMS website did not respond (connection timeout in the browser, robots file unreachable for the page reader), so its clinical and pre-clinical departments could not be listed.
+- College of Pharmacy; College of Nursing; College of Physiotherapy; State Institute of Mental Health (SIMH): Constituent institute; not read.
+- Two buildings for this college: Q30254074 (Wikipedia) and nirf-pt-bhagwat-dayal-sharma-university-health-sciences-haryana (NIRF ranks). The same departments are stored under both; merge the buildings by hand.
+- Pages used: https://www.pgids.ac.in/
+
+## Overall 151-200: Sawai Man Singh Medical College (missing)
+Official site: https://medicaleducation.rajasthan.gov.in/smsjaipur/
+
+- Nothing could be read: Official site on the Rajasthan medical education portal did not answer: fetches failed (robots.txt unreachable) and the cloud browser got a connection timeout..
+- Retry the Rajasthan medical education portal page for SMS Medical College (it may only answer from Indian networks) and copy its department and head list.
+- Two buildings for this college: Q7428546 (Wikipedia) and nirf-N-17 (NIRF ranks). Merge the buildings by hand.
+
+## Overall 151-200: Suresh Gyan Vihar University (gaps)
+Official site: https://www.gyanvihar.org/
+
+- No head email for 16 of 16: School of Engineering and Technology, School of Pharmacy, School of Agriculture, School of Applied Sciences, School of Health Care - Physiotherapy, School of Health Care - Clinical Psychology, School of Education, School of Hotel Management, School of Interdisciplinary and Liberal Studies, Gyan Vihar Centre of Arts and Design, International School of Business Management, School of Law, Computer Science and Engineering (AESTR), Gyan Vihar Business School, Centre for Bio-Digital Intelligence, Centre for Climate Change and Water Research.
+- Heads' emails are not on the school pages; the university telephone directory PDF (gyanvihar.org disclosure section) may list them and should be opened by hand. Engineering department heads sit on the engineering.gyanvihar.org subdomain.
+- School of Engineering and Technology; School of Pharmacy; School of Agriculture; International School of Business Management: Dean. No email printed on the page.
+- School of Applied Sciences: Principal. No email printed on the page.
+- School of Health Care - Physiotherapy: Head, Department of Physiotherapy. No email printed on the page.
+- School of Health Care - Clinical Psychology: Head, Clinical Psychology. No email printed on the page.
+- School of Education: Principal and Dean. No email printed on the page.
+- School of Hotel Management: Listed as HOD of the school. No email printed on the page.
+- School of Interdisciplinary and Liberal Studies; School of Law: Head of school. No email printed on the page.
+- Gyan Vihar Centre of Arts and Design: Listed as Program Head. No email printed on the page.
+- Computer Science and Engineering (AESTR); Gyan Vihar Business School; Centre for Bio-Digital Intelligence; Centre for Climate Change and Water Research: Page not read within budget.
+- Pages used: https://www.gyanvihar.org/school/agriculture , https://www.gyanvihar.org/school/applied-sciences , https://www.gyanvihar.org/school/arts-and-design
+
+## Overall 151-200: Swami Rama Himalayan University (gaps)
+Official site: https://srhu.edu.in
+
+- No head email for 9 of 40: Neonatology, Paediatric Surgery, Gastroenterology, Clinical Haematology, Medical Oncology, Nuclear Medicine, Physical Medicine and Rehabilitation, Clinical Psychology, Medical Physics.
+- Heads for Neonatology, Paediatric Surgery, Gastroenterology, Clinical Haematology, Medical Oncology, Nuclear Medicine and Physical Medicine are not marked; the faculty list is from May 2025, and the non-medical schools still need their heads collected.
+- 4 head email(s) are personal webmail addresses (gmail, yahoo and the like) as printed on the official page; check they are current: Forensic Medicine and Toxicology, General Surgery, Orthopaedics, Psychiatry.
+- Psychiatry: only a personal webmail address is printed
+- Critical Care Medicine: the printed address does not match the name; copied as printed
+- Urology; Emergency Medicine: Associate Professor in charge; no head title
+- Neonatology; Paediatric Surgery; Gastroenterology; Clinical Haematology; Medical Oncology; Nuclear Medicine; Physical Medicine and Rehabilitation: no head marked on the faculty list
+- Clinical Psychology; Medical Physics: not on the medical college faculty list
+- Pages used: https://hims.srhu.edu.in/dme-faculty-details/ , https://hims.srhu.edu.in/wp-content/uploads/2025/06/Faculty-List-for-website-HIMS-31.05.2025.pdf
+
+## Overall 151-200: University College of Medical Sciences (gaps)
+Official site: https://www.ucms.ac.in
+
+- No head email for 11 of 23: Anaesthesiology, Biostatistics and Medical Informatics, Dentistry, Dermatology, Endocrinology, Ophthalmology, Orthopaedics, Otorhinolaryngology, Psychiatry, Radiology, Respiratory Medicine.
+- Heads and emails for Biostatistics and Medical Informatics, Dentistry, Dermatology, Endocrinology, Ophthalmology, Orthopaedics, Otorhinolaryngology, Psychiatry, Radiology and Respiratory Medicine can be copied from each department page (same layout); the Anaesthesiology head's printed email is garbled and should be checked.
+- Anaesthesiology: the page prints the address with a stray garbled word in it, so it was left out; most likely the handle mmohta at ucms.ac.in
+- Biostatistics and Medical Informatics; Dentistry; Dermatology; Endocrinology; Ophthalmology; Orthopaedics; Otorhinolaryngology; Psychiatry; Radiology; Respiratory Medicine: department page not read (fetch budget)
+- Pages used: https://www.ucms.ac.in/departments/anaesthesiology , https://www.ucms.ac.in/departments/anatomy , https://www.ucms.ac.in/departments/biochemistry
+
+## Overall 151-200: University of Lucknow (check)
+Official site: https://www.lkouniv.ac.in/
+
+- A few heads hold several departments (for example Dr. Arvind Mohan for Defence Studies, Linguistics and Persian), which may be additional charge; spot check two links where the visible email differs from the mail link.
+- 37 head email(s) are personal webmail addresses (gmail, yahoo and the like) as printed on the official page; check they are current: Abhinavgupt Institute of Aesthetics and Shaiva Philosophy, Ancient Indian History and Archaeology, Anthropology, Applied Economics, Biochemistry, Botany, Chemistry, Commerce, Computer Science, Defence Studies, Dr. Giri Lal Gupta Institute of Public Health and Public Affairs, Education, Faculty of Agriculture, Geography, Geology, Hindi and Modern Indian Languages, Institute of Advanced Molecular Genetics and Infectious Diseases, Institute of Development Studies, Institute of Management Sciences, Jyotir Vigyan, Library and Information Science, Linguistics, Management, Mathematics and Astronomy, ONGC Centre of Advanced Studies, Oriental Studies in Sanskrit, Philosophy, Political Science, Population Research Centre, Psychology, Public Administration, Sanskrit and Prakrit Languages, Social Work, Sociology, Statistics, Western History, Zoology.
+- Ancient Indian History and Archaeology: Department name printed as Ancient History and Archaeology.
+- Geography: The page also lists drdklu@gmail.com in this row, which belongs to another head; left out.
+- Home Science: Head post held by the Dean, Faculty of Arts; Dr. Meera Singh is shown as coordinator. Email is the Dean of Arts address.
+- Journalism and Mass Communication: Dr. Mukul Srivastava (srivastava_mukul@lkouniv.ac.in) is also listed as coordinator.
+- Jyotir Vigyan: Head post held by the Dean, Faculty of Arts; Dr. Shyamlesh Kumar Tiwari is listed beside it, probably as coordinator.
+- Social Work: The visible email is socialwork@lkouniv.ac.in but the page's link behind it points to a different address.
+- Computer Science: The visible email is comp_science@lkouniv.ac.in but the page's link behind it points to a different address.
+- APJ Abdul Kalam Centre for Innovation; Dr. Giri Lal Gupta Institute of Public Health and Public Affairs; Dr. Shanker Dayal Sharma Institute of Democracy; Institute of Advanced Molecular Genetics and Infectious Diseases; Institute for Development of Advanced Computing; Institute for Food Processing and Technology; Institute for Wildlife Sciences; Institute of Development Studies; Institute of Hydrocarbon, Energy and Geo-Resources; Institute of Management Sciences; Institute of Women's Studies; ONGC Centre of Advanced Studies; Population Research Centre: Director or coordinator of the institute or centre.
+- Institute of Tourism Studies: Listed as coordinator.
+- Institute of Pharmaceutical Sciences: Visible email is director_pharma@lkouniv.ac.in; the link behind it is misspelt on the page.
+- Faculty of Engineering and Technology; Faculty of Yoga and Alternative Medicine; Faculty of Agriculture; Abhinavgupt Institute of Aesthetics and Shaiva Philosophy: No separate department head list; the Dean of the faculty is given as head.
+- Pages used: https://www.lkouniv.ac.in/en/article/deans , https://www.lkouniv.ac.in/en/page/directors-coordinators , https://www.lkouniv.ac.in/en/page/head-of-departments
