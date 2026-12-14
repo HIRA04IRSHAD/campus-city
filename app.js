@@ -18,18 +18,31 @@ const DISTRICTS = [
   { key: 'IIT', name: 'IITs', color: '#ff8a5c', center: true },
   { key: 'NIT', name: 'NITs', color: '#5cc8ff' },
   { key: 'IIIT', name: 'IIITs & IISERs', color: '#b68cff', members: ['IIIT', 'IISER'] },
-  { key: 'Govt', name: 'State & Govt colleges', color: '#7ee0a1' },
-  { key: 'Private', name: 'Private colleges', color: '#ffd166' },
-  { key: 'University', name: 'Universities', color: '#4fd1c5' },
+  { key: 'INI', name: 'Other national institutes', color: '#ff6fb5' },
+  { key: 'CentralU', name: 'Central universities', color: '#4fe3d0' },
+  { key: 'StateU', name: 'State universities', color: '#a6e35d' },
+  { key: 'DeemedU', name: 'Deemed universities', color: '#e7a6ff' },
+  { key: 'PrivateU', name: 'Private universities', color: '#ffb347' },
+  // 'University': NIRF-only universities from data/rankings.json, whose type NIRF does not state
+  { key: 'OtherU', name: 'Universities, type not stated', color: '#c3c9d9', members: ['OtherU', 'University'] },
+  { key: 'Govt', name: 'Govt engineering colleges', color: '#7ee0a1' },
+  { key: 'Private', name: 'Private engineering colleges', color: '#ffd166' },
+  { key: 'Other', name: 'Engineering colleges, type not stated', color: '#9aa3b8' },
+  // districts for institutions that are only in an official NIRF 2025 list (data/rankings.json "added")
   { key: 'Medical', name: 'Medical & dental', color: '#ff6b9d' },
   { key: 'Management', name: 'Management', color: '#c3e86b' },
   { key: 'Pharmacy', name: 'Pharmacy', color: '#7aa2ff' },
   { key: 'Law', name: 'Law', color: '#d9a066' },
   { key: 'Agriculture', name: 'Agriculture', color: '#8fbf5a' },
-  { key: 'Other', name: 'Type not stated', color: '#9aa3b8' },
+  { key: 'Institute', name: 'Other colleges & institutes', color: '#8fa8ff' },
 ];
-const districtOf = (cat) => DISTRICTS.find((d) => (d.members || [d.key]).includes(cat)) || DISTRICTS.at(-1);
-const TYPE_LABEL = { IIT: 'IIT · Central Govt', NIT: 'NIT · Central Govt', IIIT: 'IIIT', IISER: 'IISER · Central Govt', Govt: 'Government college', Private: 'Private college', University: 'University', Medical: 'Medical or dental college', Management: 'Management institute', Pharmacy: 'Pharmacy college', Law: 'Law school', Agriculture: 'Agriculture institute', Other: 'Government/private not stated' };
+const districtOf = (cat) => DISTRICTS.find((d) => (d.members || [d.key]).includes(cat)) || DISTRICTS.find((d) => d.key === 'Other');
+const TYPE_LABEL = {
+  IIT: 'IIT · Central Govt', NIT: 'NIT · Central Govt', IIIT: 'IIIT', IISER: 'IISER · Central Govt', INI: 'Institute of National Importance',
+  CentralU: 'Central university', StateU: 'State university', DeemedU: 'Deemed university', PrivateU: 'Private university', OtherU: 'University (type not stated)',
+  University: 'University (type not stated)', Medical: 'Medical or dental college', Management: 'Management institute', Pharmacy: 'Pharmacy college', Law: 'Law school', Agriculture: 'Agriculture institute',
+  Govt: 'Government engineering college', Private: 'Private engineering college', Other: 'Engineering college (govt/private not stated)', Institute: 'College / institute',
+};
 
 const CELL = 11;
 const $ = (id) => document.getElementById(id);
@@ -49,46 +62,52 @@ for (const o of base.institutes) {
   const d = deptData?.institutes?.[o.id];
   if (d?.departments?.length) { o.depts = d.departments; o.deptsChecked = d.checkedAt; o.headTitle = d.headTitle || 'HOD'; }
 }
-for (const o of base.institutes) o.nirf = rankData?.ranks?.[o.id] || null;
 const orgs = mergeSubmissions(base.institutes, subs);
+for (const o of orgs) o.ranks ||= {};
+
+// ---------- rankings ----------
+// Two sources share one model, o.ranks[key] = { rank | band, year, sortKey }:
+// - the official NIRF 2025 lists (data/rankings.json), keys NIRF25_<list>. NIRF publishes exact ranks at the
+//   top and bands (e.g. 101-150) below; a band sorts at its midpoint and is always shown as the band.
+// - each institute's Wikipedia ranking box (data/institutes.json "rankings"): NIRF, QS, THE, ARWU and
+//   Indian magazines, the latest year on that page, so years differ between institutes.
+const bandMid = (b) => { const [a, z] = String(b).split('-').map(Number); return z ? (a + z) / 2 : a; };
+const RANKINGS = {}, RANK_URL = {};
+for (const r of rankData?.rankings || []) { RANKINGS['NIRF25_' + r.key] = r.label; RANK_URL['NIRF25_' + r.key] = r.url; }
+Object.assign(RANKINGS, base.rankings || { NIRF_E: 'NIRF Engineering' });
+if (rankData) {
+  for (const o of orgs) {
+    for (const [k, r] of Object.entries(rankData.ranks[o.id] || {})) {
+      o.ranks['NIRF25_' + k] = { ...r, year: rankData.year, sortKey: r.rank ?? bandMid(r.band) };
+    }
+  }
+}
+const rankCount = Object.fromEntries(Object.keys(RANKINGS).map((k) => [k, orgs.filter((o) => o.ranks[k]).length]));
+const maxKey = Object.fromEntries(Object.keys(RANKINGS).map((k) => [k, Math.max(1, ...orgs.map((o) => o.ranks[k]?.sortKey || 0))]));
+let rankBy = new URLSearchParams(location.search).get('rank');
+if (!rankCount[rankBy]) rankBy = ['NIRF25_overall', 'NIRF_O'].find((k) => rankCount[k]) || Object.keys(RANKINGS).find((k) => rankCount[k]);
 $('count').textContent = orgs.length;
 $('sources').innerHTML = base.sources.map((s) => `<li>${esc(s)}</li>`).join('')
   + (rankData ? `<li>${esc(rankData.source)}: ${rankData.rankings.length} ranking lists</li>` : '')
   + '<li>Approved community submissions</li>';
-
-// ---------- rankings ----------
-// Each ranking is one list the user can pick. NIRF publishes exact ranks at the top and rank bands
-// (e.g. 101-150) below; a band sorts at its midpoint and is always shown as the band, never as a guess.
-const RANKINGS = [
-  ...(rankData?.rankings || []).map((r) => ({ ...r, get: (o) => o.nirf?.[r.key] })),
-  { key: 'wiki', label: 'NIRF Engineering, latest on Wikipedia (mixed years)', url: null, get: (o) => o.nirfEngineering },
-];
-const bandMid = (b) => { const [a, z] = String(b).split('-').map(Number); return z ? (a + z) / 2 : a; };
-const sortKeyOf = (r) => (r ? (r.sortKey ?? r.rank ?? bandMid(r.band)) : null);
-let ranking = RANKINGS[0];
-const rankOf = (o, R = ranking) => R.get(o) || null;
-const keyOf = (o) => sortKeyOf(rankOf(o)) ?? 9999;
-for (const R of RANKINGS) {
-  const keys = orgs.map((o) => sortKeyOf(R.get(o))).filter(Boolean);
-  R.count = keys.length;
-  R.span = Math.max(R.count, ...keys);
-}
 
 function mergeSubmissions(list, submissions) {
   const byName = new Map(list.map((o) => [o.name.toLowerCase(), o]));
   for (const s of submissions) {
     if (s.type && s.type !== 'Institute') continue; // companies/startups get their own districts later
     const subCat = s.ownership === 'Private' ? 'Private' : s.ownership === 'Govt' ? 'Govt' : null;
+    const rank = s.rank ? { NIRF_E: { rank: +s.rank, year: s.year || null, sortKey: +s.rank } } : null;
     const target = byName.get(String(s.name).toLowerCase());
     const patch = {
       website: s.website, city: s.city, state: s.state, email: s.email, phone: s.phone,
       hours: s.hours ? { ...s.hours, tz: 'Asia/Kolkata', verified: true } : undefined,
       hiring: s.hiring,
-      category: target && ['IIT', 'NIT', 'IIIT', 'IISER'].includes(target.category) ? undefined : subCat,
+      // only engineering-college districts are decided by govt/private; universities keep their type
+      category: target && !['Govt', 'Private', 'Other'].includes(target.category) ? undefined : subCat,
     };
     Object.keys(patch).forEach((k) => patch[k] == null || patch[k] === '' ? delete patch[k] : 0);
-    if (target) Object.assign(target, patch);
-    else list.push({ id: 'sub-' + list.length, name: s.name, category: subCat || 'Other', nirfEngineering: s.rank ? { rank: +s.rank, year: s.year || null, sortKey: +s.rank } : null, ...patch, community: true });
+    if (target) { Object.assign(target, patch); if (rank) target.ranks = { ...target.ranks, ...rank }; }
+    else list.push({ id: 'sub-' + list.length, name: s.name, category: subCat || 'Other', ranks: rank || {}, ...patch, community: true });
   }
   return list;
 }
@@ -133,13 +152,13 @@ const scene = new THREE.Scene();
 scene.background = new THREE.Color('#070a14');
 scene.fog = new THREE.FogExp2('#070a14', 0.0011);
 
-const camera = new THREE.PerspectiveCamera(50, innerWidth / innerHeight, 1, 5000);
+const camera = new THREE.PerspectiveCamera(50, innerWidth / innerHeight, 1, 12000);
 camera.position.set(140, 210, 300);
 const controls = new MapControls(camera, renderer.domElement);
 controls.enableDamping = true;
 controls.maxPolarAngle = 1.38;
 controls.minDistance = 30;
-controls.maxDistance = 1800;
+controls.maxDistance = 4000;
 
 scene.add(new THREE.HemisphereLight('#7f92c9', '#1a1f30', 1.6));
 const moon = new THREE.DirectionalLight('#9fb3ff', 0.9);
@@ -155,7 +174,7 @@ const bloom = new UnrealBloomPass(new THREE.Vector2(innerWidth, innerHeight), 0.
 composer.addPass(bloom);
 composer.addPass(new OutputPass());
 
-const ground = new THREE.Mesh(new THREE.PlaneGeometry(4000, 4000), new THREE.MeshStandardMaterial({ color: '#0a0e1a', roughness: 1 }));
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(16000, 16000), new THREE.MeshStandardMaterial({ color: '#0a0e1a', roughness: 1 }));
 ground.rotation.x = -Math.PI / 2;
 scene.add(ground);
 
@@ -180,7 +199,7 @@ function windowTexture(lit) {
 const facadeTex = windowTexture(false);
 const glowTex = windowTexture(true);
 
-// Shared materials (one per look, not one per building) keep 700+ buildings fast
+// Shared materials (one per look, not one per building) keep thousands of buildings fast
 const matCache = new Map();
 function sideMat(ranked, lit, dim) {
   const k = `s${+ranked}${+lit}${+dim}`;
@@ -224,25 +243,31 @@ function spiralCells(n) {
   cells.sort((a, b) => a[0] ** 2 + a[1] ** 2 - (b[0] ** 2 + b[1] ** 2) || Math.atan2(a[1], a[0]) - Math.atan2(b[1], b[0]));
   return cells.slice(0, n);
 }
+// Height from the selected ranking, on a log scale fitted to that ranking's length (rank 1 = tallest)
+const rankOf = (o, k = rankBy) => o.ranks?.[k] || null;
 function heightOf(o) {
-  const k = sortKeyOf(rankOf(o));
-  if (!k) return 5; // not ranked in the chosen list
-  // the scale follows the list's length, so a 10-entry list and a 300-entry list both fill the skyline
-  const span = ranking.span + 20;
-  return 8 + 82 * Math.pow(Math.max(0, 1 - Math.log(k) / Math.log(span)), 1.4);
+  const k = rankOf(o)?.sortKey;
+  if (!k) return 5; // not in this ranking
+  const span = Math.log(Math.max(20, maxKey[rankBy] * 1.15));
+  return 8 + 82 * Math.pow(Math.max(0, 1 - Math.log(k) / span), 1.4);
 }
+// Wider towers and red beacons for the top of the list, scaled to the list's length so a
+// 10-entry list does not light up entirely and a 300-entry list still has a clear top
 const topLimits = () => {
-  const n = ranking.count || 300;
+  const n = rankCount[rankBy] || 300;
   return { wide: Math.max(3, Math.min(25, Math.round(n / 4))), beacon: Math.max(1, Math.min(10, Math.round(n / 10))) };
 };
+// A band is always shown as the band NIRF publishes, never as a guessed rank
+const fmtRank = (r) => (r ? (r.rank != null ? `#${r.rank}` : `band ${r.band}`) + (r.year ? ` (${r.year})` : '') : '');
 
 const buildings = [];
 const groups = new Map(DISTRICTS.map((d) => [d.key, []]));
-for (const o of orgs) groups.get(districtOf(o.category).key).push(o);
+orgs.forEach((o, i) => { o.order = i; groups.get(districtOf(o.category).key).push(o); });
+// Best ranked in the chosen list first (district centres); unranked keep the data's order (best NIRF first)
+const byRank = (a, b) => (rankOf(a)?.sortKey ?? 9999) - (rankOf(b)?.sortKey ?? 9999) || a.order - b.order;
 
-const byRank = (a, b) => keyOf(a) - keyOf(b) || a.name.localeCompare(b.name);
 const placed = DISTRICTS.filter((d) => groups.get(d.key).length).map((d) => {
-  const list = groups.get(d.key).sort(byRank);
+  const list = groups.get(d.key);
   const cells = spiralCells(list.length);
   const radius = (Math.max(1, ...cells.map(([x, z]) => Math.max(Math.abs(x), Math.abs(z)))) + 1) * CELL;
   return { d, list, cells, radius };
@@ -258,8 +283,6 @@ ring.forEach((p, i) => {
   do { p.cx = Math.cos(angle) * dist; p.cz = Math.sin(angle) * dist; dist += 6; } while (overlaps());
 });
 
-const beaconGeo = new THREE.SphereGeometry(0.7, 8, 8);
-const beaconMat = new THREE.MeshBasicMaterial({ color: '#ff4d4d' });
 const roadMat = new THREE.MeshStandardMaterial({ color: '#141a2b', roughness: 1 });
 for (const p of placed) {
   // district pad
@@ -290,31 +313,34 @@ for (const p of placed) {
 
   for (const o of p.list) {
     const mesh = new THREE.Mesh(new THREE.BufferGeometry(), []);
-    mesh.userData = { org: o, district: p.d.key, color: p.d.color, ranked: false, h: 5, dim: false, p };
-    const beacon = new THREE.Mesh(beaconGeo, beaconMat);
-    beacon.visible = false;
-    mesh.add(beacon);
-    mesh.userData.beacon = beacon;
+    mesh.userData = { org: o, district: p.d.key, color: p.d.color, h: 0, w: 0, dim: false, p };
     scene.add(mesh);
     buildings.push(mesh);
   }
 }
-// Sorts every district by the chosen ranking and rebuilds heights: best ranked in the middle, tallest
+const beaconGeo = new THREE.SphereGeometry(0.7, 8, 8), beaconMat = new THREE.MeshBasicMaterial({ color: '#ff4d4d' });
+const meshOf = new Map(buildings.map((b) => [b.userData.org, b]));
+// For the selected ranking: sort every district (best ranked in the middle), then size each building
+// (log height, wider towers and a red beacon at the top of the list). Geometry is only rebuilt when it changes.
 function layoutByRanking() {
   const lim = topLimits();
-  const meshOf = new Map(buildings.map((b) => [b.userData.org, b]));
   for (const p of placed) {
     p.list.sort(byRank);
     p.list.forEach((o, i) => {
-      const mesh = meshOf.get(o);
+      const b = meshOf.get(o), r = rankOf(o);
       const [gx, gz] = p.cells[i];
-      const k = sortKeyOf(rankOf(o));
-      const h = heightOf(o);
-      mesh.geometry.dispose();
-      mesh.geometry = buildingGeometry(k && k <= lim.wide ? 8 : 6.5, h);
-      mesh.position.set(p.cx + gx * CELL, 0, p.cz + gz * CELL);
-      Object.assign(mesh.userData, { ranked: !!k, h, beaconOn: !!k && k <= lim.beacon });
-      mesh.userData.beacon.position.y = h + 1.2;
+      b.position.set(p.cx + gx * CELL, 0, p.cz + gz * CELL);
+      const h = heightOf(o), w = r && r.sortKey <= lim.wide ? 8 : 6.5;
+      b.userData.ranked = !!r;
+      if (h !== b.userData.h || w !== b.userData.w) {
+        b.geometry.dispose();
+        b.geometry = buildingGeometry(w, h);
+        Object.assign(b.userData, { h, w });
+      }
+      const top = !!r && r.sortKey <= lim.beacon;
+      if (top && !b.userData.beacon) { b.userData.beacon = new THREE.Mesh(beaconGeo, beaconMat); b.add(b.userData.beacon); }
+      if (!top && b.userData.beacon) { b.remove(b.userData.beacon); b.userData.beacon = null; }
+      if (b.userData.beacon) b.userData.beacon.position.y = h + 1.2;
     });
   }
 }
@@ -325,6 +351,7 @@ layoutByRanking();
   for (const b of buildings) box.expandByPoint(b.position);
   const c = box.getCenter(new THREE.Vector3());
   const size = box.getSize(new THREE.Vector3()).length();
+  scene.fog.density = Math.min(0.0011, 0.75 / size); // keep the far districts visible as the city grows
   const shift = innerWidth > 720 ? -size * 0.12 : 0;
   controls.target.set(c.x + shift, 0, c.z);
   camera.position.set(c.x + shift + size * 0.25, size * 0.55, c.z + size * 0.75);
@@ -332,8 +359,7 @@ layoutByRanking();
 
 // ---------- state & filters ----------
 const activeDistricts = new Set(DISTRICTS.map((d) => d.key));
-let openOnly = false;
-let rankedOnly = false;
+let openOnly = false, rankedOnly = false;
 
 function applyState() {
   const t = nowIST();
@@ -342,7 +368,7 @@ function applyState() {
     const { org, district, color, ranked } = b.userData;
     const isOn = isOpen(org, t);
     b.userData.open = isOn;
-    b.visible = activeDistricts.has(district) && (!rankedOnly || ranked);
+    b.visible = activeDistricts.has(district) && (!rankedOnly || !!rankOf(org));
     if (!b.visible) continue;
     shown++;
     if (isOn) open++;
@@ -367,31 +393,47 @@ $('filters').addEventListener('click', (e) => {
 });
 $('openOnly').addEventListener('change', (e) => { openOnly = e.target.checked; applyState(); });
 
-// ---------- ranking picker ----------
-const rankSel = $('ranking'), rankList = $('rankList');
-rankSel.innerHTML = RANKINGS.filter((R) => R.count).map((R) => `<option value="${esc(R.key)}">${esc(R.label)} (${R.count})</option>`).join('');
-function renderRankList() {
-  const ranked = buildings.filter((b) => b.userData.ranked).sort((a, b) => byRank(a.userData.org, b.userData.org));
-  rankList.innerHTML = ranked.map((b, i) => {
-    const o = b.userData.org, r = rankOf(o);
-    return `<li data-i="${i}"><b>${esc(r.rank ? '#' + r.rank : r.band)}</b> ${esc(o.name)}<small>${esc([o.city || o.location, o.state].filter(Boolean).join(', '))}</small></li>`;
-  }).join('');
-  rankList._meshes = ranked;
-  const src = safeUrl(ranking.url);
-  $('rankSource').innerHTML = src
-    ? `Official list: <a href="${esc(src)}" target="_blank" rel="noopener">${esc(ranking.label)}</a>. Lower ranks are shown as the band NIRF publishes.`
-    : 'Each institute\'s latest NIRF Engineering rank on Wikipedia; the year differs between institutes.';
-}
-function setRanking(key) {
-  ranking = RANKINGS.find((R) => R.key === key) || RANKINGS[0];
-  hideCard();
+// ---------- ranking selector ----------
+const RANK_GROUPS = [
+  ['NIRF 2025, official lists (Ministry of Education)', (k) => k.startsWith('NIRF25_')],
+  ['NIRF, latest on Wikipedia (years differ)', (k) => k.startsWith('NIRF')],
+  ['International', (k) => /^(QS_W|QS_A|THE_W|THES_A|THES_E|ARWU_W)$/.test(k)],
+  ['India (other)', (k) => /^(QS_INDIA|OUTLOOK|IT_|BT)/.test(k)],
+  ['Business schools, international', () => true],
+];
+const groupOf = (k) => RANK_GROUPS.findIndex(([, test]) => test(k));
+$('rankBy').innerHTML = RANK_GROUPS.map(([label], gi) => {
+  const opts = Object.keys(RANKINGS).filter((k) => rankCount[k] && groupOf(k) === gi);
+  return opts.length ? `<optgroup label="${esc(label)}">${opts.map((k) => `<option value="${k}">${esc(RANKINGS[k])} (${rankCount[k]})</option>`).join('')}</optgroup>` : '';
+}).join('');
+$('rankBy').value = rankBy;
+$('rankBy').addEventListener('change', (e) => setRanking(e.target.value));
+$('rankedOnly').addEventListener('change', (e) => { rankedOnly = e.target.checked; applyState(); });
+$('rankList').addEventListener('click', (e) => { const li = e.target.closest('li'); if (li) choose(buildings[+li.dataset.b]); });
+$('rankList').addEventListener('keydown', (e) => { const li = e.target.closest('li'); if (li && e.key === 'Enter') choose(buildings[+li.dataset.b]); });
+
+function setRanking(k) {
+  rankBy = k;
+  const url = new URL(location.href);
+  url.searchParams.set('rank', k);
+  history.replaceState(null, '', url);
+  $('rankName').textContent = RANKINGS[k] + ' rank';
+  hideCard(); // buildings move to their new places, so a pinned card would point at the wrong spot
   layoutByRanking();
   applyState();
-  renderRankList();
+  // the list: every institute in this ranking, best first
+  const ranked = buildings.map((b, i) => [b, i]).filter(([b]) => rankOf(b.userData.org))
+    .sort(([a], [b]) => byRank(a.userData.org, b.userData.org));
+  $('rankSummary').textContent = `${RANKINGS[k]}: ${ranked.length} ranked`;
+  $('rankList').innerHTML = ranked.map(([b, i]) => {
+    const o = b.userData.org, r = rankOf(o);
+    return `<li tabindex="0" data-b="${i}"><b>${esc(r.rank != null ? '#' + r.rank : r.band)}</b><span>${esc(o.name)}<small>${esc([o.city || o.location, r.year].filter(Boolean).join(' · '))}</small></span></li>`;
+  }).join('');
+  const src = safeUrl(RANK_URL[k]);
+  $('rankSource').innerHTML = src
+    ? `Official list: <a href="${esc(src)}" target="_blank" rel="noopener">${esc(RANKINGS[k])}</a>. Lower ranks are shown as the band NIRF publishes.`
+    : 'From each institute\'s Wikipedia ranking box: the latest year on that page, so years differ between institutes.';
 }
-rankSel.addEventListener('change', () => setRanking(rankSel.value));
-$('rankedOnly').addEventListener('change', (e) => { rankedOnly = e.target.checked; applyState(); });
-rankList.addEventListener('click', (e) => { const li = e.target.closest('li'); if (li) choose(rankList._meshes[+li.dataset.i]); });
 
 const live = $('live'), daySel = $('day'), hour = $('hour');
 function syncTime() {
@@ -404,7 +446,6 @@ live.addEventListener('change', syncTime);
 daySel.addEventListener('change', syncTime);
 hour.addEventListener('input', syncTime);
 syncTime();
-renderRankList();
 setInterval(() => live.checked && applyState(), 30_000);
 
 $('collapse').addEventListener('click', () => $('side').classList.toggle('collapsed'));
@@ -412,24 +453,24 @@ if (matchMedia('(max-width: 720px)').matches) $('side').classList.add('collapsed
 
 // ---------- card ----------
 const card = $('card');
-const BASE_URL = 'https://www.nirfindia.org/Rankings/2025/Ranking.html';
-const fmtRank = (r) => (r.rank ? `#${r.rank}` : `band ${r.band}`) + (r.year ? ` (${r.year})` : '');
-function rankText(o, R = ranking) {
-  const r = rankOf(o, R);
-  return r ? fmtRank(r) : R.key === 'wiki' ? 'Not in open data yet' : 'Not ranked';
+function rankText(o) {
+  const r = rankOf(o);
+  return r ? `${RANKINGS[rankBy]} ${fmtRank(r)}` : `Not in ${RANKINGS[rankBy]}`;
 }
-function allRanksText(o) {
-  return RANKINGS.filter((R) => R.key !== 'wiki' && R.get(o)).map((R) => `${R.label.replace(/^NIRF | \d{4}$/g, '')} ${fmtRank(R.get(o))}`).join(', ');
+// every ranking this institute appears in; the selected one first and highlighted
+function ranksHTML(o) {
+  const keys = Object.keys(RANKINGS).filter((k) => o.ranks[k]).sort((a, b) => (b === rankBy) - (a === rankBy));
+  const sel = o.ranks[rankBy] ? '' : `<div class="sel"><span>${esc(RANKINGS[rankBy])}</span><span>not ranked</span></div>`;
+  return `<div class="ranks">${sel}${keys.map((k) => `<div class="${k === rankBy ? 'sel' : ''}"><span>${esc(RANKINGS[k])}</span><span>${esc(fmtRank(o.ranks[k]))}</span></div>`).join('')}</div>`;
 }
+function ranksEl(o) { const t = document.createElement('div'); t.innerHTML = ranksHTML(o); return t.firstElementChild; }
+const NIRF_URL = 'https://www.nirfindia.org/Rankings/2025/Ranking.html';
 function cardHTML(o, pinned) {
   const site = safeUrl(o.website);
   const place = [o.address, o.city || o.location, o.state].filter(Boolean).join(', ');
-  const all = allRanksText(o);
+  // link the official list being viewed if this institute is in it, else the first official list it is in
+  const nirf25 = o.ranks[rankBy] && rankBy.startsWith('NIRF25_') ? rankBy : Object.keys(o.ranks).find((k) => k.startsWith('NIRF25_'));
   const rows = [
-    [ranking.key === 'wiki' ? 'NIRF Eng.' : 'Rank', esc(ranking.key === 'wiki' ? rankText(o) : `${rankText(o)} in ${ranking.label}`)],
-    all ? [`NIRF ${rankData.year}`, esc(all)] : null,
-    ranking.key !== 'wiki' && o.nirfEngineering ? ['NIRF Eng.', esc(`${fmtRank(o.nirfEngineering)} on Wikipedia`)] : null,
-    o.nirfOverall ? ['NIRF Overall', esc(`#${o.nirfOverall.rank ?? o.nirfOverall.band} (${o.nirfOverall.year}) on Wikipedia`)] : null,
     place ? ['Address', esc(place)] : null,
     o.phone ? ['Phone', `<a href="tel:${esc(o.phone)}">${esc(o.phone)}</a>`] : null,
     o.email ? ['Email', `<a href="mailto:${esc(o.email)}">${esc(o.email)}</a>`] : null,
@@ -449,14 +490,15 @@ function cardHTML(o, pinned) {
         <span class="status ${open ? 'open' : 'closed'}">${open ? 'Open now' : 'Closed now'}</span>
       </div>
     </div>
+    ${ranksHTML(o)}
     <dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
     ${pinned && o.depts ? deptsHTML(o) : ''}
     ${!o.phone && !o.email ? '<div class="hint">No public phone or email in open data yet. Institutes can add theirs via “Add or correct”.</div>' : ''}
     ${pinned && site ? `<a class="visit" href="${esc(site)}" target="_blank" rel="noopener">Visit website ↗</a>` : ''}
-    ${!pinned && o.depts ? '<div class="hint">Click the building to see departments and ${esc(o.headTitle)} emails</div>' : ''}
+    ${!pinned && o.depts ? `<div class="hint">Click the building to see departments and ${esc(o.headTitle)} emails</div>` : ''}
     ${!pinned && !o.depts && site ? '<div class="hint">Click the building to open its website</div>' : ''}
-    ${all ? `<div class="hint">Ranks: <a href="${esc(safeUrl(ranking.url) || BASE_URL)}" target="_blank" rel="noopener">NIRF India Rankings ${rankData.year}</a>, Ministry of Education</div>` : ''}
-    ${o.wikipedia ? `<div class="hint">Source: <a href="${esc(o.wikipedia)}" target="_blank" rel="noopener">Wikipedia</a> · <a href="${esc(o.wikidata)}" target="_blank" rel="noopener">Wikidata</a></div>` : ''}`;
+    ${nirf25 ? `<div class="hint">NIRF 2025 ranks: <a href="${esc(safeUrl(RANK_URL[nirf25]) || NIRF_URL)}" target="_blank" rel="noopener">NIRF India Rankings ${rankData.year}</a>, Ministry of Education</div>` : ''}
+    ${o.wikipedia ? `<div class="hint">Other ranks and facts per <a href="${esc(o.wikipedia)}" target="_blank" rel="noopener">Wikipedia</a> and <a href="${esc(o.wikidata)}" target="_blank" rel="noopener">Wikidata</a></div>` : ''}`;
 }
 function deptsHTML(o) {
   const items = o.depts.map((d) => {
@@ -491,8 +533,9 @@ const ndc = new THREE.Vector2();
 const highlight = new THREE.LineSegments(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color: '#ffc861' }));
 highlight.visible = false;
 scene.add(highlight);
-let hovered = null;
+let hovered = null, highlightMesh = null;
 function setHighlight(mesh) {
+  highlightMesh = mesh;
   if (!mesh) { highlight.visible = false; return; }
   highlight.geometry.dispose();
   highlight.geometry = new THREE.EdgesGeometry(mesh.geometry);
@@ -561,7 +604,7 @@ function choose(mesh) {
   const o = mesh.userData.org;
   const key = mesh.userData.district;
   if (!activeDistricts.has(key)) { activeDistricts.add(key); $('filters').querySelector(`[data-key="${key}"]`).setAttribute('aria-pressed', 'true'); applyState(); }
-  if (rankedOnly && !mesh.userData.ranked) { rankedOnly = false; $('rankedOnly').checked = false; applyState(); }
+  if (rankedOnly && !rankOf(o)) { rankedOnly = false; $('rankedOnly').checked = false; applyState(); }
   const target = mesh.position.clone().setY(mesh.userData.h / 2);
   const offset = new THREE.Vector3(45, 40 + mesh.userData.h * 0.6, 55);
   flight = { t: 0, fromT: controls.target.clone(), toT: target, fromC: camera.position.clone(), toC: target.clone().add(offset), mesh };
@@ -599,6 +642,8 @@ form.addEventListener('submit', (e) => {
   }
 });
 
+setRanking(rankBy);
+
 // ---------- loop ----------
 addEventListener('resize', () => {
   camera.aspect = innerWidth / innerHeight;
@@ -622,7 +667,7 @@ renderer.setAnimationLoop(() => {
       flight = null;
     }
   }
-  for (const b of buildings) b.userData.beacon.visible = b.userData.beaconOn && Math.sin(time * 3 + b.position.x) > 0;
+  for (const b of buildings) if (b.userData.beacon) b.userData.beacon.visible = Math.sin(time * 3 + b.position.x) > 0;
   controls.update();
   composer.render();
   labelRenderer.render(scene, camera);

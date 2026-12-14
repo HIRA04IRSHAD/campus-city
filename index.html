@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Campus City — India's colleges and universities in 3D</title>
+  <title>Campus City — India's universities and colleges in 3D</title>
   <link rel="stylesheet" href="style.css" />
   <script type="importmap">
     {
@@ -20,7 +20,7 @@
   <header class="panel top">
     <div class="brand">
       <h1>Campus City</h1>
-      <p><span id="count">…</span> colleges and universities · height = rank in the chosen list · lit = open now</p>
+      <p><span id="count">…</span> universities &amp; colleges · height = <span id="rankName">rank</span> · lit = open now</p>
     </div>
     <div class="search">
       <input id="search" type="search" placeholder="Search an institute or city…" autocomplete="off" aria-label="Search institutes" />
@@ -31,10 +31,13 @@
   <aside class="panel side" id="side">
     <button class="collapse" id="collapse" aria-label="Toggle filters">☰</button>
     <div class="side-body">
-      <h2>Ranking</h2>
-      <select id="ranking" class="ranking" aria-label="Ranking to sort the city by"></select>
-      <label class="toggle"><input type="checkbox" id="rankedOnly" /> Show only institutions in this ranking</label>
-      <ol id="rankList" class="rank-list" aria-label="Institutions in rank order"></ol>
+      <h2>Rank by</h2>
+      <select id="rankBy" class="rank-select" aria-label="Ranking used for building height and the list"></select>
+      <label class="toggle"><input type="checkbox" id="rankedOnly" /> Show only institutes in this ranking</label>
+      <details class="ranklist" id="rankDetails" open>
+        <summary><span id="rankSummary">Ranked list</span></summary>
+        <ol id="rankList"></ol>
+      </details>
       <p class="small muted" id="rankSource"></p>
 
       <h2>Districts</h2>
@@ -57,7 +60,7 @@
       <details class="sources">
         <summary>Data sources</summary>
         <ul id="sources"></ul>
-        <p class="small muted">Ranks come from the official NIRF India Rankings 2025 lists published by the Ministry of Education. The Wikipedia option uses each institute's latest NIRF Engineering entry on Wikipedia, and the year is shown on every card. QS, THE and ARWU world rankings are not included because no free, open copy of them was available. Opening hours are typical office hours unless an institute has submitted its own.</p>
+        <p class="small muted">Ranks come from two places. The official NIRF India Rankings 2025 lists, published by the Ministry of Education, give exact ranks at the top and bands lower down. Each institute's Wikipedia ranking box adds NIRF, QS, THE, ARWU and Indian magazine rankings; those use the latest year on that page, and the year is shown with every rank. Opening hours are typical office hours unless an institute has submitted its own.</p>
       </details>
     </div>
   </aside>
