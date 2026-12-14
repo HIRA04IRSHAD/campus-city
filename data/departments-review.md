@@ -4,7 +4,7 @@ Kept up to date with every batch of department data (last batch read 2026-12-14)
 
 Status: **missing** = nothing could be read; **gaps** = some departments have no head email; **check** = all departments have an email but something looks off.
 
-Colleges covered so far: NIRF Engineering 2025 ranks 1 to 100 and the 101-150, 151-200 and 201-300 bands (300 colleges). With data: 287. Departments: 3037. With a head email: 1407.
+Colleges covered so far: all 300 of NIRF Engineering 2025 (ranks 1 to 100 and the 101-150, 151-200 and 201-300 bands) and the 42 other colleges in NIRF Overall 2025 ranks 1 to 100 that had no department data (342 colleges; ICT Mumbai is in both lists and is listed here under its Overall rank). With data: 328. Departments: 4811. With a head email: 1950. Entries headed "Overall N" are NIRF Overall 2025 ranks; the rest are NIRF Engineering 2025 ranks.
 
 ## 1. Indian Institute of Technology Madras (gaps)
 Official site: https://www.iitm.ac.in
@@ -106,6 +106,7 @@ Official site: https://www.iitp.ac.in
 Official site: https://www.annauniv.edu
 
 - Only the 21 Guindy (CEG) departments recorded; MIT, ACT and SAP campuses left out. Chemistry head email is a gmail address.
+- Two buildings for Anna University: Q165053 (Wikipedia) and nirf-U-0439 (NIRF ranks, Overall 29). The same departments are stored under both; merge the buildings by hand.
 - Pages used: https://www.annauniv.edu/hod.php
 
 ## 21. National Institute of Technology Calicut (gaps)
@@ -229,13 +230,6 @@ Official site: https://sastra.edu
 
 - Schools with Deans; Dean emails given without names.
 - Pages used: https://sastra.edu/contact.html
-
-## 41. Institute of Chemical Technology (missing)
-Official site: https://www.ictmumbai.edu.in/
-
-- Nothing could be read: fetch_refused.
-- Site refused every fetch and showed a "verify you are human" check in the browser. Needs a full manual lookup.
-- Open ictmumbai.edu.in in a normal browser and record the department list and each HOD's name and email.
 
 ## 43. UPES (gaps)
 Official site: https://www.upes.ac.in/
@@ -2688,3 +2682,412 @@ Official site: https://ycce.edu
 - Department list and HOD emails need to be filled; fetch budget ran out.
 - Applied Sciences: URL seen in search results only; page not read.
 - Pages used: https://ycce.edu/computer-technology-about-department/
+
+## Overall 2. Indian Institute of Science, Bengaluru (gaps)
+Official site: https://www.iisc.ac.in/
+
+- No head email for 5 of 46: Interdisciplinary Mathematical Sciences, Quantum Technology Initiative, Axis Bank Centre for Mathematics and Computing, Centre of Excellence in Advanced Mechanics of Materials, Astronomy and Astrophysics Programme.
+- Chair names come from the 2025-26 directory and carry no Prof./Dr. title; a few new initiatives (IMI, Quantum Technology, ABCMC, CAMM, Astronomy programme) have no chair listed.
+- Interdisciplinary Mathematical Sciences: Directory lists no chair; the department contact page gives a convener address convener.imi@iisc.ac.in with no name.
+- Interdisciplinary Centre for Water Research: Directory shows the same person as chair here and as GATE chair.
+- Astronomy and Astrophysics Programme: Run under Physics; the department contact page lists chair.phy@iisc.ac.in for it.
+- Pages used: https://www.iisc.ac.in/wp-content/uploads/2026/08/IISc_Directory-2025-26_Digital-Final.pdf
+
+## Overall 8. All India Institute of Medical Sciences, New Delhi (gaps)
+Official site: https://www.aiims.edu
+
+- No head email for 54 of 54: Anaesthesiology, Pain Medicine and Critical Care, Anatomy, Biochemistry, Biomedical Engineering, Biophysics, Biostatistics, Biotechnology, Cardiology, Cardiothoracic & Vascular Surgery (CTVS), Centre for Community Medicine, College of Nursing, Dermatology & Venereology, Dietetics, Emergency Medicine, Endocrinology, Metabolism & Diabetes, Forensic Medicine and Toxicology, Geriatric Medicine, Gastroenterology and Human Nutrition, Gastrointestinal Surgery, Haematology, Hospital Administration, Laboratory Medicine, Medicine, Microbiology, Nephrology, Nuclear Medicine, Nuclear Magnetic Resonance, Nursing Department, Obstetrics and Gynaecology, Orthopaedics, Otorhinolaryngology, Pediatrics, Paediatric Surgery, Pathology, Pharmacology, Physiology, Physical Medicine & Rehabilitation, Burns & Plastic Surgery, Psychiatry, Pulmonary, Critical Care and Sleep Medicine, Radio Diagnosis, Reproductive Biology, Rheumatology, Surgical Disciplines, Transplant Immunology & Immunogenetics, Transfusion Medicine (Blood Centre, Main Hospital), Urology, Cardiac Anaesthesia, Cardiac Radiology, Medical Oncology, Surgical Oncology, Neurology, Neurosurgery, Neuro Anaesthesia.
+- Head names left out: the only heads list found has a page address dated 25-1-15 and names Dr. Nikhil Tandon (now Director) as Endocrinology head. Fill current heads from each department page.
+- The heads list looks dated (page address says 25-1-15, and Dr. Nikhil Tandon is now Director), so heads should be checked against each department page; no emails are published.
+- Pages used: https://aiims.edu/index.php/en/component/content/article/79-about-aiims/2320-head-of-department-25-1-15
+
+## Overall 9. Jawaharlal Nehru University (check)
+Official site: https://www.jnu.ac.in
+
+- Centres inside science schools (e.g. SLS, SPS, SES) are not on the central chairperson list and are recorded only at school level; many heads list personal gmail/yahoo addresses alongside official ones.
+- Centre for East Asian Studies; Centre for Inner Asian Studies; Centre for Russian & Central Asian Studies; Centre of Arabic and African Studies; Centre for Chinese Studies; Centre for English Studies; Centre for French and Francophone Studies; Centre of Indian Languages; Centre for Linguistics; Centre for Persian & Central Asian Studies; Centre for Russian Studies; Centre for Spanish, Portuguese Italian & Latin American Studies; Centre for Economic Studies and Planning; Centre for Historical Studies; Centre for Media Studies; Centre for Philosophy; Centre for Political Studies; Centre for the Study of Social System; Centre of Social Medicine and Community Health; Zakir Husain Centre for Educational Studies; Atal Bihari Vajpayee School of Management and Entrepreneurship; Centre for the Study of Law & Governance; Special Centre for E-Learning; Special Centre for Nano Sciences; Special Centre for National Security Studies; Special Centre for Tamil Studies: Head's listed emails include a personal (non-institutional) address as shown on the official page.
+- Chattarapati Shivaji Maharaj Centre for Security & Strategic Studies: No centre page link on the list; chairperson is the same as Centre for Inner Asian Studies and Dean of SIS.
+- Centre for Studies in Science Policy; Centre for Womens Studies; Centre for the Study of Regional Development; Centre for the Study of Social Inclusion: The same person (Prof. Vivek Kumar, also Dean of SSS) is shown as chairperson of four SSS centres; may be an interim or placeholder entry.
+- School of Arts & Aesthetics; School of Biotechnology; School of Computer and Systems Sciences; School of Engineering; School of Environmental Sciences; School of Life Sciences; School of Physical Sciences; School of Sanskrit and Indic Studies: Head's listed emails include a personal (non-institutional) address as shown on the official page. Recorded at school level with the Dean as head; the school's internal centres (if any) were not listed on the central pages.
+- School of Computational & Integrative Sciences: Recorded at school level with the Dean as head; the school's internal centres (if any) were not listed on the central pages.
+- Pages used: https://www.jnu.ac.in/dean-of-schools , https://www.jnu.ac.in/index.php/centres-chairperson
+
+## Overall 10. Banaras Hindu University (gaps)
+Official site: https://www.bhu.ac.in
+
+- No head email for 142 of 142: Agad Tantra, Agricultural Economics, Agricultural Engineering, Agronomy, AIHC & Archaeology, Anaesthesiology, Anatomy, Animal Genetics And Breeding, Animal Nutrition, Applied Arts, Arabic, Bengali, Biochemistry, Biochemistry, IMS, Biophysics, Botany, Cardio Thoracic Surgery, Cardiology, Centre for Women's Studies and Development, Centre of Food Science & Technology, Centre of Forensic Science, Chemistry, Clinical Hematology, College of Nursing, Community Medicine, Computer Science, Dairy Science & Food Technology, Dance, Dental Science, Dermatology & Venereology, Dharmagama, Dharmashastra & Mimansa, Dravyaguna, Economics, Education, Endocrinology, English, Entomology & Agril Zoology, Environment and Sustainable Development, Extension Education, Foreign Languages, Forensic Medicine, French Studies, Gastroenterology, General Medicine, General Surgery, Genetics & Plant Breeding, Geography, Geology, Geophysics, Geriatric Medicine, German Studies, Hindi, History, History of Art, History of Visual Arts & Design, Home Science, Horticulture, Indian Languages, Instrumental Music, Interdisciplinary School of Life Sciences, Jain Bauddha Darshan, Journalism & Mass Communication, Jyotish, Kaumarbhritya & Bal Roga, Kaya Chikitsa, Kriya Sharir, Library And Information Science, Linguistics, Livestock Product Technology, Livestock Production And Management, Marathi, Mathematics, Medicinal Chemistry, Microbiology, Molecular And Human Genetics, Musicology, Mycology & Plant Pathology, Nephrology, Neurology, Neurosurgery, Obst & Gynaecology, Ophthalmology, Orthopaedics, Otorhinolaryngology (ENT), Painting, Pali And Buddhist Studies, Panchkarma, Pathology, Pediatrics, Pediatrics Surgery, Persian, Pharmacology, Philosophy and Religion, Physical Education, Physics, Physiology, Plant Physiology, Plastic Arts, Plastic Surgery, Political Science, Prasuti Tantra, Psychiatry, Psychology, Rachana Sharir, Radio-diagnosis and Imaging, Radiotherapy & Radiation Medicine, Rasa Shastra, Sahitya, Samhita And Sanskrit, Sangyaharan, Sanskrit, School of Biotechnology, Shalakya Tantra, Shalya Tantra, Siddhant Darshan, Sociology, Soil Science and Agril Chemistry, Statistics, Surgical Oncology, Swasthavritta & Yoga, TB & Respiratory Diseases, Telugu, Urdu, Urology, Vaidic Darshan, Veda, Veterinary Anatomy, Veterinary Animal Husbandry & Extension Education, Veterinary Gynecology & Obstetrics, Veterinary Medicine, Veterinary Microbiology, Veterinary Parasitology, Veterinary Pathology, Veterinary Pharmacology And Toxicology, Veterinary Physiology & Biochemistry, Veterinary Public Health & Epidemiology, Veterinary Surgery And Radiology, Vikriti Vigyan, Vocal Music, Vyakarana, Zoology.
+- Heads of departments are not shown on the A to Z list or on the sampled department home page; they would have to be copied from each department's people/faculty tab by hand, and the department list should be checked against the Directors and Deans page since a few A to Z entries may be centres rather than departments.
+
+## Overall 14. Manipal Academy of Higher Education (gaps)
+Official site: https://www.manipal.edu/
+
+- No head email for 55 of 55: Anaesthesiology (KMC Manipal), Anatomy (KMC Manipal), Biochemistry (KMC Manipal), Cardiology (KMC Manipal), Cardiovascular & Thoracic Surgery (KMC Manipal), Community Medicine (KMC Manipal), Critical Care (KMC Manipal), Dermatology, Venereology and Leprosy (KMC Manipal), Emergency Medicine (KMC Manipal), Endocrinology (KMC Manipal), Forensic Medicine and Toxicology (KMC Manipal), Medical Gastroenterology (KMC Manipal), Hand Surgery (KMC Manipal), Head & Neck Surgery (KMC Manipal), Hospital Administration (KMC Manipal), Immunohaematology & Blood Transfusion (KMC Manipal), Infectious Diseases (KMC Manipal), Medical Education (KMC Manipal), Medical Genetics (KMC Manipal), Medical Oncology (KMC Manipal), General Medicine (KMC Manipal), Microbiology (KMC Manipal), Neonatology (KMC Manipal), Nephrology (KMC Manipal), Neurology (KMC Manipal), Neurosurgery (KMC Manipal), Nuclear Medicine (KMC Manipal), Obstetrics & Gynaecology (KMC Manipal), Ophthalmology (KMC Manipal), Orthopaedics (KMC Manipal), Otorhinolaryngology (KMC Manipal), Paediatric Orthopaedics (KMC Manipal), Paediatric Surgery (KMC Manipal), Paediatrics (KMC Manipal), Palliative Medicine and Supportive Care (KMC Manipal), Pathology (KMC Manipal), Paediatric Oncology (KMC Manipal), Pharmacology (KMC Manipal), Physiology (KMC Manipal), Plastic and Reconstructive Surgery (KMC Manipal), Psychiatry (KMC Manipal), Radio Diagnosis (KMC Manipal), Radiation Oncology (KMC Manipal), Respiratory Medicine (KMC Manipal), Reproductive Medicine & Surgery (KMC Manipal), General Surgery (KMC Manipal), Surgical Oncology (KMC Manipal), Urology (KMC Manipal), Reproductive Science (KMC Manipal), Department of Integrated Research (KMC Manipal), School of Computer Engineering (MIT Manipal), School of Civil and Chemical Engineering (MIT Manipal), School of Electrical Engineering (MIT Manipal), School of Mechanical Engineering (MIT Manipal), School of Basic Sciences, Humanities & Management (MIT Manipal).
+- Heads for the remaining 48 KMC departments and the MIT schools appear only as the first faculty card on each department page (www.manipal.edu/academics/departments/...); open each page to copy them, and no emails are shown there.
+- Pages used: https://www.manipal.edu/academics/departments/anatomy-kmc-manipal , https://www.manipal.edu/faculty?type=health-sciences&institute=kmc-manipal
+
+## Overall 15. University of Delhi (gaps)
+Official site: https://www.du.ac.in/
+
+- No head email for 48 of 80: Education, Sanskrit, Slavonic & Finno-Ugrian Studies, Urdu, Physical Education & Sports Sciences, Plant Molecular Biology, Business Management & Industrial Administration, Geology, Home Science, Nursing, Pharmacy, Zoology, Computer Engineering, Electrical Engineering, Electronics & Communication Engineering, Operational Research, Statistics, Adult, Continuing Education & Extension, African Studies, Delhi School of Journalism, East Asian Studies, Geography, History, Social Work, Sociology, Distance & Continuing Education, Ayurvedic & Unani Medicine, Homeopathic Medicine, Anatomy, Medical Bio-Chemistry, Community Medicine, Dermatology, Venereology & Leprosy, Dental Sciences, Forensic Medicine, Obstetrics & Gyanaecology, Medicine, Medical Microbiology, Opthalmology, Orthopaedics, Otolaryngology, Paediatrics, Pathology, Pharmacology, Physiology, Psychiatry, Pulmonary Medicine, Radiology, Radiotherapy, Radiodiagnosis & Radiation Medicine, Surgery.
+- About 46 departments have no head recorded, and heads from the central page's cards are undated and sometimes conflict (Business Economics, Germanic & Romance Studies, Law), so they should be checked on each department page.
+- Finance and Business Economics: Central page has two cards: Prof. Vijay Kumar Kaul and Prof. Amitabh Gupta; email is a gmail address.
+- Commerce; Physics & Astrophysics; Computer Science; Mathematics; Economics; Political Science: Email is the address shown on the page; its mailto link points to adminblock@du.ac.in instead.
+- Law: Central page also has a Faculty of Law card naming Prof. (Dr.) Vandana as Head; check which is current.
+- Arabic: Some cards give gmail addresses (departmentofarabicdu@gmail.com, mnkhandu@gmail.com) instead. Head read from the central departments page, whose cards repeat and are not dated; may be out of date.
+- Buddhist Studies; Hindi; Library & Information Science; Linguistics; Indian Languages and Literary Studies; Persian; Punjabi; English; Biochemistry; Biophysics; Electronic Science; Genetics; Microbiology; Fine Arts; Anthropology; Botany; Chemistry; Environmental Studies: Head read from the central departments page, whose cards repeat and are not dated; may be out of date.
+- Germanic & Romance Studies: Some cards on the central page name Prof. Kusum Agarwal as Head instead.
+- Philosophy: Card address reads Faculty of Arts, Room No. 11; matched to Philosophy by its email. Head read from the central departments page, whose cards repeat and are not dated; may be out of date.
+- Psychology: Email domain is spelled 'psychlogy' on the page. Head read from the central departments page, whose cards repeat and are not dated; may be out of date.
+- Music: Email is the Dean of Music address. Head read from the central departments page, whose cards repeat and are not dated; may be out of date.
+- Distance & Continuing Education: Card shows only the generic adminblock@du.ac.in link. Head read from the central departments page, whose cards repeat and are not dated; may be out of date.
+- Anaesthesiology & Critical Care: Emails are personal yahoo/gmail addresses that look like someone else's (Usha), not the named head's.
+- Anatomy; Medical Bio-Chemistry: Department is at Lady Hardinge Medical College. Head read from the central departments page, whose cards repeat and are not dated; may be out of date.
+- Pages used: https://www.du.ac.in/index.php?page=department-of-commerce , https://www.du.ac.in/index.php?page=department-of-computer-science , https://www.du.ac.in/index.php?page=department-of-economics
+
+## Overall 20. Homi Bhabha National Institute (missing)
+Official site: http://www.hbni.ac.in/
+
+- Nothing could be read: site_unreachable.
+- hbni.ac.in did not answer from the cloud browser; open hbni.ac.in/dean_academics.html from a normal connection to copy the discipline-wise Deans at each constituent institution.
+
+## Overall 24. Indian Agricultural Research Institute (check)
+Official site: https://www.iari.res.in
+
+- Several heads are listed only with personal gmail/yahoo/rediffmail addresses; check whether official head_xxx@iari.res.in addresses should be preferred.
+- Agricultural Extension: The directory also shows the handle head_exten with no domain; only the gmail address is given in full.
+- Agronomy; Plant Pathology; Food Science and Post Harvest Technology: Only a gmail address is listed for the head.
+- Entomology: Only a personal rediffmail address is listed for the head.
+- Floriculture and Landscaping; Genetics: Only a personal yahoo address is listed for the head.
+- Microbiology: The directory also prints head_micro@iari.res.in.com, which looks like a typo, so it was left out.
+- Vegetable Science: Acting head; only a gmail address is listed.
+- Pages used: https://www.iari.res.in/files/Revised_ICAR-IARI_Directory_2026_08062026.pdf
+
+## Overall 33. Post Graduate Institute of Medical Education and Research (gaps)
+Official site: https://pgimer.edu.in
+
+- No head email for 53 of 53: Anaesthesia, Anatomy, Biochemistry, Biophysics, Biostatistics, Cardiology, Cardiovascular & Thoracic Surgery, Community Medicine, Cytology and Gynaecological Pathology, Clinical Photography, Clinical Haematology, Dermatology Venereology Leprosy, Dietetics, Endocrinology, Experimental Medicine and Biotechnology, Forensic Medicine, Gastroenterology, GI Surgery, HPB and Liver Transplantation, General Surgery, Haematology, Hepatology, Histopathology, Hospital Administration, Immunopathology, Internal Medicine, Medical Microbiology, Medical Parasitology, National Institute of Nursing Education, Nephrology, Neurology, Neuro-Surgery, National Institute of Paramedical Science (NIPS), Nuclear Medicine, Obstetrics & Gynaecology, Opthalmology, Oral Health Sciences, Orthopaedics, Otolaryngology, Paediatric Medicine, Paediatric Surgery, Pharmacology, Physical & Rehabilitation Medicine, Plastic Surgery, Psychiatry, Pulmonary Medicine, Radio Diagnosis & Imaging, Radiotherapy, Renal Transplant Surgery, Telemedicine, Transfusion Medicine, Translational & Regenerative Medicine (Stem Cell), Urology, Virology.
+- The heads directory is undated and some names look old (for example Prof. Vivek Lal listed for Neurology), so heads should be checked; no head emails were found.
+- Anaesthesia; Anatomy; Biochemistry; Biophysics; Biostatistics; Cardiology; Cardiovascular & Thoracic Surgery; Community Medicine; Cytology and Gynaecological Pathology; Clinical Photography; Clinical Haematology; Dermatology Venereology Leprosy; Dietetics; Endocrinology; Experimental Medicine and Biotechnology; Forensic Medicine; Gastroenterology; General Surgery; Haematology; Hepatology; Histopathology; Hospital Administration; Immunopathology; Internal Medicine; Medical Microbiology; Medical Parasitology; National Institute of Nursing Education; Nephrology; Neurology; Neuro-Surgery; National Institute of Paramedical Science (NIPS); Nuclear Medicine; Obstetrics & Gynaecology; Opthalmology; Oral Health Sciences; Orthopaedics; Otolaryngology; Paediatric Medicine; Paediatric Surgery; Pharmacology; Physical & Rehabilitation Medicine; Plastic Surgery; Psychiatry; Pulmonary Medicine; Radio Diagnosis & Imaging; Radiotherapy; Renal Transplant Surgery; Telemedicine; Transfusion Medicine; Translational & Regenerative Medicine (Stem Cell); Urology; Virology: The directory of heads carries no date; this head may be out of date.
+- Pages used: https://pgimer.edu.in/PGIMER_PORTAL/PGIMERPORTAL/GlobalPages/JSP/Page_Data.jsp?dep_id=5662
+
+## Overall 38. JSS Academy of Higher Education and Research (gaps)
+Official site: https://jssuni.edu.in
+
+- No head email for 63 of 63: Anaesthesiology (JSS Medical College), Anatomy (JSS Medical College), Biochemistry (JSS Medical College), Critical Care Medicine (JSS Medical College), Clinical Psychology (JSS Medical College), Community Medicine (JSS Medical College), Dermatology, Venereology & Leprosy (JSS Medical College), Emergency Medicine (JSS Medical College), Forensic Medicine (JSS Medical College), General Medicine (JSS Medical College), General Surgery (JSS Medical College), Geriatrics (JSS Medical College), Hospital Administration (JSS Medical College), Medical Genetics (JSS Medical College), Microbiology (JSS Medical College), Obstetrics & Gynaecology (JSS Medical College), Ophthalmology (JSS Medical College), Orthopaedics (JSS Medical College), Occupational Therapy (JSS Medical College), Oto-Rhino-laryngology (ENT) (JSS Medical College), Physical Medicine and Rehabilitation (JSS Medical College), Paediatrics (JSS Medical College), Pathology (JSS Medical College), Pharmacology (JSS Medical College), Physiology (JSS Medical College), Psychiatry (JSS Medical College), Radio-Diagnosis (JSS Medical College), Respiratory Medicine (JSS Medical College), Super Speciality - C.T.V.S (JSS Medical College), Super Speciality - Cardiac Anaesthesiology (JSS Medical College), Super Speciality - Cardiology (JSS Medical College), Super Speciality - Endocrinology (JSS Medical College), Super Speciality - Medical Gastroenterology (JSS Medical College), Super Speciality - Medical Oncology (JSS Medical College), Super Speciality - Nephrology (JSS Medical College), Super Speciality - Neuro Surgery (JSS Medical College), Super Speciality - Neurology (JSS Medical College), Super Speciality - Paediatric Surgery (JSS Medical College), Super Speciality - Plastic & Reconstructive Surgery (JSS Medical College), Super Speciality - Clinical Immunology & Rheumatology (JSS Medical College), Super Speciality - Surgical Gastroenterology (JSS Medical College), Super Speciality - Surgical Oncology (JSS Medical College), Super Speciality - Urology (JSS Medical College), Oral Medicine & Radiology (JSS Dental College & Hospital), Pediatric & Preventive Dentistry (JSS Dental College & Hospital), Oral & Maxillofacial Surgery (JSS Dental College & Hospital), Conservative Dentistry & Endodontics (JSS Dental College & Hospital), Public Health Dentistry (JSS Dental College & Hospital), Periodontology (JSS Dental College & Hospital), Prosthodontics & Crown & Bridge (JSS Dental College & Hospital), Orthodontics & Dentofacial Orthopedics (JSS Dental College & Hospital), Oral Pathology & Microbiology (JSS Dental College & Hospital), Pharmaceutics (JSS College of Pharmacy, Mysuru), Pharmaceutical Chemistry (JSS College of Pharmacy, Mysuru), Pharmacology (JSS College of Pharmacy, Mysuru), Pharmacy Practice (JSS College of Pharmacy, Mysuru), Pharmacognosy (JSS College of Pharmacy, Mysuru), Health System Management Studies, Biotechnology & Bioinformatics (School of Life Sciences), Nutrition and Dietetics (School of Life Sciences), Environmental Sciences (School of Life Sciences), Microbiology (School of Life Sciences), Yoga (School of Life Sciences).
+- Most department heads are not published on the site; JSS College of Pharmacy Ooty and the Faculty of Allied Health departments are not included.
+- Community Medicine (JSS Medical College); General Surgery (JSS Medical College); Pathology (JSS Medical College); Super Speciality - Medical Gastroenterology (JSS Medical College); Super Speciality - Nephrology (JSS Medical College); Super Speciality - Neuro Surgery (JSS Medical College); Super Speciality - Plastic & Reconstructive Surgery (JSS Medical College); Super Speciality - Clinical Immunology & Rheumatology (JSS Medical College); Super Speciality - Surgical Gastroenterology (JSS Medical College); Super Speciality - Urology (JSS Medical College); Prosthodontics & Crown & Bridge (JSS Dental College & Hospital): Head read from the university Authorities page (membership of statutory bodies), not from the department page; no email shown.
+- Health System Management Studies: Head read from the university Authorities page; no email shown.
+- Biotechnology & Bioinformatics (School of Life Sciences); Nutrition and Dietetics (School of Life Sciences); Environmental Sciences (School of Life Sciences); Microbiology (School of Life Sciences); Yoga (School of Life Sciences): Listed on the Authorities page as Coordinator of the department, not as Head; no email shown.
+- Pages used: https://jssuni.edu.in/jssaher/jssaher-about-us/jssaher-authorities-home.html
+
+## Overall 41. Andhra University (gaps)
+Official site: https://www.andhrauniversity.edu.in
+
+- No head email for 40 of 41: Anthropology (College of Arts & Commerce), Commerce & Management Studies (College of Arts & Commerce), Economics (College of Arts & Commerce), Education (College of Arts & Commerce), English (College of Arts & Commerce), Fine Arts (College of Arts & Commerce), Foreign Languages (College of Arts & Commerce), Hindi (College of Arts & Commerce), History and Archaeology (College of Arts & Commerce), Journalism and Mass Communication (College of Arts & Commerce), Library and Information Science (College of Arts & Commerce), Music & Dance (College of Arts & Commerce), Philosophy & Religious Studies (College of Arts & Commerce), Physical Education & Sports Sciences (College of Arts & Commerce), Political Science & Public Administration (College of Arts & Commerce), Sanskrit (College of Arts & Commerce), Social Work (College of Arts & Commerce), Telugu (College of Arts & Commerce), Theatre Arts (College of Arts & Commerce), Yoga and Consciousness (College of Arts & Commerce), Applied Mathematics (College of Science & Technology), Biochemistry (College of Science & Technology), Biotechnology (College of Science & Technology), Botany (College of Science & Technology), Chemistry (College of Science & Technology), Environmental Sciences (College of Science & Technology), Food, Nutrition & Dietetics (College of Science & Technology), Geography (College of Science & Technology), Geology (College of Science & Technology), Geophysics (College of Science & Technology), Human Genetics (College of Science & Technology), Mathematics (College of Science & Technology), Meteorology & Oceanography (College of Science & Technology), Microbiology (College of Science & Technology), Nuclear Physics (College of Science & Technology), Physics (College of Science & Technology), Psychology & Parapsychology (College of Science & Technology), Petroleum Exploration (College of Science & Technology), Statistics (College of Science & Technology), Zoology (College of Science & Technology).
+- Heads are on each department page and in the telephone directory PDF of 05-12-2024, which could not be fetched; Engineering, Law, Pharmacy and other college departments still need adding.
+- Pages used: https://andhrauniversity.edu.in/college/college-of-arts-and-commerce/departments/sociology.html
+
+## Overall 42. Kerala University (gaps)
+Official site: https://keralauniversity.ac.in/
+
+- No head email for 3 of 43: Aquatic Biology and Fisheries, Computational Biology and Bioinformatics, Nanoscience and Nanotechnology.
+- The Department Heads page carries no date (footer says 2020) and many heads' emails are gmail or yahoo; check currency of heads and fill the three departments without heads.
+- Archaeology; Botany; Chemistry; Communication and Journalism; Demography; Education; Geology; Hindi; History; Law; Library and Information Science; Malayalam; Mathematics; Music; Political Science; Russian; Statistics; Tamil; Zoology; Institute of English; Oriental Research Institute and Manuscripts Library: Email is a personal webmail address, not a university address.
+- Aquatic Biology and Fisheries; Computational Biology and Bioinformatics; Nanoscience and Nanotechnology: Listed on the Schools page but not on the Department Heads page.
+- Pages used: https://keralauniversity.ac.in/department-heads
+
+## Overall 43. Jawaharlal Institute of Post Graduate Medical Education & Research (gaps)
+Official site: https://jipmer.edu.in
+
+- No head email for 44 of 44: Anatomy, Physiology, Biochemistry, Pathology, Pharmacology, Microbiology, Forensic Medicine and Toxicology, Preventive and Social Medicine, Medical Education, Biostatistics, Clinical Pharmacology, Transfusion Medicine, Medicine, Surgery, Obstetrics and Gynaecology, Paediatrics, Neonatology, Ophthalmology, ENT, Orthopaedic Surgery, Anaesthesiology & Critical Care, Dentistry, Dermatology & STD, Psychiatry, Pulmonary Medicine, Radiodiagnosis, Radiation Oncology, Nuclear Medicine, Emergency Medicine & Trauma, Physical Medicine and Rehabilitation (PMR), Cardiology, Cardiothoracic & Vascular Surgery, Clinical Immunology, Endocrinology, Medical Gastroenterology, Medical Oncology, Nephrology, Neurology, Neurosurgery, Paediatric Surgery, Plastic Surgery, Surgical Oncology, Urology, College of Nursing.
+- Head emails are not on the faculty list or profile pages; departments that have no row marked Head on the faculty list (for example Surgical Gastroenterology or Hospital Administration, if they exist) would be missing.
+- Neonatology: Listed as Professor & Head, Associate Dean (Research).
+- Physical Medicine and Rehabilitation (PMR): Same head also named on the department's own administration page.
+- Plastic Surgery: The listing names him Professor & Head of Plastic Surgery; he is also listed as Dean (Academic) on the Administration tab.
+- College of Nursing: Head shown as Professor cum Principal (Ag.), not a department head title.
+- Pages used: https://jipmer.edu.in/about-us/organization?qt-organisation=4
+
+## Overall 47. Calcutta University (gaps)
+Official site: https://www.caluniv.ac.in
+
+- No head email for 84 of 88: Agricultural Chemistry & Soil Science, Agronomy, Genetics & Plant Breeding, Plant Physiology, Horticulture, Seed Science & Technology, Ancient Indian History & Culture, Arabic & Persian, Archaeology, Bengali Language and Literature, Buddhist Studies, Comparative Indian Language and Literature, English Language and Literature, French, Hindi, History, Islamic History and Culture, Languages, Linguistics, Museology, Pali, Philosophy, Political Science, Sanskrit, South and South East Asian Studies, Tamil Studies, Urdu, Business Management, Commerce, Education, Journalism & Mass Communication, Library and Information Science, Applied Optics & Photonics, Applied Physics, Instrumentation Engineering, Applied Physics, Polymer Science and Technology, Chemical Engineering, Radio Physics and Electronics, Chemical Technology, Jute and Fibre Technology, Electronic Science, Home Science, Performing Arts and Music, Law, Anthropology, Applied Mathematics, Applied Psychology, Atmospheric Science, Bio-Chemistry, Bio-Physics, Molecular Biology and Bioinformatics, Biotechnology and Dr. B. C. Guha Centre for Genetic Engineering and Biotechnology, Botany, Environmental Science, Genetics, Geology, Geography, Marine Science, Microbiology, Physics, Physiology, Psychology, Pure Mathematics, Statistics, Zoology, S. N. Pradhan Centre for Neurosciences, A. K. Choudhury School of Information Technology, Clinical Psychology Centre of University of Calcutta, Women's Studies Research Centre, Centre for Urban Economic Studies, S. K. Mitra Centre for Space Environment, CPEPA-UGC Centre for Electrophysiology & Neuro-Imaging Studies including Mathematical Modeling, Centre for Translation and Literary Geography (CTLG), Gandhian Studies Centre, Peace Studies Research Centre, Centre for Research in Nanoscience and Nanotechnology, Centre for Social Sciences and Humanities, Centre for Studies in Book Publishing, Centre for Millimeter Wave Semiconductor Devices & Systems, Centre for Pakistan and West Asian Studies, Nehru Studies Centre, Centre for the Study of Social Exclusion and Inclusive Policy, Institute of Foreign Policy Studies, Centre for Pollination Studies, Centre for Horticultural Studies.
+- Heads for most of the ~85 departments are only on each department's own faculty table and were not opened within the fetch budget; the four heads found list only gmail/yahoo addresses.
+- Economics; Sociology; Computer Science & Engineering; Chemistry: Head's listed emails include a personal (non-institutional) address as shown on the official page.
+- Physics: Department page was opened but names no Head.
+- Pages used: https://www.caluniv.ac.in/academic/Chemistry.html , https://www.caluniv.ac.in/academic/Compsc.html , https://www.caluniv.ac.in/academic/Economics.html
+
+## Overall 50. Cochin University of Science and Technology (gaps)
+Official site: https://www.cusat.ac.in
+
+- No head email for 1 of 32: Applied Economics.
+- The Department of Applied Economics head has no email on the page; the list mixes principals and directors of schools/colleges with department heads.
+- Centre for Integrated Studies; Cochin University College of Engineering, Kuttanad (CUCEK); Chemical Oceanography; Marine Biology, Microbiology and Biochemistry; Marine Geology and Geophysics; Inter University Centre for IPR Studies (IUCIPRS); International School of Photonics; Kunjali Marakkar School of Marine Engineering; School of Engineering; School of Legal Studies; School of Management Studies: Email is the unit's office or post address, not a personal one.
+- English and Foreign Languages: Only a gmail address is listed for the head.
+- Pages used: https://cusat.ac.in/office/hod
+
+## Overall 52. Gauhati University (gaps)
+Official site: https://gauhati.ac.in/
+
+- No head email for 43 of 45: Arabic, Assamese, Bengali, Bodo, Communication and Journalism, Disabilities Studies, Economics, Education, English Language Teaching, Folklore Studies, Foreign Languages, Hindi, History, Library and Information Science, Linguistics, Modern Indian Languages and Literary Studies, Persian, Philosophy, Political Science, Psychology, Sanskrit, Sociology, Women's Studies, Anthropology, Botany, Environmental Science, Geography, Geological Sciences, Mathematics, Physics, Statistics, Zoology, Applied Sciences, Bioengineering and Technology, Biotechnology, Computer Science, Electronics and Communication Engineering, Electronics and Communication Technology, Information Technology, Instrumentation and USIC, Business Administration, Commerce, Law.
+- Most heads come from an undated IQAC list that already disagrees with two department pages, so heads should be checked against each department page; no personal head emails were published.
+- Arabic; Assamese; Bengali; Bodo; Communication and Journalism; Disabilities Studies; Economics; Education; English Language Teaching; Folklore Studies; Foreign Languages; Hindi; History; Library and Information Science; Linguistics; Modern Indian Languages and Literary Studies; Philosophy; Political Science; Psychology; Sanskrit; Sociology; Women's Studies; Anthropology; Botany; Environmental Science; Geography; Geological Sciences; Mathematics; Physics; Statistics; Zoology; Applied Sciences; Bioengineering and Technology; Biotechnology; Computer Science; Electronics and Communication Engineering; Electronics and Communication Technology; Information Technology; Instrumentation and USIC; Business Administration; Commerce; Law: Head taken from the undated IQAC DQAC list, which looks older than the department pages (Chemistry and English heads there differ); check the department page.
+- English: Same page's About section names Professor Anjali Daimari as Head, and the IQAC DQAC list names Prof Bibhash Choudhury; email is the department's general address.
+- Persian: Listed in the IQAC DQAC page with no Head marked.
+- Chemistry: IQAC DQAC list names Prof Chitrani Medhi; email is the department's general address.
+- Pages used: https://gauhati.ac.in/academic/arts/english , https://gauhati.ac.in/index.php/academic/science/chemistry , https://iqac.gauhati.ac.in/naac/dqac
+
+## Overall 53. Osmania University (gaps)
+Official site: https://www.osmania.ac.in
+
+- No head email for 57 of 57: A.I.H.C.& A, Arabic, English, French, German, Hindi, Islamic Studies, Kannada, Linguistics, Marathi, Persian, Philosophy, Russian, Sanskrit, Tamil, Telugu, Theatre Arts, Urdu, Communication & Journalism, Economics, History, Library & Information Science, Political Science, Public Administration, Psychology, Sociology, Business Management, Commerce, Education, Lifelong Learning, Physical Education, Bio-Medical Engineering, Civil Engineering, Computer Sc. & Engg., Electrical Engineering, E.C.E., Mechanical Engineering, Mining Engineering, Law, Astronomy, Applied Geo-Chemistry, Bio-Chemistry, Botany, Chemistry, Genetics, Geography, Geology, Geophysics, Mathematics, Microbiology, Physics, Statistics, Zoology, Chemical Engineering, Food Technology, Textile Technology, Pharmacy.
+- No head emails are published on the heads page, and the page is undated, so emails would need to come from individual department pages.
+- A.I.H.C.& A; French; German; Urdu; Mining Engineering: Listed as an in-charge office holder, not a named person.
+- Pages used: https://www.osmania.ac.in/dept-heads.php
+
+## Overall 55. Indian Institute of Science Education and Research, Pune (gaps)
+Official site: https://www.iiserpune.ac.in
+
+- No head email for 7 of 7: Biology, Chemistry, Data Science, Earth and Climate Science, Humanities and Social Sciences, Mathematics, Physics.
+- Chairs' emails are not shown on the pages read; they may be on individual faculty profile pages.
+- Pages used: https://www.iiserpune.ac.in/about-us/internal-leadership
+
+## Overall 59. University of Kashmir (gaps)
+Official site: https://uok.edu.in
+
+- No head email for 47 of 48: Computer Science, Food Science & Technology, Institute of Home Science, Pharmaceutical Science, Biochemistry, Bioresources, Biotechnology, Botany, Clinical Biochemistry, Microbiology, Nanotechnology, Zoology, Education, Psychology, Law, History, Library and Information Science, Media Education Research Center, Political Science, Shah-i-Hamdan Institute of Islamic Studies, Social Work, Sociology, UNESCO Madanjeet Singh Institute of Kashmir Studies, Arabic, English, Foreign Languages, Hindi, Institute of Music and Fine Arts, Kashmiri, Linguistics, Persian, Philosophy, Sanskrit, Urdu, Commerce, Economics, Management Studies, Tourism, Hospitality & Leisure Studies, Environmental Science, Geography & Disaster Management, Geoinformatics, Geology, Institute of Technology, Zakura, Chemistry, Mathematics, Physics, Statistics.
+- Heads are only on each department's own subdomain (HOD or contact pages); 47 departments still need the head filled in, and the medical, dental and Unani school departments are missing.
+- Electronics & Instrumentation Technology: The email is the department's general address; no personal email is shown for the head.
+- Biochemistry: The contact page shows hodbiochemistry@kashmiruniversity.ac.in but names no head, so hod was left null.
+- English: The contact page does not name the head; it lists english@kashmiruniversity.ac.in and a faculty address, so hod was left null.
+- Pages used: https://electronics.uok.edu.in/Main/ViewPage.aspx?Page=HOD
+
+## Overall 60. National Institute of Mental Health & Neuro Sciences, Bangalore (gaps)
+Official site: https://www.nimhans.ac.in/
+
+- No head email for 37 of 37: Basic Neurosciences (Virtual Department), Biophysics, Biostatistics, Child & Adolescent Psychiatry, Clinical Neurosciences, Clinical Psychology, Clinical Psychopharmacology and Neurotoxicology, College of Nursing, Epidemiology, EVRI Lab, Human Genetics, Integrative Medicine, Mental Health Education, Neuroanaesthesia and Neurocritical Care, Neurochemistry, Neuroimaging and Interventional Radiology, Neurological Rehabilitation, Neurology, Neuromicrobiology, Neuropathology, Neurophysiology, Neurosurgery, Neurovirology, NIMHANS Centre for Well Being, Nursing, Physiotherapy Centre, Psychiatric Rehabilitation Services (PRS), Psychiatric Social Work, Psychiatry, Psychosocial Support in Disaster Management, Service for Healthy Use of Technology, Speech Pathology & Audiology, Telemedicine Centre, Transfusion Medicine & Haematology, WHO Collaborating Centre for Injury Prevention and Safety Promotion, Centre for Addiction Medicine, OCD Clinic.
+- Heads of departments are not shown on the site's own pages; the Statutory Requirements page links a 2026 Directory of officers and CPIO list hosted on a vendor domain (not nimhans.ac.in), which I did not use but which may list the heads.
+- Psychiatry: Department page shows only general addresses psychiatry@nimhans.ac.in and psychiatry@nimhans.net, no head name.
+
+## Overall 61. Bharathidasan University (gaps)
+Official site: https://www.bdu.ac.in
+
+- No head email for 37 of 37: Animal Science, Bharathidasan School of Management (BSM), Biochemistry, Bioinformatics, Biomedical Science, Biotechnology, Botany, Chemistry, Commerce and Financial Studies, Computer Science and Applications, Computer Engineering and Technology, Economics, Educational Technology, Education, English, Environmental Biotechnology, Environmental Science & Management, Geography, Geology, History, Library and Information Science, Lifelong Learning, Marine Biotechnology, Marine Science, Mathematics, Medical Physics, Microbiology, Non-Linear Dynamics, Physical Education & Yoga, Physics, Prose, Music & Drama, Remote Sensing, Sociology, Social Work, Statistics, Tamil Studies, Women's Studies.
+- No head names were found; each department's contact.php page under bdu.ac.in/schools/ should hold the head, but those pages would not load for this run.
+- Mathematics: Contact page shows only the title 'Professor & Head' with no name, and the department address mat@bdu.ac.in.
+
+## Overall 64. Institute of Chemical Technology (missing)
+Official site: https://www.ictmumbai.edu.in/
+
+- Nothing could be read: fetch_refused.
+- Site refused every fetch and showed a "verify you are human" check in the browser. Needs a full manual lookup.
+- Site refuses automated fetches (likely bot protection); departments and heads need to be collected by hand in a normal browser.
+
+## Overall 67. Indian Institute of Science Education and Research, Kolkata (gaps)
+Official site: https://www.iiserkol.ac.in
+
+- No head email for 1 of 7: Humanities and Social Sciences.
+- The Humanities and Social Sciences department has no chair listed on the Administration page.
+- Chemical Sciences; Computational and Data Sciences: Department site is linked from the IISER Kolkata departments page but sits off the iiserkol.ac.in domain.
+- Humanities and Social Sciences: The administration page lists no chair for this department.
+- Pages used: https://www.iiserkol.ac.in/web/about-us/administration
+
+## Overall 68. University of Madras (gaps)
+Official site: https://www.unom.ac.in/
+
+- No head email for 7 of 73: Pharmacology and Environment Toxicology, Centre for the Endangered Languages, Anna Centre for Public Affairs, JBAS Centre for Islamic Studies, Centre for Infrastructural Management Studies, National Centre for Nanoscience and Nanotechnology, Centre for Stem Cell Research.
+- Most head emails are personal webmail; several heads differ between the March 2026 Academic Council list and the 2026-27 directory (noted per department), and the Applied Geology email looks copied from Geology.
+- Social Work: Academic Council list of 13.03.2026 names Dr. M. Srinivasan as Head I/C.
+- Education: Academic Council list of 13.03.2026 names Dr. M. Ugin Rositta as Head I/C.
+- Economics: Academic Council list of 13.03.2026 names Dr. S. Chinnammai.
+- Indian Music: Academic Council list of 13.03.2026 names Dr. Rajshri Ramakrishna; second address is a department address.
+- Journalism & Communication: Academic Council list of 13.03.2026 names Dr. T.R. Gopalakrishnan as Head I/C.
+- Tamil Language: Academic Council list of 13.03.2026 names Dr. Y. Manikandan.
+- Tamil Literature: Academic Council list of 13.03.2026 names Dr. G. Palani.
+- Centre for Advanced Studies in Botany: Directory gives his designation as Director.
+- Geology: Academic Council list of 13.03.2026 names Dr. P. Saravanan as Geology Head I/C.
+- Applied Geology: The email printed under this head is the Geology head's address, likely a copy error in the directory.
+- Geography: Academic Council list of 13.03.2026 names Dr. R. Jaganathan.
+- Nuclear Physics: Last address is a department address.
+- Zoology: Last two addresses are department addresses.
+- Genetics: Academic Council list of 13.03.2026 names Dr. A.K. Munirajan for Genetics and Dr. B. Anandan for Pharmacology and Environment Toxicology.
+- Pharmacology and Environment Toxicology: Directory 2026-27 lists this department with no head; head from Academic Council list of 13.03.2026.
+- Pages used: https://www.unom.ac.in/webportal/uploads/announcements/UOM%20Directory%20of%20Information%202026-2027_20261005101604_56996.pdf , https://www.unom.ac.in/webportal/uploads/authorities/Academic_13032026.pdf
+
+## Overall 69. Babasaheb Bhimrao Ambedkar University (gaps)
+Official site: https://www.bbau.ac.in
+
+- No head email for 1 of 37: Centre for the Study of Social Inclusion (CSSI).
+- Most head emails are personal gmail/yahoo addresses, and the Physics and IT department pages name different heads from the central list.
+- Biotechnology; Chemistry; Commerce; Computer Engineering; Computer Science; Economics; Education; Electrical Engineering; Environmental Microbiology; Environmental Science; Food & Nutrition; Geology; Hindi; History; Horticulture; Human Development and Family Studies; Law; Library & Information Science; Management Studies; Mass Communication & Journalism; Mathematics; Mechanical & Automobile Engineering; Pharmaceutical Sciences; Political Science; Psychology; Public Administration; Sanskrit and Vedic Studies; Sociology; Statistics; Yoga; Zoology: Email includes a personal gmail/yahoo/rediffmail address, as shown on the official heads page.
+- Information Technology: The IT department page (https://bbau.ac.in/DeptIT.aspx) names Dr. Dhirendra Pandey as head instead; email includes a gmail address.
+- Physics: The Physics department page (https://bbau.ac.in/DeptPhysics.aspx) names Prof. Bal Chandra Yadav as head instead; email is a yahoo address.
+- Pages used: https://www.bbau.ac.in/HeadsofDepartment.aspx
+
+## Overall 70. Indian Institute of Science Education and Research, Mohali (check)
+Official site: https://www.iisermohali.ac.in
+
+- Biological Sciences; Chemical Sciences; Earth & Environment Sciences; Humanities & Social Sciences; Mathematical Sciences; Physical Sciences: Email is the department head's role address (head<dept>@), not a personal one.
+- Pages used: https://www.iisermohali.ac.in/institute
+
+## Overall 71. Dr. D. Y. Patil Vidyapeeth (gaps)
+Official site: https://dpu.edu.in
+
+- No head email for 39 of 39: Anatomy, Physiology, Biochemistry, Pharmacology, Pathology, Microbiology, Forensic Medicine & Toxicology, Community Medicine, General Medicine, Paediatrics, Respiratory Medicine, Psychiatry, Dermatology, Venereology & Leprosy, General Surgery, Orthopaedics, Oto-Rhinolaryngology, Ophthalmology, Obstetrics & Gynaecology, Anaesthesiology, Radio-Diagnosis, Emergency Medicine, Urology, Neurosurgery, Nephrology, Neurology, Paediatric Surgery, Plastic Surgery, Cardio Thoracic and Vascular Surgery, Cardiology, Interventional Radiology, Critical Care Medicine, Medical Gastroenterology, Surgical Oncology, Surgical Gastroenterology, Medical Oncology, Geriatric Medicine, Endocrinology, Immunohematology & Blood Transfusion (IHBT), Clinical Immunology & Rheumatology.
+- Heads for 38 medical departments still need reading from each department's Faculty page (no head emails are published there; department contact emails are hidden by Cloudflare email protection), and the other constituent institutes are not covered.
+- Pages used: https://medical.dpu.edu.in/anatomy-faculty.aspx
+
+## Overall 73. Alagappa University (gaps)
+Official site: https://alagappauniversity.ac.in/
+
+- No head email for 41 of 42: Tamil, English and Foreign Languages, Fine Arts, Women's Studies, Social Work, Economics and Rural Development, History, Library and Information Sciences, Politics and Public Administration, Theatre and Public Administration, Journalism and Mass Communication, Mathematics, Physics, Industrial Chemistry, Nano Science and Technology, Energy Science, Computer Applications, Computer Science, Computational Logistics, Biotechnology, Animal Health and Management, Bioelectronics and Biosensors, Bioinformatics, Botany, Microbiology, Biomedical Science, Oceanography & Coastal Area Studies, Geology, Fisheries Science, Education, Physical Education and Health Sciences, Lifelong Learning, Special Education and Rehabilitation Science, Alagappa Institute of Management, Logistics Management, International Business, Commerce, Corporate Secretaryship, Banking Management, Tourism and Hotel Management, Disaster Management.
+- No head emails are published centrally; about 15 departments have no head listed on current pages and the department list comes from a 2022-2023 document (the university now says 45 departments).
+- Fine Arts; Women's Studies; Economics and Rural Development: Head taken from the 2022-2023 department details document; may be out of date.
+- Theatre and Public Administration: Name exactly as in the 2022-2023 index; may be a misprint.
+- Nutrition and Dietetics: Email is the department's general address; head is shown as Professor & Head i/c.
+- Alagappa Institute of Management: Listed as Professor and Director, not Head.
+- Logistics Management: Faculty of Management dean-and-chairpersons page names Dr. V. A. Anand, Assistant Professor, as campus deputy director for this department.
+- Pages used: https://alagappauniversity.ac.in/authorities/standing-committee , https://mail.alagappauniversity.ac.in/about/docs/2022_2023_department_details.pdf , https://www.alagappauniversity.ac.in/academics/faculty-of-science/school-of-biological-sciences/department-of-nutrition-and-dietetics
+
+## Overall 75. Indian Institute of Science Education and Research, Bhopal (gaps)
+Official site: https://www.iiserb.ac.in
+
+- No head email for 9 of 10: Chemistry, Mathematics, Chemical Engineering, Humanities and Social Sciences, Physics, Earth and Environmental Sciences, Data Science and Engineering, Electrical Engg. and Computer Science, Economic Sciences.
+- Biology head differs between the functionaries page and the department contact page, and 9 of 10 heads have no email on the pages read.
+- Biological Sciences: Email is the HoD mailbox from the department's contact page (https://bio.iiserb.ac.in/contact), which names Prof. Himanshu Kumar as head instead of Prof. Vineet Kumar Sharma.
+- Pages used: https://www.iiserb.ac.in/registraroffice/functionaries
+
+## Overall 76. Bharathiar University (gaps)
+Official site: https://b-u.ac.in
+
+- No head email for 37 of 38: Applied Mathematics, Bharathiar School Of Management And Entrepreneur Development (BSMED), Biotechnology, Biochemistry, Botany, Bio-Informatics, Chemistry, Commerce, Computer Science, Computer Application, Communication And Media Studies, Electronics And Instrumentation, Economics, Educational Technology, Education, Extension, Career Guidance, And Student Welfare, English And Foreign Language, Environmental Science, History and Tourism, Human Genetics and Molecular Biology, Information Technology, Library & Information Science, Linguistics, Microbial - Biotechnology, Mathematics, Medical Physics, Nano Science And Technology, Physical Education, Psychology, Statistics, Social Work, Sociology and population studies, Tamil, Textiles and Apparel Design, Women's Studies, Zoology, Education(SDE).
+- Most heads come from a December 2024 Senate list and may be outdated; HoD emails are likely on each department's Contact page (Physics shows a different head than the Deans page).
+- Applied Mathematics; Biotechnology; Biochemistry; Bio-Informatics; Chemistry; Computer Science; Computer Application; Electronics And Instrumentation; Economics; Educational Technology; Extension, Career Guidance, And Student Welfare; Environmental Science; Human Genetics and Molecular Biology; Information Technology; Microbial - Biotechnology; Mathematics; Physical Education; Statistics; Social Work; Sociology and population studies; Tamil; Textiles and Apparel Design; Zoology: Head read from the Senate member list dated 05.12.2024, which may be out of date; no email shown.
+- Communication And Media Studies; History and Tourism; Linguistics; Medical Physics: Listed as Head i/c (in-charge) in the Senate member list dated 05.12.2024, which may be out of date; no email shown.
+- Nano Science And Technology: Senate list dated 05.12.2024 shows this person as Professor and Head, but the current Deans page lists the same person only as Professor of the department; head may have changed.
+- Physics: Conflict: the Deans page and Senate list name Prof. Dr. K.Srinivasan as Professor & Head, but the department Contact page (https://b-u.ac.in/15/department-physics-contact-us) names Dr.L.Senthil Kumar as Professor & Head with hod.phy@buc.edu.in; the email is the HoD role address from the Contact page.
+- Pages used: https://b-u.ac.in/149/deans , https://b-u.ac.in/sites/b-u.ac.in/files/Attachment/Senate_Member_List_09122024.pdf
+
+## Overall 78. All India Institute of Medical Sciences, Rishikesh (gaps)
+Official site: https://aiimsrishikesh.edu.in
+
+- No head email for 36 of 36: Community & Family Medicine, Dentistry, E.N.T., Dermatology, Burn & Plastic Surgery, Cardiology, Cardiothoracic and Vascular Surgery, Endocrinology, General Medicine / Internal Medicine, Gastroenterology, Diagnostic & Interventional Radiology, Emergency Medicine, General Surgery, Geriatric Medicine, Nephrology, Nuclear Medicine, Orthopedics, Neurosurgery, Medical Oncology Hematology, Neonatology, Neurology, Ophthalmology (Eye), Obstetrics & Gynecology, Anaesthesiology, Pediatric Surgery, Pediatrics, Physical Medicine Rehabilitation, Pulmonary Medicine, Radiation Oncology, Surgical Gastroenterology, Surgical Oncology, Trauma Surgery, Urology, Psychiatry, Siddha (Ayush), Yoga & Naturopathy (Ayush).
+- The site's HTML pages come back blank to both the cloud browser and WebFetch; heads and the non-clinical departments (Anatomy, Physiology, Biochemistry etc.) need to be copied by hand from aiimsrishikesh.edu.in in a normal browser.
+
+## Overall 79. Mahatma Gandhi University, Kerala (gaps)
+Official site: https://www.mgu.ac.in/
+
+- No head email for 29 of 29: School of Behavioural Sciences, School of Biosciences, School of Chemical Sciences, School of Computer Sciences, School of Distance Education, School of Environmental Sciences, School of Gandhian Thought and Development Studies, School of International Relations and Politics, School of Indian Legal Thought, School of Letters, School of Management and Business Studies, School of Pure and Applied Physics, School of Pedagogical Sciences, School of Social Sciences, School of Tourism Studies, School of Physical Education and Sports Sciences, Department of Life Long Learning and Extension, School of Mathematics and Statistics, School of Artificial Intelligence and Robotics, School of Nanoscience and Nanotechnology, School of Energy Materials, School of Food Science and Technology, School of Data Analytics, School of Gender Studies, School of Polymer Science and Technology, Department of Geology, K.N. Raj School of Economics, Institute for Integrated Programmes and Research in Basic Sciences (IIRBS), Institute for Multidisciplinary Programmes in Social Sciences (IMPSS).
+- No head emails are published on the central pages, and the newer schools (Mathematics and Statistics, AI and Robotics, Energy Materials, Food Science, Data Analytics, Gender Studies, Polymer Science, Geology, K.N. Raj School, IIRBS, IMPSS) have no head listed.
+- School of Distance Education: Listed as Director in charge; he is also head of the School of Gandhian Thought and Development Studies.
+- School of Physical Education and Sports Sciences: Listed with the designation 'Director of Physical Sciences'.
+- Department of Life Long Learning and Extension: Held additionally by the head of the School of Indian Legal Thought.
+- School of Nanoscience and Nanotechnology: Named as Director on the Schools page, not on the heads list.
+- Pages used: https://www.mgu.ac.in/academics/schools-2-2/ , https://www.mgu.ac.in/administration/academic-leadership/
+
+## Overall 81. Punjab Agricultural University (check)
+Official site: https://www.pau.edu
+
+- The faculty directory is undated and two Community Science heads show retirement dates in 2024-2025, so heads should be checked against current department pages.
+- Agronomy; Climate Change & Agricultural Meteorology; Entomology; Extension Education; Food Science and Technology; Plant Breeding and Genetics; Plant Pathology; School of Agricultural Biotechnology; School of Organic Farming; Soil Science; Floriculture and Landscaping; Forestry and Natural Resources; Fruit Science; Vegetable Science; Electrical Engineering & Information Technology; Farm Machinery and Power Engineering; Processing and Food Engineering; Renewable Energy Engineering; Soil and Water Engineering; Agricultural Journalism, Language and Culture; Botany; Economics and Sociology; Mathematics, Statistics and Physics; Microbiology; School of Business Studies; Zoology; Apparel and Textile Science; Human Development and Family Studies; Resource Management and Consumer Science: Read from PAU's undated faculty directory PDF; may be out of date.
+- Civil Engineering; Mechanical Engineering: Read from PAU's undated faculty directory PDF; may be out of date. The same head is shown for Civil and Mechanical Engineering.
+- Biochemistry; Chemistry: Read from PAU's undated faculty directory PDF; may be out of date. The same head is shown for both Biochemistry and Chemistry.
+- Extension Education & Communication Management; Food and Nutrition: The directory gives this head a retirement date in 2024-2025, so the entry is likely out of date.
+- Pages used: https://pau.edu/content/downloads/pau_faculty_directory.pdf
+
+## Overall 83. King George's Medical University (gaps)
+Official site: https://www.kgmu.org
+
+- No head email for 38 of 63: Centre for Advance Research (CFAR), Neurology, Nuclear Medicine, Nursing, Obstetrics & Gynecology, Ophthalmology, Oral Pathology, Oral & Maxillofacial Surgery, Oral Medicine & Radiology, Orthodontics & Dentofacial Orthopaedics, Orthopedic Surgery, Otorhinolaryngology & Head Neck Surgery, Paediatric and Preventive Dentistry, Paediatric Orthopaedics, Pathology, Pediatric Surgery, Pediatrics, Periodontology, Pharmacology, Physical Medicine & Rehabilitation, Physiology, Plastic & Reconstructive Surgery, Prosthodontics, Psychiatry, Public Health Dentistry, Pulmonary & Critical Care Medicine, Radiation Oncology, Radiodiagnosis, Respiratory Medicine, Sports Medicine / Sports Injury, Surgery, Surgical Gastroenterology, Surgical Oncology, Thoracic Surgery, Transfusion Medicine, Trauma Surgery, Urology, Vascular Surgery.
+- Heads for Neurology through Vascular Surgery (38 departments) are not recorded because the All Faculty page text was cut off; they are likely on the same page or each department page.
+- Anaesthesiology and Critical Care; Cardiovascular & Thoracic Surgery; Clinical Hematology; Clinical Immunology and Rheumatology; Emergency Medicine; Endocrine Surgery; Forensic Medicine & Toxicology; Medical Oncology; Medicine; Microbiology: Head's listed emails include a personal (non-institutional) address as shown on the official page.
+- Cardiology: The page writes the address with a stray space (rishisethi@ kgmcindia.edu); space removed.
+- Dermatology, Venereology & Leprosy: Email is shown as swastika.p@gamil.com, which looks like a typo for a gmail address; kept exactly as written.
+- Gynaecological Oncology: Email is the department's address, not a personal one.
+- Hospital Administration; Nephrology: Listed as Officiating Head. Email is a personal (non-institutional) address as shown.
+- Medical Education: Listed gmail address appears to belong to an Obstetrics & Gynaecology role rather than Medical Education.
+- Medical Endocrinology: Listed as Officiating Head; same person is Head of Medicine. Email is a personal (non-institutional) address as shown.
+- Medical Gastroenterology: Listed as Officiating Head.
+- Pages used: https://www.kgmu.org/allfaculty.php
+
+## Overall 84. Datta Meghe Institute of Higher Education and Research (gaps)
+Official site: https://dmimsu.edu.in
+
+- No head email for 32 of 32: Anatomy, Physiology, Biochemistry, Pathology, Pharmacology, Microbiology, Forensic Medicine, Community Medicine, General Medicine, Dermatology, Venerology & Leprosy, Psychiatry, Respiratory Medicine, General Surgery, Orthopaedics, Radiodiagnosis, ENT, Ophthalmology, Anaesthesiology, Obstetrics and Gynaecology, Paediatrics, Neuro Surgery, Cardialogy, Medical Gastroenterology, Emergency Medicine, Interventional Radiology, Critical Care, Neonatology, Surgical Oncology, Nephrology, Neurology, Medical Oncology, Urology/Genitourinary Surgery.
+- The JNMC staff page carries statistics only up to 2021-22 and no update date, so the heads may be out of date; no head emails are published.
+- Pages used: https://dmimsu.edu.in/staff-depts
+
+## Overall 85. Shiv Nadar University (gaps)
+Official site: https://snu.edu.in/home/
+
+- No head email for 18 of 18: Civil Engineering, Mechanical Engineering, Computer Science and Engineering, Chemical Engineering, Electrical Engineering, Chemistry, Life Sciences, Mathematics, Physics, Art, Media and Performance, Design, Economics, English, History and Archaeology, International Relations and Governance Studies, Sociology, Rural Management, School of Management and Entrepreneurship.
+- Heads of the remaining 14 departments are shown on their own department pages but were not opened within the fetch budget; no head emails are published.
+- Rural Management: Listed as the M.A. in Rural Management programme under the humanities school.
+- School of Management and Entrepreneurship: The school is organised by programmes (UG, graduate, doctoral, case center) rather than departments.
+- Pages used: https://snu.edu.in/schools/school-of-engineering/departments/department-of-computer-science-and-engineering/ , https://snu.edu.in/schools/school-of-humanities-and-social-sciences/departments/department-of-economics/ , https://snu.edu.in/schools/school-of-humanities-and-social-sciences/departments/department-of-sociology/
+
+## Overall 87. University of Jammu (check)
+Official site: https://www.jammuuniversity.ac.in
+
+- Most head emails on the official page are personal gmail/yahoo/rediffmail addresses, and the Sanskrit email looks like someone else's, so these should be checked before use.
+- Buddhist Studies; Urdu: Email includes a free-mail address (gmail/yahoo/rediffmail/hotmail), though it is the one the official heads page shows. Same head and email listed for both Buddhist Studies and Urdu.
+- Dogri; Punjabi: Email includes a free-mail address (gmail/yahoo/rediffmail/hotmail), though it is the one the official heads page shows. Prof. Sucheta Pathania is listed as head of both Dogri and Punjabi.
+- English; Hindi; Commerce; The Business School; SHTM; ICccR & HRM; Education; Directorate of Sports and Physical Education; Law Department; The Law School; Botany; Environmental Sciences; Zoology; Human Genetics; Computer Science and IT; Mathematics; Statistics; Chemistry; Geography; Remote Sensing; Home Science; Physics; Electronics; Economics; History; Political Science; Sociology; Strategic and Regional Studies; Life Long Learning; Philosophy; Media & Journalism: Email includes a free-mail address (gmail/yahoo/rediffmail/hotmail), though it is the one the official heads page shows.
+- Sanskrit: Email (sushmadevigupta@gmail.com) does not match the head's name and may belong to someone else.
+- Library and Information Science; Psychology: Email includes a free-mail address (gmail/yahoo/rediffmail/hotmail), though it is the one the official heads page shows. Same head and email listed for both Psychology and Library and Information Science.
+- Pages used: https://www.jammuuniversity.ac.in/university/HOD
+
+## Overall 88. Tamil Nadu Agricultural University (check)
+Official site: https://www.tnau.ac.in
+
+- Directory has no date inside (only in the file name), and some Coimbatore teaching departments (e.g. Biochemistry, Agricultural Statistics, English, Physical Education) were not found in it.
+- Farm Machinery and Power Engineering (AEC&RI); Food Process Engineering (AEC&RI); Renewable Energy Engineering (AEC&RI); Physical Science & Information Technology (AEC&RI); Centre for Post Harvest Technology (AEC&RI); Soil and Water Conservation Engineering (AEC&RI); Cotton (CPBG); Forage Crops (CPBG); Millets (CPBG); Oilseeds (CPBG); Pulses (CPBG); Plant Genetic Resources (CPBG); Rice (CPBG); Genetics and Plant Breeding (CPBG); Agricultural Entomology (CPPS); Nematology (CPPS); Plant Pathology (CPPS); Plant Biotechnology (CPMB&B); Agricultural Extension and Rural Sociology (CARDS); Agricultural and Rural Management (CARDS); Agricultural Economics (CARDS); Agronomy (Directorate of Crop Management); Crop Physiology (Directorate of Crop Management); AgroClimate Research Centre (Directorate of Crop Management); Nammazhvar Organic Farming Research Centre (Directorate of Crop Management); Agricultural Microbiology (Directorate of Natural Resource Management); Environmental Sciences (Directorate of Natural Resource Management); Centre for Agricultural Nanotechnology (Directorate of Natural Resource Management); Soil Science & Agricultural Chemistry (Directorate of Natural Resource Management); Remote Sensing & GIS (Directorate of Natural Resource Management); Seed Science and Technology (Directorate of Natural Resource Management); Training Division (Directorate of Extension Education); Medicinal & Aromatic Crops (HC&RI Coimbatore); Floriculture, Landscaping and Architecture (HC&RI Coimbatore); Fruit Science (HC&RI Coimbatore); Spices & Plantation Crops (HC&RI Coimbatore); Vegetable Science (HC&RI Coimbatore): Email is the department's role address, not a personal one.
+- Plant Molecular Biology & Bioinformatics (CPMB&B): Directory shows ioinformatics@tnau.ac.in, which may be a typo or extraction error for a bioinformatics address; kept as written.
+- Veterinary & Animal Sciences (Directorate of Crop Management): Shown as Head in-charge (i/c), held by the Head of Agronomy with the Agronomy address.
+- Pages used: https://agritech.tnau.ac.in/pdf/TNAU%20Telephone%20Directory%202026%2016.02.2026.pdf
+
+## Overall 90. Bharath Institute of Higher Education & Research (gaps)
+Official site: https://bharathuniv.ac.in
+
+- No head email for 13 of 13: Architecture, Civil And Infrastructure Engineering, Mechanical Engineering, Computer Science Engineering, Information Technology, Electronics and Communication Engineering, Electrical & Engineering, Management and Commerce, Science and Humanities, Law, Arts and Science, School of Bio-Engineering, School of Agriculture.
+- No head emails are published; the Aeronautical Engineering school has only a 'Dean Academics' listed and was left out, and the constituent medical colleges' departments are not covered.
+- Computer Science Engineering: The School of Computing page spells the name Dr. S. Maruthuperumal (Professor & HOD, CSE).
+- Information Technology: The School of Computing page lists Dr. P. Velayutham as Associate Professor and HOD (i/c).
+- Electrical & Engineering: Department name is printed as 'Electrical & Engineering', probably Electrical & Electronics Engineering.
+- Law: Listed under the HoD heading but without an HoD label.
+- Arts and Science: Listed as 'HoD - BBA' within the Department of Arts and Science.
+- School of Bio-Engineering; School of Agriculture: Head given is the Dean of the School; no separate HoD is listed.
+- Pages used: https://bharathuniv.ac.in/Academic Council.php
+
+## Overall 91. Savitribai Phule Pune University (gaps)
+Official site: https://www.unipune.ac.in/
+
+- No head email for 51 of 52: Electronic and Instrumentation Science, Mathematics, Environmental Sciences, Zoology, Biotechnology, Geography, Geology, Physics, Chemistry, Botany, Atmospheric and Space Sciences, Statistics, Computer Science, Media and Communication Studies, Interdisciplinary School of Health Sciences, School of Energy Studies, Interdisciplinary School of Scientific Computing, Institute of Bioinformatics and Biotechnology (IBB), Bioinformatics Centre, Centre for Information and Network Security (CINS), Centre for Modeling and Simulation, School of Basic Medical Sciences, Department of Technology, Commerce & Research Centre, Management Science, Marathi, Hindi, English, Sanskrit and Prakrit Languages, Pali and Buddhist Studies, Dr. Babasaheb Ambedkar Studies, Foreign Languages, Centre for Advanced Studies in Sanskrit, Economics, History, Philosophy, Anthropology, Psychology, Political Science, Sociology, Defence & Strategic Studies, Interdisciplinary School (Humanities and Social Science), Krantijyoti Savitribai Phule Women's Studies Centre, Lifelong Learning & Extension, Law, Centre for Social Sciences and Humanities (CSSH), Education & Extension, Physical Education, Centre for Performing Arts, Library & Information Science, Communication and Journalism.
+- Heads for SPPU departments must be read from each department's own contact or faculty page; only Microbiology was done within the fetch budget, and some departments publish generic hod addresses (e.g. hodenglish@unipune.ac.in) without naming the head.
+- Atmospheric and Space Sciences: Faculty page names Prof. P. Pradeep Kumar only as retired Senior Professor and Head of Dept; current head not shown.
+- Microbiology: hodmicro@unipune.ac.in is the generic Head of the Department address.
+- English: Contact page names no head; it shows only hodenglish@unipune.ac.in as the department email.
+- Pages used: https://unipune.ac.in/dept/science/microbiology/microbio_webfiles/contact.htm
+
+## Overall 92. Mumbai University (check)
+Official site: https://mu.ac.in
+
+- Head names are missing for 53 of 56 departments, though each has an official head or director mailbox noted in its doubt field; names need filling from department pages.
+- Mumbai School of Economics & Public Policy; Civics & Politics; African Studies; Eurasian Studies; Sanskrit; Linguistics; English; Applied Psychology and Counseling Centre; Law; Mathematics; Statistics; German; French; Russian; Persian; Kannada; Gujrathi; Sindhi; Chemistry; Physics; Life Sciences; Geography; History; Music; Commerce; Arabic; Hindi; Marathi; Philosophy; Center for Central Eurasian Studies; Bio-Technology; Bio-Physics; Information Technology; Communication & Journalism; Computer Science; Academy of Theatre Art; Lokkala Academy; Physical Education; Pali; Extra-Mural Studies; Centre of Excellence in Maritime Studies (CEMS); Rajiv Gandhi Centre for Contemporary Studies; Rajiv Gandhi Centre for Contemporary Studies (M.S.W.); Centre for European Studies; Department of Lifelong Learning & Extension; Jamnalal Bajaj Institute of Management Studies; Garware Institute of Career and Education Development; Alkesh Dinesh Mody Institute of Financial Management Studies; National Institute of Nano-Sciences and Nano-Technology; University of Mumbai Law Academy (UMLA); Center for Distance and Online Education (CDOE); School of International Relations & Strategic Studies; School of Engineering & Applied Sciences (Kalyan Campus): Contact list gives the head mailbox but no head name.
+- Sociology: Department page gives head@sociology.mu.ac.in, while the contact list gives sociologydept.head@mu.ac.in; the page also lists his own address bvbhosale@sociology.mu.ac.in.
+- Urdu: Email is a gmail address, and the same page's former-heads list says Dr. Muizza (Kazi) Dalvi is head from 2019 till date; contact list head mailbox is urdudept.head@mu.ac.in.
+- Pages used: https://mu.ac.in/contact-list , https://mu.ac.in/department-of-education , https://mu.ac.in/department-of-sociology
+
+## Overall 94. Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir (gaps)
+Official site: https://www.skuastkashmir.ac.in
+
+- No head email for 14 of 14: Division of Vegetable Science, Division of Fruit Science, Division of Floriculture and Landscape Architecture, Division of Entomology, Division of Plant Pathology, Division of Fish Nutrition & Biochemistry, Division of Post-Harvest Technology (Fisheries), Division of Food Science & Technology, Division of Agrometeorology, Division of Soil Science, Division of Plant Biotechnology, Division of Genetics & Plant Breeding (Faculty of Agriculture), Division of Animal Nutrition, Division of Agricultural Engineering (now College of Agricultural Engineering and Technology).
+- Only 14 divisions found (the site says the Faculty of Agriculture alone has nine major divisions, and there are seven faculties/colleges); no head names or emails were found on the pages read.
+- Division of Agrometeorology: Written as 'Agrometrology' in the source document.
+
+## Overall 100. All India Institute of Medical Sciences, Bhubaneswar (gaps)
+Official site: https://aiimsbhubaneswar.nic.in
+
+- No head email for 45 of 46: Anatomy, Anesthesiology and Critical Care, Ayush, Biochemistry, Burn & Plastic Surgery, Burn Centre, Cardiology, College of Nursing, Community Medicine & Family Medicine, CTVS, Dentistry, Dermatology, Endocrinology, Diabetes & Metabolism, ENT, Forensic Medicine & Toxicology, Gastroenterology, General Medicine, General Surgery, Hematology, Hospital Administration, Medical Oncology, Microbiology, Neonatology, Nephrology, Neurology, Neurosurgery, Nuclear Medicine, Obstetrics & Gynaecology, Ophthalmology, Orthopedics, Pathology with Laboratory Medicine, Pediatrics Surgery, Pharmacology, Physical Medicine & Rehabilitation, Physiology, Preventive Oncology, Psychiatry, Pulmonary Medicine & Critical Care, Radiation Oncology, Radiodiagnosis, Surgical Gastroenterology, Surgical Oncology, Transfusion Medicine & Blood Centre, Trauma & Emergency, Urology.
+- Heads for the remaining 38 departments are on each department page (category_department/<name>/); department pages show no head emails.
+- Pediatrics: Head and email read from the RTI designated-officers list (undated, uploaded 2026-06), not from the department page.
+- Pages used: https://aiimsbhubaneswar.nic.in/category_department/anatomy/ , https://aiimsbhubaneswar.nic.in/category_department/biochemistry/ , https://aiimsbhubaneswar.nic.in/category_department/general-medicine/

@@ -2,7 +2,7 @@
 
 **Live:** https://hira04irshad.github.io/campus-city/
 
-A 3D city of 1,160 Indian colleges and universities, built only from real, free and open data: 734 engineering colleges from Wikipedia and Wikidata, plus 426 more institutions that appear in the official NIRF India Rankings 2025.
+A 3D city of 2,471 Indian colleges and universities, built only from real, free and open data: 2,248 universities and colleges from Wikipedia and Wikidata, plus 223 more institutions that appear in the official NIRF India Rankings 2025.
 
 Districts: **IITs** (downtown), **NITs**, **IIITs & IISERs**, **State & Govt colleges**, **Private colleges**, **Universities**, **Medical & dental**, **Management**, **Pharmacy**, **Law**, **Agriculture**, and **Type not stated** (open data doesn't say whether these are government or private yet).
 
@@ -11,7 +11,7 @@ Districts: **IITs** (downtown), **NITs**, **IIITs & IISERs**, **State & Govt col
 - **Ranked list** under the selector shows every institute in that ranking, best first. Click one to fly to it. "Show only institutes in this ranking" hides the rest. The choice is kept in the URL (`?rank=QS_W`, `?rank=NIRF25_engineering`), so a view can be shared.
 - The card lists every ranking the institute appears in, with the year, and highlights the selected one.
 - **Lit windows** = open right now (IST). Hours are typical office hours (Mon–Fri 09:00–17:30) unless an institute submits its own.
-- **Hover** shows the contact card. **Click** opens the website, or, for the 300 NIRF Engineering colleges, pins the card with each department and its head's email. On phones, tap shows the card with a "Visit website" button.
+- **Hover** shows the contact card. **Click** opens the website, or, for the colleges with department data (NIRF Engineering 2025 and the NIRF Overall 2025 top 100), pins the card with each department and its head's email. On phones, tap shows the card with a "Visit website" button.
 - **Search** flies to an institute. **Filters** toggle districts or show only what's open.
 
 ## Run locally
@@ -50,7 +50,7 @@ QS, THE and ARWU ranks are read from Wikipedia, not from the ranking bodies' own
 
 ## Departments and HOD emails (`data/departments.json`)
 
-Departments and their heads for 287 of the 300 colleges in NIRF Engineering 2025, read from each college's own website on 2026-12-13 and 14: 3,037 departments, 1,407 with the head's email. Every entry links to the page it was published on, and nothing was guessed: if a page didn't name a head or give an email, the field is empty. Colleges run by schools show the head as Dean, Director, Chair, Chairperson or Program Chair, as the college's own page titles them. Colleges with missing or doubtful entries are listed in `data/departments-review.md` for checking by hand.
+Departments and their heads for 328 colleges, read from each college's own website on 2026-12-13 and 14: 287 of the 300 colleges in NIRF Engineering 2025, and 41 of the 42 colleges in the NIRF Overall 2025 top 100 that are not in the Engineering list. In all 4,811 departments, 1,950 with the head's email. Every entry links to the page it was published on, and nothing was guessed: if a page didn't name a head or give an email, the field is empty. Colleges run by schools show the head as Dean, Director, Chair, Chairperson or Program Chair, as the college's own page titles them. Colleges with missing or doubtful entries are listed in `data/departments-review.md` for checking by hand.
 
 Entries are keyed by building id: `{"institutes": {"Q858662": {"checkedAt": "YYYY-MM-DD", "headTitle": "HOD (optional, e.g. Dean)", "departments": [{"name": "...", "url": "...", "hod": {"name": "...", "email": "...", "source": "page the name or email is published on"}}]}}}`. `name` and `email` are each optional; `email` can hold two addresses separated by a comma.
 
