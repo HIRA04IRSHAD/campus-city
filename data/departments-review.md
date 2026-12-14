@@ -1,10 +1,10 @@
 # Departments: colleges to check or fill by hand
 
-Kept up to date with every batch of department data (last batch read 2026-12-13). It lists every college read so far that has missing data or something that looks off. Fix entries in `data/departments.json` by hand, then remove the college from this list.
+Kept up to date with every batch of department data (last batch read 2026-12-14). It lists every college read so far that has missing data or something that looks off. Fix entries in `data/departments.json` by hand, then remove the college from this list.
 
 Status: **missing** = nothing could be read; **gaps** = some departments have no head email; **check** = all departments have an email but something looks off.
 
-Colleges covered so far: NIRF Engineering 2025 ranks 1 to 100 and the 101-150 and 151-200 bands (201 colleges). With data: 194. Departments: 2133. With a head email: 1124.
+Colleges covered so far: NIRF Engineering 2025 ranks 1 to 100 and the 101-150, 151-200 and 201-300 bands (300 colleges). With data: 287. Departments: 3037. With a head email: 1407.
 
 ## 1. Indian Institute of Technology Madras (gaps)
 Official site: https://www.iitm.ac.in
@@ -762,6 +762,36 @@ Official site: https://skcet.ac.in
 - Information Technology: No email shown; the Boards of Studies PDF lists Dr. T. Senthilnathan as Dean - Information Technology.
 - Pages used: https://skcet.ac.in/department/b-e-civil-engineering/ , https://skcet.ac.in/department/b-e-computer-science-and-engineering/ , https://skcet.ac.in/department/b-e-electrical-and-electronics-engineering/
 
+## Band 201-300: Aditya Institute of Technology and Management (gaps)
+Official site: https://www.adityatekkali.edu.in
+
+- No head email for 10 of 12: Computer Science & Engineering (AI & ML), Computer Science & Engineering (Data Science), Computer Science & Engineering (Cyber Security), Electronics & Communication Engineering (ECE), Information Technology (IT), Electrical & Electronics Engineering (EEE), Mechanical Engineering (MECHANICAL), Civil Engineering (CIVIL), Basic Science & Humanities (BS & H), Department of Computer Applications.
+- No HOD emails published for 10 departments; names only. Confirm which of two listed BS&H HODs is current.
+- Computer Science & Engineering (Data Science): The CSE (Cyber Security) pages name the same person as head; no email published.
+- Computer Science & Engineering (Cyber Security): Also named head on the CSE (Data Science) page; no email published.
+- Basic Science & Humanities (BS & H): Department page names no head; the BS&H faculty page lists two people as HOD: Dr.M Venkata Ratna Mani (Professor/HOD) and Dr. Ramanaiah Malla (Professor & HoD).
+- Department of Computer Applications: No email published; only info@adityatekkali.edu.in.
+- Pages used: https://adityatekkali.edu.in/civil.php , https://adityatekkali.edu.in/cscfaculty.php , https://adityatekkali.edu.in/csd.php
+
+## Band 201-300: Aditya University (gaps)
+Official site: https://www.adityauniversity.in
+
+- No head email for 8 of 8: Department of Agricultural Engineering, Department of Civil Engineering, Department of Electrical and Electronics Engineering, Department of Mechanical Engineering, Department of Electronics and Communication Engineering, Department of Mining Engineering, Department of Petroleum Technology, Department of Freshman Engineering.
+- No HOD emails published (names only); School of Computing/CSE departments not covered; emails on pages are Cloudflare-hidden and may need a browser.
+- Department of Agricultural Engineering; Department of Civil Engineering; Department of Electrical and Electronics Engineering; Department of Mechanical Engineering; Department of Electronics and Communication Engineering: Page emails are Cloudflare-protected placeholders that decode only to the general info address; no HOD email.
+- Department of Mining Engineering: Named on the School of Engineering page as "Assistant Professor & HOD(Min E & PT)"; department page not opened.
+- Department of Petroleum Technology: Same person listed as HOD(Min E & PT) on the School of Engineering page; department page not opened.
+- Pages used: https://www.adityauniversity.in/department/department-of-agricultural-engineering , https://www.adityauniversity.in/department/department-of-civil-engineering , https://www.adityauniversity.in/department/department-of-electrical-and-electronics-engineering
+
+## Band 201-300: Ajeenkya D Y Patil University (gaps)
+Official site: https://adypu.edu.in
+
+- No head email for 3 of 4: Civil Engineering Department, Biomedical Engineering, M-tech AIML.
+- Only one HOD email published; School of Engineering is organised by programmes, so other heads (Mechanical, Robotics, Biotechnology, AI&DS) need checking by hand.
+- Department of Computer Engineering: Head role is stated in his bio ("Associate Professor and Head of the Department of Computer Engineering"); listed designation is only Associate Professor.
+- Civil Engineering Department: Designation is "Program Lead (Civil Engineering Department)", not HOD.
+- Pages used: https://soe.adypu.edu.in/our-faculties
+
 ## Band 101-150: Amity University Haryana, Gurgaon (check)
 Official site: https://www.amity.edu/gurugram/
 
@@ -772,6 +802,14 @@ Official site: https://www.amity.edu/gurugram/
 - Amity Institute of Biotechnology (AIB): Listed as Director and Dean of the Faculty of Science Engineering and Technology, not HOD.
 - Pages used: https://www.amity.edu/gurugram/aset/contactus
 
+## Band 201-300: Amity University Patna (check)
+Official site: https://patna.amity.edu
+
+- No department-level HODs published; confirm current ASET head (Shashi Bhushan vs Shashi Shekhar).
+- Amity School of Engineering & Technology: Undated convocation contact page lists Dr. Shashi Bhushan as Head Of Institution, but the Academic Leadership page names Prof. (Dr.) Shashi Shekhar as Director ASET.
+- Amity Institute of Information Technology: Institute head (Head Of Institution), not a department HOD; source page is undated.
+- Pages used: https://amity.edu/bihar/convocation/contact.asp
+
 ## Band 151-200: Amity University Rajasthan, Jaipur (gaps)
 Official site: https://www.amity.edu/jaipur/
 
@@ -779,6 +817,24 @@ Official site: https://www.amity.edu/jaipur/
 - No HOD emails published on ASET pages; only CSE HOD name found. Check department pages in a browser.
 - Computer Science & Engineering: Faculty page writes only 'HOD CSE'; no email given.
 - Pages used: https://www.amity.edu/jaipur/aset/faculty
+
+## Band 201-300: Amity University, Gwalior (gaps)
+Official site: https://www.amity.edu/gwalior/
+
+- No head email for 6 of 7: Civil Engineering, Computer Science & Engineering, Electronics & Communication Engg., Information Technology, Mechanical Engineering, Applied Sciences.
+- Faculty page lists HODs (Neeraj Mishra, Ram Babu Tripathi, Anshul Gangele, Kuldeep Singh, Vikas Shrivastava, Raghavendra Sharma, Manisha Singh, Vimal Kumar Gupta) without departments or emails; pair them by hand.
+- Amity School of Engineering & Technology: School director, not a department HOD; leadership page calls him "Offg. Director-ASET".
+- Pages used: https://www.amity.edu/gwalior/aset/contact.aspx?mpgid=2057&pgidtrail=2057
+
+## Band 201-300: Amity University, Jharkhand (gaps)
+Official site: https://ranchi.amity.edu
+
+- No head email for 1 of 4: CSE, Amity School of Engg. & Technology.
+- Only school/institute heads published with emails; CSE HOD email and other ASET department heads missing.
+- Amity School of Engineering & Technology: Listed as "Incharge" of the school, not a department HOD; page undated.
+- Amity Institute of Information Technology (IT): Named HOD (IT) on both the convocation contact page and the Academic Council page.
+- Amity Institute of Bio-Technology: Head of Institution; Academic Council page instead calls her HOI, Amity Institute of Applied Sciences.
+- Pages used: https://amity.edu/ranchi/convocation/contact.asp , https://ranchi.amity.edu/Academic-Council.aspx
 
 ## Band 101-150: Amity University, Kolkata (gaps)
 Official site: https://amity.edu/kolkata/
@@ -788,6 +844,17 @@ Official site: https://amity.edu/kolkata/
 - Amity School of Engineering and Technology; Amity Institute of Information Technology; Amity Institute of Applied Sciences; Amity Institute of Biotechnology; Amity School of Architecture & Planning and Amity School of Design; Amity Institute of Environmental Sciences & Amity Institute of Social Sciences: Titled Head Of Institution on a convocation contact page. Page has an Email Id column but it was empty in the fetched text; emails may be hidden or not filled.
 - Pages used: https://amity.edu/kolkata/Convocation/contact.asp
 
+## Band 201-300: Annamalai University (gaps)
+Official site: https://annamalaiuniversity.ac.in
+
+- No head email for 12 of 16: Chemical Engineering, Civil & Structural Engineering, Electronics & Communication Engineering, Electronics & Instrumentation Engineering, Information Technology, Manufacturing Engineering, Pharmacy, Engineering English, Engineering Mathematics, Engineering Physics, Engineering Chemistry, Diploma in Mining.
+- HOD names not on department pages; emails are Gmail/Yahoo; Chemical, Civil & Structural, E&I, IT, Manufacturing and science department pages not opened (fetch budget).
+- Civil Engineering: Visible text shows hod.civilengg.au@gmail.com but the mailto link points to hdceau2013@gmail.com; Gmail, not university domain.
+- Computer Science & Engineering; Electrical Engineering: Gmail address, not the university domain; no head name on page.
+- Electronics & Communication Engineering: Professor and Head contact block shows aueceoffice@gmail.com (mailto aueeeoffice@gmail.com), an office address, so not recorded as HOD email.
+- Mechanical Engineering: Yahoo address, not the university domain; no head name on page.
+- Pages used: https://annamalaiuniversity.ac.in/E02_info.php?dc=E02 , https://annamalaiuniversity.ac.in/E04_info.php?dc=E04 , https://annamalaiuniversity.ac.in/E05_info.php?dc=E05
+
 ## Band 101-150: Anurag University (gaps)
 Official site: https://anurag.edu.in
 
@@ -796,6 +863,19 @@ Official site: https://anurag.edu.in
 - Computer Science & Engineering: Titled Dean - Computer Science department, not HOD; no email given.
 - Civil Engineering: Same page also lists Dr. B. Narender as Assoc. Professor & HOD-CE, so the current head is unclear.
 - Pages used: https://nba.anurag.edu.in/?p=4233 , https://nba.anurag.edu.in/departments/civil-engineering/
+
+## Band 201-300: Army Institute of Technology, Pune (gaps)
+Official site: https://www.aitpune.com/
+
+- No head email for 3 of 6: Mechanical Engineering, Information Technology, Applied Science & General Engineering.
+- Fill Mechanical, IT and Applied Science & General Engineering HODs by hand (HOD's Desk subpages not readable on aitpune.com).
+- Computer Engineering: Published as hodcomp[at]aitpune[dot]edu[dot]in; email domain aitpune.edu.in differs from website domain aitpune.com.
+- Electronics and Telecommunication: Same cell also lists personal email grpatil@aitpune.edu.in; email domain differs from website domain aitpune.com.
+- Automation & Robotics: Same row also lists hodmech@aitpune.edu.in, suggesting the same person heads Mechanical; the Mechanical page itself names no HOD.
+- Mechanical Engineering: Mechanical page names no HOD; the Automation & Robotics page lists hodmech@aitpune.edu.in in Dr U V Awasarmol's row, but no official page names that person as Mechanical head.
+- Information Technology: IT page has no faculty table and names no HOD.
+- Applied Science & General Engineering: No official page for this department could be reached.
+- Pages used: https://aitpune.com/Automation-Robotics-Engg.aspx , https://aitpune.com/Electronics-and-Telecommunication.aspx , https://www.aitpune.com/Computer-Engg-ME.aspx
 
 ## Band 151-200: B.M.S. College of Engineering (check)
 Official site: https://bmsce.ac.in/
@@ -817,6 +897,29 @@ Official site: https://crescent.education/
 - Department of Civil Engineering: Contact page names only Dr. M.S. Haji Sheik Mohammed as Dean, School of Infrastructure (dean.infrastructure@crescent.education), not an HOD.
 - Pages used: https://bsacist.crescent.education/university/schools/school-of-computer-information-and-mathematical-sciences/department-of-computer-science-and-engineering/faculty-info/faculty-members , https://bsacist.crescent.education/university/schools/school-of-computer-information-and-mathematical-sciences/department-of-information-technology/contact-details , https://bsacist.crescent.education/university/schools/school-of-electrical-and-communication-sciences/department-of-electricals-and-electronics-engineering/contact-details
 
+## Band 201-300: BML Munjal University (check)
+Official site: https://www.bmu.edu.in
+
+- No departments or HODs published; only the School of Engineering Dean is listed.
+- School of Engineering & Technology: School Dean, not a department HOD; the school has no departments.
+- Pages used: https://www.bmu.edu.in/faculty/prof-maneek-kumar/
+
+## Band 201-300: BMS Institute of Technology & Management (check)
+Official site: https://bmsit.ac.in
+
+- Confirm the ETE head's email; all addresses use bmsit.in rather than the site domain bmsit.ac.in.
+- Department of Mechanical Engineering; Department of Computer Science & Engineering; Department of Electrical & Electronics Engineering; Department of Artificial Intelligence & Machine Learning; Department of Computer Science and Business System; Department of Humanities and Social Sciences: Email domain bmsit.in differs from website domain bmsit.ac.in (principal@bmsit.in uses the same domain).
+- Department of Electronics & Communication Engineering: Email domain bmsit.in differs from website domain bmsit.ac.in (principal@bmsit.in uses the same domain). Administration page writes the name as Dr. A Shobha Rani.
+- Department of Electronics & Telecommunication Engineering: Head named on the administration page only; the email comes from the ECE page, which lists Dr. Mallikarjuna Gowda C P as Associate Professor in ECE, and the ETE faculty page names no head. Email domain bmsit.in differs from website domain bmsit.ac.in (principal@bmsit.in uses the same domain).
+- Department of Information Science & Engineering: Email found in the entry for Dr. Surekha K B on the CSE department page ("Professor & HOD, ISE"). Email domain bmsit.in differs from website domain bmsit.ac.in (principal@bmsit.in uses the same domain).
+- Department of Civil Engineering: Dr. Rajakumara H N's bio on the same page says Professor and Head of Civil since March 2021, but Dr. Rajakumara H N is listed as Dean (Academic Affairs). Email domain bmsit.in differs from website domain bmsit.ac.in (principal@bmsit.in uses the same domain).
+- Master of Computer Applications: Page lists Dr. Mutyala Sridevi as 'Assisstant Professor & Head MCA'; personal address. Email domain bmsit.in differs from website domain bmsit.ac.in (principal@bmsit.in uses the same domain).
+- Master of Business Administration: Email from the entry for Dr. Ambika R on the ECE page ("Professor & Incharge HOD MBA"). Email domain bmsit.in differs from website domain bmsit.ac.in (principal@bmsit.in uses the same domain).
+- Department of Mathematics: Administration page spells the name Dr. Chetan A.S. Email domain bmsit.in differs from website domain bmsit.ac.in (principal@bmsit.in uses the same domain).
+- Department of Physics: Personal address. Email domain bmsit.in differs from website domain bmsit.ac.in (principal@bmsit.in uses the same domain).
+- Department of Chemistry: Page spells the name both Ramkarishnappa and Ramakrishnappa. Email domain bmsit.in differs from website domain bmsit.ac.in (principal@bmsit.in uses the same domain).
+- Pages used: https://bmsit.ac.in/dep-aiml.php , https://bmsit.ac.in/dep-chemistry.php , https://bmsit.ac.in/dep-civil.php
+
 ## Band 151-200: Bharati Vidyapeeth Deemed University College of Engineering (gaps)
 Official site: https://bvuniversity.edu.in/coepune/
 
@@ -825,11 +928,33 @@ Official site: https://bvuniversity.edu.in/coepune/
 - CHEMICAL ENGINEERING: Page has a 'mail' label but no address.
 - Pages used: https://bvuniversity.edu.in/coepune/department-of-chemical-engineering/hods-message , https://bvuniversity.edu.in/coepune/department.aspx?deptid=6
 
+## Band 201-300: Birsa Institute of Technology Sindri (gaps)
+Official site: https://www.bitsindri.ac.in/
+
+- No head email for 5 of 15: Humanities, Geology, Mathematics, Physics, Chemistry.
+- Heads of Humanities, Geology, Mathematics, Physics and Chemistry have no email recorded; their department pages were not opened.
+- Mechanical Engineering: Head block also lists generic hod.me@bitsindri.ac.in.
+- Electrical Engineering: Head block also lists generic hod.ee@bitsindri.ac.in; the admin page spells the name Dr. Md. Abdul Kalam.
+- Civil Engineering: Head block also shows generic hod.civil@bitsindri.ac.in (its link text), but the link points to pksharma.civil.
+- Chemical Engineering: Generic HOD address; the faculty table also lists amit.che@bitsindri.ac.in for this person.
+- Mining Engineering: Generic HOD address; no personal address shown.
+- Electronics and Communication Engineering: Head block also lists generic hod.ece@bitsindri.ac.in.
+- Computer Science and Engineering: Head block also lists generic hod.cse@bitsindri.ac.in.
+- Information Technology: Same head as CSE; IT page lists the CSE generic address hod.cse@bitsindri.ac.in alongside.
+- Pages used: https://www.bitsindri.ac.in/chemical-engineering/ , https://www.bitsindri.ac.in/civil-engineering/ , https://www.bitsindri.ac.in/computer-science-engineering/
+
 ## Band 151-200: CGC College of Engineering, Landran (gaps)
 Official site: https://www.cgc.edu.in/
 
 - No head email for 4 of 4: Computer Science Engineering, Information Technology, Electronics & Communication Engineering, Mechanical Engineering.
 - No HOD names or emails published on the pages read; check contact-us page in a browser.
+
+## Band 201-300: CMR College of Engineering & Technology (gaps)
+Official site: https://cmrcet.ac.in/
+
+- No head email for 10 of 10: Civil Engineering, Electronics & Communication Engineering (ECE), EEE, CSE, CSE AIML, CSE Cybersecurity, CSE Data Science, Mechanical Engineering, Humanities & Sciences, MBA.
+- No HOD emails published; names only. Heads of CSE AIML, CSE Cybersecurity, CSE Data Science and MBA pages were not opened (fetch budget).
+- Pages used: https://cmrcet.ac.in/department/civil-engineering , https://cmrcet.ac.in/department/cse , https://cmrcet.ac.in/department/eee
 
 ## Band 151-200: CMR Institute of Technology (gaps)
 Official site: https://www.cmrit.ac.in/
@@ -838,6 +963,12 @@ Official site: https://www.cmrit.ac.in/
 - No HOD emails published; names only. 9 department pages not read (fetch budget).
 - Information Science & Engineering: Same page also lists Dr. Jagadishwari V as Professor & HOD; unclear which is current.
 - Pages used: https://www.cmrit.ac.in/departments/department-of-computer-science-engineering/ , https://www.cmrit.ac.in/departments/department-of-electronics-communications-engineering/ , https://www.cmrit.ac.in/departments/department-of-information-science-engineering/
+
+## Band 201-300: CMR Technical Campus (missing)
+Official site: https://cmrtc.ac.in/
+
+- Nothing could be read: fetch_refused.
+- Site firewall blocks automated browsing; a person must read departments and heads from cmrtc.ac.in.
 
 ## Band 151-200: CVR College of Engineering (gaps)
 Official site: https://cvr.ac.in/home4/
@@ -850,6 +981,13 @@ Official site: https://cvr.ac.in/home4/
 - H&S: Named as 'Professor of Physics & HOD'; an email on the page is hidden by Cloudflare and not attributed to anyone.
 - Mechanical: Name is from the Mechanical department site's Contact page; HOD email on the page is hidden by Cloudflare email protection, so it could not be read.
 - Pages used: https://cvr.ac.in/home4/index.php/civil , https://cvr.ac.in/home4/index.php/cse-sp-1711394427 , https://cvr.ac.in/home4/index.php/ece-sp-34916965
+
+## Band 201-300: Centurion University (gaps)
+Official site: https://www.cutm.ac.in
+
+- No head email for 6 of 6: Computer Science Engineering, Electronics & Communication Engineering, Mechanical Engineering, Civil Engineering, Electrical & Electronics Engineering, Mining Engineering.
+- No HODs published on the engineering school page; check the faculty directories faculty.cutm.ac.in (fetch refused) and fdp.cutm.ac.in in a browser.
+- Computer Science Engineering; Electronics & Communication Engineering; Mechanical Engineering; Civil Engineering; Electrical & Electronics Engineering; Mining Engineering: Listed as a programme of the School of Engineering & Technology, not a department page.
 
 ## Band 151-200: Chaitanya Bharathi Institute of Technology (gaps)
 Official site: https://www.cbit.ac.in/
@@ -864,6 +1002,16 @@ Official site: https://www.cbit.ac.in/
 - Mechanical Engineering: Generic hod_mech@ address; the contact page names no head and the HOD message page was not read.
 - Electrical and Electronics Engineering: Generic hod_eee@ address; the contact page names no head.
 - Pages used: https://www.cbit.ac.in/?p=29303 , https://www.cbit.ac.in/academic_post/chemical-engineering-hod-message/ , https://www.cbit.ac.in/academic_post/civil-engg-dept-contact-us/
+
+## Band 201-300: Chandigarh Engineering College Jhanjeri (gaps)
+Official site: https://cec.cgc.ac.in/
+
+- No head email for 5 of 7: Computer Science & Engineering, Electronics & Communication Engineering, Apex- Emerging Technologies, Applied Science & Humanities, MBA.
+- HOD emails missing for CSE, ECE, Apex, Applied Science and MBA; the department faculty list PDFs may name heads. MBA page not opened.
+- Civil Engineering: The same person is listed as HOD of Mechanical Engineering on the ME page.
+- Mechanical Engineering: The same person is listed as HOD of Civil Engineering on the CE page.
+- Applied Science & Humanities: Named only in an event write-up as 'HOD, Applied Sci.'; the same page also names Dr. Anmol Gautum as HOD Applied Science (CCE), apparently a sister college.
+- Pages used: https://cec.cgc.ac.in/applied-science-department , https://cec.cgc.ac.in/ce-department , https://cec.cgc.ac.in/cse-department
 
 ## Band 101-150: Chandigarh Engineering College-CGC, Landran, Mohali (gaps)
 Official site: https://www.cgc.edu.in
@@ -899,6 +1047,12 @@ Official site: https://www.cit.edu.in
 - Mathematics; Chemistry: Listed as HOD (I/C), in charge.
 - Pages used: https://cit.edu.in/faculty/dr-e-chandira-sekaran , https://cit.edu.in/faculty/dr-k-umamaheswari , https://cit.edu.in/faculty/drakunthavai
 
+## Band 201-300: College of Engineering & Technology, Bhubaneswar (check)
+Official site: https://outr.ac.in/
+
+- School of Basic Sciences and humanities: Email uses the old cet.edu.in domain, unlike the others on outr.ac.in.
+- Pages used: https://outr.ac.in/hods
+
 ## Band 101-150: College of Engineering Trivandrum (gaps)
 Official site: https://www.cet.ac.in
 
@@ -919,6 +1073,25 @@ Official site: https://www.dei.ac.in/
 - Department of Footwear Technology: Email shown malformed as 'dkc.foe.gmail.com' and spam-protected; page looks old.
 - Pages used: https://www.dei.ac.in/engineering/index.php/about-department/16-department
 
+## Band 201-300: Dayananda Sagar College of Engineering (gaps)
+Official site: https://www.dsce.edu.in
+
+- No head email for 17 of 20: Artificial Intelligence & Machine Learning, Aeronautical Engineering, Automobile Engineering, Biotechnology, Computer Science & Business Systems, Cyber Security, Data Science, IoT & Cyber Security incl. Blockchain Technology, Computer Science & Design, Chemical Engineering, Civil Engineering, Electronics & Communication Engineering, Electronics & Instrumentation Engineering, Mechanical Engineering, Medical Electronics, Telecommunication Engineering, Robotics & Artificial Intelligence.
+- Open the remaining DSCE department pages in a browser (Civil, Mechanical, Chemical, AIML, Aero, etc.) to read heads and their hod-<dept>@dayanandasagar.edu addresses; ECE shows none.
+- Computer Science & Engineering: Generic HOD address on the group domain dayanandasagar.edu, not dsce.edu.in; he is also listed as Vice-Principal.
+- Chemical Engineering: Read by text fetch; email hidden by JavaScript spam protection there and the page was not opened in the browser.
+- Civil Engineering; Mechanical Engineering: Email hidden by the site's JavaScript spam protection.
+- Electrical & Electronics Engineering: Head changed from the first pass (Dr. P.Usha); generic HOD address on the group domain dayanandasagar.edu.
+- Electronics & Communication Engineering: No email shown in the HOD block or on the HOD page (https://www.dsce.edu.in/electronics-and-communication/ece-hod).
+- Information Science & Engineering: Generic HOD address on dayanandasagar.edu; also Dean Academics; office addresses isedept-office@ and isstudentsupport@ are listed too.
+- Pages used: https://dsce.edu.in/mechanical-engineering/mech-hod , https://www.dsce.edu.in/academics/ug/chemical-engg , https://www.dsce.edu.in/academics/ug/civil
+
+## Band 201-300: Dhirubhai Ambani Institute of Information and Communication Technology (missing)
+Official site: https://www.daiict.ac.in/
+
+- Nothing could be read: no_department_list_found.
+- Institute has no departments; decide whether programme convenors (UG: Prof. P.M. Jat, PG: Prof. Tapas Kumar Maiti, no emails) should stand in for HODs.
+
 ## Band 151-200: Dr. D. Y. Patil Institute of Technology (gaps)
 Official site: https://engg.dypvp.edu.in/
 
@@ -938,11 +1111,39 @@ Official site: https://drmgrdu.ac.in/
 - No HOD emails published on the Academic Heads page; names only. Department home pages may give emails.
 - Pages used: https://drmgrdu.ac.in/administration/academic-heads/
 
+## Band 201-300: E.G.S. Pillay Engineering College (gaps)
+Official site: https://www.egspec.org/
+
+- No head email for 14 of 14: Mechanical Engineering, Artificial Intelligence and Data Science, Civil Engineering, Electrical and Electronics Engineering, Electronics and Communication Engineering, Computer Science and Engineering, Information Technology, Biomedical Engineering, Computer Science and Business Systems, Cyber Security, Artificial Intelligence and Machine Learning, Master of Computer Applications, Master of Business Administration, Science & Humanities.
+- Open each department's 'HoD's Desk' page and the faculty PDF in a browser; emails are Cloudflare-hidden.
+- Mechanical Engineering: No head named on the page; department contact email Cloudflare-hidden.
+- Electronics and Communication Engineering: Page lists Dr. M. Malathi under 'Department Contact' but not as head; contact email Cloudflare-hidden; the HoD's Desk page was not opened.
+- Computer Science and Engineering: Page lists Dr. K. Balasubramanian under 'Department Contact' but does not call him head; contact email Cloudflare-hidden; the HoD's Desk page was not opened.
+
 ## Band 101-150: Easwari Engineering College (gaps)
 Official site: https://srmeaswari.ac.in/
 
 - No head email for 17 of 17: Automobile Engineering, Bio-medical Engineering, Civil Engineering, Computer Science and Engineering, Computer Science and Engineering (Artificial Intelligence and Machine Learning), Computer Science and Engineering (Cyber Security), Computer Science and Design, Electrical and Electronics Engineering, Electronics and Communication Engineering, Mechanical Engineering, Robotics and Automation, Artificial Intelligence and Data Science, Bio Technology, Computer Science and Business System, Information Technology, Master of Business Administration, Master of Computer Application.
 - Site refuses WebFetch; open department pages and the 2026-27 faculty list PDF in a normal browser for HOD names/emails.
+
+## Band 201-300: G H Raisoni College of Engineering, Nagpur (gaps)
+Official site: http://www.ghrce.raisoni.net/
+
+- No head email for 10 of 10: B.Tech in First Year Engineering, Artificial Intelligence, B.Tech in Computer Science & Engg., Information Technology, Civil Engineering, Electronics & Telecommunication, Electronics Engineering, Electrical Engineerings, Mechanical Engineering, Data Science, IoT & Cyber Security (DIC).
+- Open each /program/<slug> page on ghrce.raisoni.net to find the HOD name and email.
+- B.Tech in First Year Engineering; Artificial Intelligence; B.Tech in Computer Science & Engg.; Information Technology; Civil Engineering; Electronics & Telecommunication; Electronics Engineering; Electrical Engineerings; Mechanical Engineering; Data Science, IoT & Cyber Security (DIC): Listed as a UG programme on the home page; heads not read.
+
+## Band 201-300: G. Narayanamma Institute of Technology and Science (gaps)
+Official site: https://gnits.ac.in/
+
+- No head email for 9 of 9: Information Technology, Computer Science & Engineering, Electronics and Communication Engineering, Electrical and Electronics Engineering, Electronics and Telematics Engineering, Computer Science (AI & ML) / CSD, Computer Science & Engineering (Data Science), Mechanical, Basic Science.
+- HOD profile pages publish no email; other HOD profiles and CSM/CSD, CSE(DS), Mechanical, Basic Science heads still unchecked.
+- Information Technology; Electronics and Communication Engineering; Electrical and Electronics Engineering: HOD email is hidden by Cloudflare email protection on the page, so it could not be read.
+- Computer Science & Engineering: Profile says Professor - Dean R&D and Head of the Department (Additional Charge), CSE; no email on the profile page.
+- Electronics and Telematics Engineering: Page calls him 'Professor and Head-ETM'; HOD email is hidden by Cloudflare email protection on the page, so it could not be read.
+- Computer Science (AI & ML) / CSD: HOD profile page exists (computer-science-ai-ml/hod-profile/) but was not fetched within budget.
+- Computer Science & Engineering (Data Science); Mechanical; Basic Science: HOD profile page exists but was not fetched within budget.
+- Pages used: https://gnits.ac.in/academics/bachelors/b-tech-in-computer-science-engineering/hod-profile/ , https://gnits.ac.in/academics/bachelors/b-tech-in-electrical-and-electronics-engineering/eee-hod-profile/ , https://gnits.ac.in/academics/bachelors/b-tech-in-electronics-and-communication-engineering/hod-profile/
 
 ## Band 151-200: G.L.Bajaj Institute of Technology and Management (gaps)
 Official site: https://www.glbitm.org
@@ -964,11 +1165,51 @@ Official site: https://www.gla.ac.in
 - Department of Electrical Engineering: Named head of EE on the /academics/ EE page and also head of ECE on the ECE page; the /department/ EE page was not read.
 - Pages used: https://gla.ac.in/academics/department-of-electrical-engineering , https://www.gla.ac.in/department/department-of-civil-engineering , https://www.gla.ac.in/department/department-of-computer-engineering-applications
 
+## Band 201-300: GMR Institute of Technology (gaps)
+Official site: https://gmrit.edu.in/
+
+- No head email for 1 of 1: Information Technology.
+- Site's /du/ contact, faculty directory and school pages refused fetches; need a browser to find HOD names and emails.
+- Information Technology: Department page names no HOD.
+
+## Band 201-300: Galgotias College of Engineering & Technology (gaps)
+Official site: https://galgotiacollege.edu/
+
+- No head email for 9 of 9: Computer Science & Engineering, Electrical Engineering, Mechanical Engineering, Information Technology, Civil Engineering, Electrical and Electronics Engineering, Applied Science and Humanities, Computer Applications (MCA), Business Administration.
+- No HOD emails published; names only. EEE, ASH, MCA, MBA and other HOD pages not read.
+- Electrical and Electronics Engineering; Applied Science and Humanities; Computer Applications (MCA); Business Administration: HOD message page exists but was not fetched within budget.
+- Pages used: https://galgotiacollege.edu/civil-engineering/message-from-hod , https://galgotiacollege.edu/computer-science-and-engineering/message-from-hod , https://galgotiacollege.edu/electrical-engineering/message-from-hod
+
 ## Band 101-150: Galgotias University (gaps)
 Official site: https://www.galgotiasuniversity.edu.in
 
 - No head email for 7 of 7: Department of Civil Engineering, Department of Electrical, Electronics and Communication Engineering, Department of Mechanical Engineering, Department of Computer Science and Engineering (CSE), Department of Artificial Intelligence and Machine Learning (AIML), Department of Artificial Intelligence and Data Science (AIDS), Department of Cyber Security (CyS).
 - No HOD names or emails published on department pages; fill by hand.
+
+## Band 201-300: Gandhi Engieering College (GEC) (gaps)
+Official site: https://www.gec.edu.in/
+
+- No head email for 7 of 7: School of Computer Science & Engineering, School of Electronics & Communication Engineering, School of Electrical Sciences, School of Civil Engineering, School of Mechanical Engineering, School of Management Studies, School of Pharmacy.
+- No HOD names or emails readable; faculty list is a scanned PDF (needs OCR or manual reading); site emails are Cloudflare-hidden. Only the CSE school page was checked.
+- School of Computer Science & Engineering: School page names no head.
+
+## Band 201-300: Gandhi Institute for Technological Advancement (GITA), Bhubaneswar (gaps)
+Official site: https://gita.edu.in/
+
+- No head email for 11 of 11: Computer Science & Engineering, Civil Engineering, Mechanical Engineering, Electrical Engineering, Electronics & Communication Engineering, Electrical and Electronics Engineering, CSE (Cyber Security), CSE (AIML), CSE (Data Science), Master of Computer Application, Master of Business Administration.
+- No HOD emails published; names only. CSE specialisation, MCA, MBA and Basic Science pages not read.
+- Electrical and Electronics Engineering: Listed as 'Associate Professor and Head'.
+- CSE (Cyber Security); CSE (AIML); CSE (Data Science); Master of Computer Application; Master of Business Administration: Not fetched within budget.
+- Pages used: https://gita.edu.in/ce.php , https://gita.edu.in/cse.php , https://gita.edu.in/ece.php
+
+## Band 201-300: Gandhi Institute of Engineering and Technology University (GIET University) (gaps)
+Official site: https://www.giet.edu
+
+- No head email for 8 of 8: Mechanical Engineering, Civil Engineering, Computer Science & Engineering, Electronics & Communication Engineering, Biotechnology, Master of Computer Application, Basic Science & Humanities, Master of Science.
+- No HOD emails seen; CSE, ECE, Biotechnology and MCA HOD pages need a browser (JavaScript-only); other departments not read.
+- Computer Science & Engineering; Electronics & Communication Engineering; Biotechnology; Master of Computer Application: HOD page loaded empty (JavaScript).
+- Basic Science & Humanities; Master of Science: Not fetched within budget.
+- Pages used: https://www.giet.edu/departments/civil-engineering/about-us/hod/ , https://www.giet.edu/departments/mechanical-engineering/about-us/hod/
 
 ## Band 101-150: Gandhi Institute of Technology And Management (GITAM) (gaps)
 Official site: https://www.gitam.edu
@@ -977,6 +1218,12 @@ Official site: https://www.gitam.edu
 - HOD names only, no emails published; CSE school departments have no named heads.
 - Mechanical Engineering: Read from the older gitam-school-technology-visakhapatnam URL, not the current school page.
 - Pages used: https://www.gitam.edu/gitam-school-technology-visakhapatnam/departments/mechanical-engineering , https://www.gitam.edu/visakhapatnam/biotechnology , https://www.gitam.edu/visakhapatnam/civil-engineering
+
+## Band 201-300: Godavari Institute of Engineering & Technology (missing)
+Official site: https://giet.ac.in/
+
+- Nothing could be read: fetch_refused.
+- Site refused most fetches; the academic council and department pages need a browser. ggu.edu.in (Godavari Global University) pages appeared in search but were not used as a source.
 
 ## Band 151-200: Goka Raju Ranga Raju Institute of Engineering & Technology (gaps)
 Official site: https://www.griet.ac.in
@@ -1018,6 +1265,28 @@ Official site: https://ipu.ac.in
 - University School of Design & Innovation, (USDI): Dean name only; same person heads USARD.
 - Pages used: https://ipu.ac.in/schools.php , https://ipu.ac.in/usct/usctfacultymain.php , https://ipu.ac.in/usict/usictsfacultymain.php
 
+## Band 201-300: Guru Jambheshwar University of Science and Technology (gaps)
+Official site: https://www.gjust.ac.in
+
+- No head email for 1 of 15: Environmental Science & Engineering.
+- Personal Gmail/Yahoo addresses are listed for several chairpersons; Environmental Science & Engineering has no chairperson on the list. Other faculties (humanities, law, etc.) were left out by design.
+- Department of Computer Science & Engineering; Department of Artificial Intelligence and Data Science; Department of Food Technology; Department of Mathematics; Department of Zoology: Email is a personal webmail address, not on the university's own domain.
+- Environmental Science & Engineering: Listed under Engineering & Technology but not in the chairperson list.
+- Pages used: https://www.gjust.ac.in/Page/Index_DeanFaculty/Chairperson-Incharges/52
+
+## Band 201-300: Harcourt Butler Technical University (gaps)
+Official site: https://hbtu.ac.in/
+
+- No head email for 11 of 11: Biochemical Engineering, Chemical Engineering, Chemistry, Biotechnology, Pharmaceutical Sciences, Electrical Engineering, Plastic Technology, Mechanical Engineering, Physics, Computer Science & Engineering, Civil Engineering.
+- Not revisited in retry 6 (time); department pages still need opening in a browser for Cloudflare-hidden emails and CSE/Civil heads.
+- Biochemical Engineering: Department page names Dr. Lalit Kumar Singh as head (as 'Professor & Head' and 'Associate Professor & Head'), but a Feb 2026 office circular on hbtu.ac.in/address/ names Prof. Ajay Kumar Singh for Biochemical Engineering; email Cloudflare-hidden.
+- Chemical Engineering; Chemistry: HOD email is hidden by Cloudflare email protection on the page, so it could not be read.
+- Biotechnology; Pharmaceutical Sciences; Electrical Engineering; Plastic Technology: Name comes from a dated office circular title on the site's address page (Feb 2026 or earlier), not a department page; email not given.
+- Mechanical Engineering: Name comes from a dated office circular title on the site's address page (Feb 2026 or earlier), not a department page; email not given. Circular dated Sept 2025.
+- Physics: Name comes from a dated office circular title on the site's address page (Feb 2026 or earlier), not a department page; email not given. Circular dated Apr 2025.
+- Computer Science & Engineering; Civil Engineering: Not found within budget.
+- Pages used: https://hbtu.ac.in/?p=1780 , https://hbtu.ac.in/?p=3974 , https://hbtu.ac.in/?p=4729
+
 ## Band 101-150: Hindustan Institute of Technology and Science (gaps)
 Official site: https://hindustanuniv.ac.in
 
@@ -1027,6 +1296,22 @@ Official site: https://hindustanuniv.ac.in
 - Electronics and Communication Engineering (ECE); Electrical and Electronics Engineering (EEE); Mechanical Engineering; Aerospace Engineering; Automobile Engineering; Mechatronics; Biotechnology; Computer Applications (SBAS); Computer Science (SBAS); Food Technology (SBAS); Mathematics (SBAS); Pharmacy: Name from designation on faculty page; no email published.
 - Civil Engineering: Listed as HOD (i/c); no email published.
 - Pages used: https://hindustanuniv.ac.in/academics/our-faculty
+
+## Band 201-300: Hindusthan College of Engineering and Technology (check)
+Official site: https://hicet.ac.in/
+
+- Academic Council list is undated; check that the Civil and CSE emails are right, since their links point to hodit@hicet.ac.in.
+- Department of Civil Engineering: Text shows civilhod@hicet.ac.in but the mailto link behind it points to hodit@hicet.ac.in.
+- Department of Computer Science and Engineering: Text shows csehod@hicet.ac.in but the mailto link behind it points to hodit@hicet.ac.in.
+- Department of Electrical and Electronics Engineering; Department of Electronics and Communication Engineering; Department of Information Technology; Department of Mechanical Engineering; Department of Mechatronics Engineering; Department of Agriculture Engineering; Department of Biomedical Engineering; Department of Chemical Engineering; Department of Artificial Intelligence & Machine Learning; Department of Science and Humanities; Department of Management Sciences; Department of Computer Applications: Generic HOD address.
+- Department of Electronics and Instrumentation Engg.: Source is the AICTE 2023-24 disclosure, not the current Academic Council page.
+- Pages used: https://hicet.ac.in/academic-council.html , https://hicet.ac.in/files/AICTE%202023-24.pdf
+
+## Band 201-300: IES College of Technology, Bhopal (gaps)
+Official site: https://www.iesbpl.ac.in/
+
+- No head email for 6 of 6: Mechenical Engineering, Civil Engineering, Computer Science & Engineering, Electrical & Electronics Engg., Electronics & Communication Engg., Fire Technology and Safety.
+- No HOD names or emails published on the group site; heads need to be found by hand.
 
 ## Band 101-150: Indian Institute of Information Technology Allahabad (check)
 Official site: https://www.iiita.ac.in
@@ -1047,6 +1332,24 @@ Official site: https://www.iiitdmj.ac.in
 - ME Discipline; ECE Discipline; Design Discipline; CSE Discipline; NS Discipline; Liberal Arts (With merging of Humanities); SM Discipline: Senate page shows no date for this composition.
 - Pages used: https://www.iiitdmj.ac.in/administration/senate.php
 
+## Band 201-300: Indian Institute of Information Technology, Guwahati (gaps)
+Official site: https://www.iiitg.ac.in
+
+- No head email for 1 of 4: Science & Mathematics.
+- Confirm the current CSE head (Rohit Tripathi vs Moumita Roy) and find an email for the Science & Mathematics head.
+- Computer Science and Engineering: The contact page names Dr. Rohit Tripathi as CSE head, but the CSE department page names Dr. Moumita Roy as HoD; the address is generic.
+- Electronics & Communication Engineering: HoD named on the ECE department page; the email is from his personal profile page, which does not say Head.
+- Pages used: https://www.iiitg.ac.in/contact , https://www.iiitg.ac.in/department/humanities-social-sciences , https://www.iiitg.ac.in/department/science-mathematics
+
+## Band 201-300: Indian Institute of Petroleum and Energy (gaps)
+Official site: https://iipe.ac.in
+
+- No head email for 2 of 4: Department of Humanities and Sciences, Department of Mechanical Engineering.
+- No HOD names published; find heads for all four departments and emails for Mechanical and Humanities and Sciences.
+- Department of Chemical Engineering: Generic address under 'Email Us'; the page does not name the head.
+- Department of Petroleum Engineering and Earth Sciences: Generic address shown under the department address without a label; the head is not named.
+- Pages used: https://iipe.ac.in/Chemicalengg , https://petro.iipe.ac.in/
+
 ## Band 101-150: Indian Institute of Technology Goa (gaps)
 Official site: https://iitgoa.ac.in
 
@@ -1057,6 +1360,14 @@ Official site: https://iitgoa.ac.in
 - CME: Page titles this person Program Chair, not Head; email is a generic program-chair address. Department full name not stated on the page read.
 - Interdisciplinary: Page not read (fetch budget).
 - Pages used: https://iitgoa.ac.in/chairs-head-chemistry/ , https://iitgoa.ac.in/chairs-head-cme/ , https://iitgoa.ac.in/chairs-head-computer/
+
+## Band 201-300: Indira Gandhi Delhi Technical University for Women (gaps)
+Official site: https://igdtuw.ac.in
+
+- No head email for 8 of 8: Computer Science and Engineering, Electronics and Communication Engineering, Information Technology, Mechanical and Automation Engineering, Applied Sciences & Humanities, Architecture and Planning, Management, Artificial Intelligence and Data Science.
+- HoD names only; no HoD emails found on the official site.
+- Information Technology: The IT department's own HoD page writes the name as Prof. Amar K Mohapatra.
+- Pages used: https://igdtuw.ac.in/departments.php
 
 ## Band 151-200: Institute of Aeronautical Engineering (check)
 Official site: https://www.iare.ac.in
@@ -1086,6 +1397,12 @@ Official site: https://iul.ac.in
 - Mechanical Engineering: Page also lists a personal address, bharti.pk@iul.ac.in.
 - Pages used: https://iul.ac.in/BE/Overview.aspx , https://iul.ac.in/CA/Overview.aspx , https://iul.ac.in/CE/Overview.aspx
 
+## Band 201-300: International Institute of Information Technology (missing)
+Official site: https://www.iiitnr.ac.in
+
+- Nothing could be read: fetch_refused.
+- Site refused every fetch (robots.txt unreachable); needs a browser to read department and HoD pages.
+
 ## Band 151-200: Islamic University of Science & Technology, Pulwama (gaps)
 Official site: https://www.iust.ac.in
 
@@ -1106,6 +1423,15 @@ Official site: https://jcboseust.ac.in
 - Communication & Media Technology; Life Sciences: Contact page links this chairperson to an off-site IRINS profile, which was not used.
 - Pages used: https://www.jcboseust.ac.in/teacher_profile?id=121 , https://www.jcboseust.ac.in/teacher_profile?id=139 , https://www.jcboseust.ac.in/teacher_profile?id=162
 
+## Band 201-300: JIS College of Engineering (gaps)
+Official site: https://www.jiscollege.ac.in/
+
+- No head email for 4 of 8: Computer Science and Engineering, Electronics and Communication Engineering, Civil Engineering, CSE(AIML) & CST.
+- CSE, ECE, Civil and AIML pages need a browser (redirect loop); IT head name missing.
+- Electrical Engineering; Mechanical Engineering; Biomedical Engineering: Email is on jisgroup.org, the JIS Group domain, not the college's jiscollege.ac.in.
+- Information Technology: Email is on jisgroup.org, the JIS Group domain, not the college's jiscollege.ac.in. The head is not named; the address is under 'Quick Contact'.
+- Pages used: https://jiscollege.ac.in/it/inner-page-Vission-Mission.html , https://www.jiscollege.ac.in/bme/hod-msg.php , https://www.jiscollege.ac.in/ee/hod.php
+
 ## Band 151-200: JSPM's Rajarshi Shahu College of Engineering (gaps)
 Official site: https://www.jspmrscoe.edu.in
 
@@ -1114,6 +1440,22 @@ Official site: https://www.jspmrscoe.edu.in
 - Computer Engineering: The displayed email is hod_comp@jspmrscoe.edu.in but the page's mailto link points to svkedar_comp@jspmrscoe.edu.in.
 - Electronics & Telecommunication Engineering: The published email is a gmail.com address, not on the college's own domain.
 - Pages used: https://www.jspmrscoe.edu.in/ComputerEngineering/contact-us , https://www.jspmrscoe.edu.in/automation-and-robotics/contact-us , https://www.jspmrscoe.edu.in/civil-engineering/contact-us
+
+## Band 201-300: JSS Science and Technology University (gaps)
+Official site: https://jssstuniv.in/
+
+- No head email for 4 of 5: Computer Science and Engineering, Electronics and Communication Engineering, Electronics and Instrumentation Engineering, Mathematics.
+- Main site is JavaScript-only and needs a browser; heads named mainly in a 2022 document, with no emails except one for Computer Applications.
+- Computer Applications: Email is from a 2023 BoS list on the older sjce.ac.in domain; the 2025 list names the same head without an email.
+- Computer Science and Engineering; Electronics and Communication Engineering; Electronics and Instrumentation Engineering; Mathematics: Head named in a 2022 document only.
+- Pages used: https://oldsite.jssstuniv.in/wp-content/uploads/2022/11/Bos-final-2022-cs_final.pdf , https://oldsite.jssstuniv.in/wp-content/uploads/2023/09/BoS-Members-List.pdf
+
+## Band 201-300: Jamia Hamdard (check)
+Official site: https://www.jamiahamdard.ac.in
+
+- Only CSE found under SEST; check whether other engineering departments exist and confirm the CSE head's email.
+- Dept. of Computer Science & Engineering: Named Head in the List of Deans and Heads; the email is from her older CV (lists her as Associate Professor). She is also Dean SEST, whose page gives deansest@jamiahamdard.ac.in.
+- Pages used: http://www.jamiahamdard.ac.in/pdf/sest/cv/4.pdf
 
 ## Band 151-200: Jawaharlal Nehru Technological University Anantapur (missing)
 Official site: https://www.jntua.ac.in
@@ -1150,6 +1492,45 @@ Official site: https://www.jiit.ac.in
 - Mechanical Engineering and Design: Filtered list for this department showed only the ECE heads (Arti Noor, Jitendra Mohan), so the filter may not have applied; head not confirmed.
 - Computer Applications: Not read.
 - Pages used: https://www.jiit.ac.in/heads-and-faculties , https://www.jiit.ac.in/prospective-student/faculty?department=computer-science-and-it , https://www.jiit.ac.in/prospective-student/faculty?department=electronics-and-communication
+
+## Band 201-300: Jaypee University of Information Technology (gaps)
+Official site: https://www.juit.ac.in
+
+- No head email for 3 of 6: Biotechnology & Bioinformatics, Mathematics, Physics and Materials Science.
+- Find heads and emails for Biotechnology & Bioinformatics, Mathematics and Physics (fetch limit reached).
+- Electronics & Communication Engineering: Email is on juitsolan.in, not the university's juit.ac.in.
+- Computer Science & Engineering and Information Technology (CSE&IT): Two heads listed: Vivek Kumar Sehgal (Emerging Technologies Group) and Prof. Dr. Pradeep Kumar Gupta (Core Computing Group, pradeepkumar.gupta@juitsolan.in).
+- Civil Engineering: Faculty page also lists a gmail address, ashish.fce@gmail.com.
+- Pages used: https://www.juit.ac.in/civil-engineering/civil-engineering-faculty , https://www.juit.ac.in/computer-science-engineering-information-technology/contact-cse-it , https://www.juit.ac.in/contact-ece-department
+
+## Band 201-300: Jss Academy Of Technical Education, Noida (check)
+Official site: https://jssaten.ac.in/
+
+- Computer Science & Engineering: She is listed as In-Charge HOD.
+- Civil Engineering: Page gives the designation as both 'Associate Professor & Head' and 'Assistant Professor & HOD'.
+- Master of Computer Application (MCA): Listed as 'Assistant Professor & In-charge HOD'.
+- Mathematics Department: Faculty table also lists a personal address, Parashar_b@jssaten.ac.in.
+- English Department: Faculty table also lists a personal address, deepatyagi@jssaten.ac.in.
+- Pages used: https://jssaten.ac.in/civil_engg , https://jssaten.ac.in/cs_engg , https://jssaten.ac.in/ec_engg
+
+## Band 201-300: K. Ramakrishnan College of Engineering (gaps)
+Official site: https://krce.ac.in
+
+- No head email for 8 of 10: Computer Science and Engineering, Electrical and Electronics Engineering, Artificial Intelligence and Data Science, Mechanical Engineering, Master of Business Administration, Computer Science and Engineering (Artificial Intelligence and Machine learning), Computer Science and Business Systems, Science & Humanities.
+- HOD emails missing for most departments; names come mostly from the 2025-26 mandatory disclosure.
+- Computer Science and Engineering: Department page names no head; name taken from the AICTE mandatory disclosure (AY 2025-26).
+- Electrical and Electronics Engineering: Mandatory disclosure also lists Mr. G. Gabriel Santhosh Kumar as Addl. HOD/EEE.
+- Mechanical Engineering: Department page names no head; name from the mandatory disclosure.
+- Computer Science and Engineering (Artificial Intelligence and Machine learning): Listed as HOD/AI&DS& AIML, shared with AI&DS.
+- Information Technology: Address is a generic department address shown in the head's faculty-table row, not clearly personal.
+- Science & Humanities: Mandatory disclosure names subject heads only (English, Maths, Chemistry, Physics), no single department head.
+- Pages used: https://krce.ac.in/electrical-and-electronics-engineering.html , https://krce.ac.in/electronics-and-communication-engineering.html , https://krce.ac.in/information-technology.html
+
+## Band 201-300: K. Ramakrishnan College of Technology (gaps)
+Official site: https://krct.ac.in
+
+- No head email for 9 of 9: Civil Engineering, Electronics & Communication Engineering, Electrical & Electronics Engineering, Mechanical Engineering, Science & Humanities, Computer Science & Engineering, Artificial Intelligence & Data Science, CSE (Artificial Intelligence & Machine Learning), Information Technology.
+- No HOD names or emails found; Faculty List and Mandatory Disclosure links look JavaScript-only and need a browser.
 
 ## Band 151-200: KIET Group of Institutions (gaps)
 Official site: https://www.kiet.edu
@@ -1190,6 +1571,37 @@ Official site: https://kpriet.ac.in
 - Mechanical Engineering: Designation PROFESSOR & HoD INCHARGE; no email on the page.
 - Pages used: https://kpriet.ac.in/faculty-details/CS147/dr-miruna-joe-amali-s , https://kpriet.ac.in/index.php/aiml , https://kpriet.ac.in/index.php/artificial-intelligence-and-data-science
 
+## Band 201-300: Kakatiya Institute of Technology & Science (check)
+Official site: https://www.kitsw.ac.in
+
+- Heads page is undated; two heads (EC&I, CSE AIML) differ from the 2025-26 mandatory disclosure, confirm which is current.
+- Electronics Communication and Instrumentation Engineering: The 2025-26 mandatory disclosure names Prof. K. Sivani as HoD of EIE; the heads page (undated) names Dr. M.Raghuram.
+- Computer Science & Engineering(Artificial Intelligence & Machine Learning): The 2025-26 mandatory disclosure names Prof. S. Narasimha Reddy as HoD of CSE (AIML); the heads page names Dr. Jothi Prabha Appadurai.
+- Pages used: https://www.kitsw.ac.in/contact_us/Head_of_the_dept.html
+
+## Band 201-300: Kalaignar Karunanidhi Institute of Technology (gaps)
+Official site: https://kitcbe.com
+
+- No head email for 5 of 16: Agricultural Engineering, Artificial Intelligence & Data Science, CSE (Artificial Intelligence & Machine Learning), CSE (Cyber Security), Electronics Engineering (VLSI Design and Technology).
+- Most HOD emails are personal webmail from the mandatory disclosure; ECE head conflicts within the PDF; no heads for AI&DS, AIML, Cyber Security, VLSI.
+- Aeronautical Engineering: Gmail address, not on the college domain (looks like a department mailbox).
+- Agricultural Engineering: Named PROF. & HoD in the faculty list; only email tied to him is the exam-controller address.
+- Biomedical Engineering: Personal webmail address, not on the college domain. Also, the PDF splits it across a line ('jayasheelamoses @gmail.com').
+- Biotechnology; Computer Science & Engineering; MCA; Science And Humanities: Personal webmail address, not on the college domain.
+- Computer Science & Business Systems: Address is the placement cell mailbox, not clearly the head's own.
+- Electronics & Communication Engineering: Personal webmail address, not on the college domain. The same PDF elsewhere names Dr. M. Jayasheela and Dr. R. Gowri Shankar for ECE.
+- Electrical & Electronics Engineering: Personal webmail address, not on the college domain. rmyl@gmail.com also appears elsewhere in the PDF.
+- Mechanical Engineering: Personal webmail address, not on the college domain. The PDF splits it as 'maniraj_j@rediffmail .com'.
+- MBA: Personal webmail address, not on the college domain. The PDF splits it as 'bharathikitmba@ gmail.com'.
+- Pages used: https://www.kitcbe.com/assets/img/mandatory-disclosure.pdf
+
+## Band 201-300: Karpagam College of Engineering (gaps)
+Official site: https://kce.ac.in
+
+- No head email for 12 of 12: Department of Civil Engineering, Department of Computer Science and Engineering, Department of Computer Science and Engineering (Cyber Security), Department of Electronics and Communication Engineering, Department of Electrical and Electronics Engineering, Department of Electronics Engineering (VLSI Design and Technology), Department of Mechanical Engineering, Department of Artificial Intelligence and Data Science, Department of Information Technology, Department of MBA, Department of MCA, Department of Science and Humanities.
+- No HOD emails published; heads named only for ECE and VLSI. Faculty page is images only.
+- Pages used: https://kce.ac.in/department-of-electronics-and-communication-engineering , https://kce.ac.in/department-of-electronics-engineering-vlsi-design-and-technology
+
 ## Band 101-150: Karunya University (gaps)
 Official site: https://www.karunya.edu
 
@@ -1228,17 +1640,104 @@ Official site: https://www.kct.ac.in
 - School of Foundational Sciences: Page heads the HoD section "Mr. S. Sivakumar" while the HOD desk says "Dr. S. Sivakumar, Associate Professor & Associate Head"; email decoded from a Cloudflare link.
 - Pages used: https://kct.ac.in/?p=216 , https://kct.ac.in/?p=227 , https://kct.ac.in/?p=230
 
+## Band 201-300: LNM Institute of Information Technology (gaps)
+Official site: https://lnmiit.ac.in
+
+- No head email for 5 of 8: Communication and Computer Engineering (CCE), Mechanical-Mechatronics Engineering (MME), Artificial Intelligence and Data Science, Mathematics, Humanities and Social Sciences.
+- HOD emails missing for CCE, MME, AI&DS, Mathematics, HSS; HSS head conflicts between pages.
+- Electronics & Communication Engineering: hodece@ is the department contact under 'Head of Department' postal address; head's name is from the Academic Council page (her own listed address is kusum@lnmiit.ac.in).
+- Communication and Computer Engineering (CCE): Name only, from the Academic Council list (HoD, CCE); department page not read.
+- Humanities and Social Sciences: Academic Council page names Dr. Rajbala Singh as HoD, HSS, but the HSS department directory lists Dr Surinder Singh Nehra as Assistant Professor & HOD.
+- Pages used: https://lnmiit.ac.in/academic-council/ , https://lnmiit.ac.in/department/ai-ds/people/ , https://lnmiit.ac.in/department/cse/
+
+## Band 201-300: Lakshmi Narain College of Technology (gaps)
+Official site: https://lnct.ac.in
+
+- No head email for 11 of 11: Civil Engineering, Electrical and Electronics Engineering, Mechanical Engineering, Electrical Engineering, Electronics and Communication Engineering, Computer Science Engineering, Information Technology, Department of Humanities, Department of Engineering Physics, Department of Engineering Chemistry, Department of Engineering Mathematics.
+- No HOD names or emails readable; the 'Head of Department' tabs on department pages likely need a browser.
+
+## Band 201-300: M. Kumarasamy College of Engineering (gaps)
+Official site: https://mkce.ac.in
+
+- No head email for 13 of 13: AI and Data Science, AI and Machine Learning, Civil Engineering, Computer Science and Business Systems, Computer Science and Engineering, Electrical and Electronics Engineering, Electronics and Communication Engineering, Electronics Engineering (VLSI), Information Technology, Mechanical Engineering, Freshmen Engineering, MBA, MCA.
+- No HOD emails published; names only. No heads named for AI&ML and VLSI.
+- AI and Data Science: Listed as 'HoD / AI' in the mandatory disclosure.
+- Pages used: https://mkce.ac.in/CSE , https://mkce.ac.in/ECE , https://mkce.ac.in/files/MKCE__MD.pdf
+
+## Band 201-300: MIT Art, Design and Technology University, Pune (gaps)
+Official site: https://mituniversity.ac.in
+
+- No head email for 12 of 12: Mechanical Engineering, Civil Engineering, Electronics and Communications Engineering, Aerospace Engineering, Applied Sciences Department (School of Engineering and Sciences), CSE - Core (MIT School of Computing), CSE - Cloud Computing, CSE - Cyber Security & Forensics, CSE - Artificial Intelligence & Analytics, CSE - First Year & PG, Information Technology, Electronics & Electrical Engineering.
+- No HOD emails published; names only. School of AI and Applied Sciences heads not covered.
+- Pages used: https://mituniversity.ac.in/academics/faculty/faculty-of-engineering/MIT-School-of-Engineering-and-Sciences/aerospace-engineering-department/ , https://mituniversity.ac.in/academics/faculty/faculty-of-engineering/MIT-School-of-Engineering-and-Sciences/civil-engineering-department/ , https://mituniversity.ac.in/academics/faculty/faculty-of-engineering/MIT-School-of-Engineering-and-Sciences/electronics-and-communications-engineering-department/
+
 ## Band 101-150: MIT World Peace University (gaps)
 Official site: https://mitwpu.edu.in
 
 - No head email for 1 of 1: Department of Civil Engineering.
 - Head-of-school pages on *.mitwpu.edu.in subdomains (civil, mechanical, computer, petroleum, ECE) were unreachable and should be checked by hand.
 
+## Band 201-300: MITS DEEMED TO BE UNIVERSITY (gaps)
+Official site: https://mits.ac.in
+
+- No head email for 13 of 14: Civil, EEE, Mechanical, ECE, CSE (Artificial Intelligence), CSE (Data Science), CSE (Cyber Security), CSE (AI and ML), Computer Applications, Mathematics, Physics, Chemistry, English & Foreign Languages.
+- Open the other 13 head profiles (links in notes) in a browser to read their emails; likely <dept>hod@mits.ac.in but not verified.
+- Civil; Mechanical; ECE; CSE (Artificial Intelligence); CSE (Data Science); CSE (Cyber Security); CSE (AI and ML); Computer Applications; Chemistry: Email on profile pages is hidden by Cloudflare email protection, so it could not be read.
+- EEE: DTBU Faculty List 2025-26 names a different head (Dr. A. V. Pavan Kumar). Email on profile pages is hidden by Cloudflare email protection, so it could not be read.
+- CSE: Generic HOD address shown on her profile (Designation: Professor & Head).
+- Mathematics: Head (I/c). Email on profile pages is hidden by Cloudflare email protection, so it could not be read.
+- Physics: Head (I/c); DTBU Faculty List 2025-26 names a different head (Dr. M. Chandra Sekhar). Email on profile pages is hidden by Cloudflare email protection, so it could not be read.
+- English & Foreign Languages: Head (I/c); DTBU Faculty List 2025-26 names a different head (Dr. Aju Aravind). Email on profile pages is hidden by Cloudflare email protection, so it could not be read.
+- Pages used: https://mits.ac.in/departmentheads , https://mits.ac.in/facultyprofile/140
+
+## Band 201-300: MLR Institute of Technology (gaps)
+Official site: https://mlrit.ac.in
+
+- No head email for 9 of 9: Computer Science and Engineering, CSE (AI&ML), CSE - Data Science, Electronics & Communication, Electrical & Electronics, Mechanical Engineering, Aeronautical Engineering, Information Technology, Mathematics.
+- No HOD emails published; names only (CSE page and AICTE disclosure dated 02/01/2026). Heads of EEE, MECH, AERO, CSE-DS not confirmed.
+- Computer Science and Engineering: Department page names two heads, one per wing.
+- CSE (AI&ML): Name from AICTE mandatory disclosure dated 02/01/2026, not from the department page.
+- Electronics & Communication; Information Technology; Mathematics: Name from AICTE mandatory disclosure dated 02/01/2026.
+- Aeronautical Engineering: Named HOD Aeronautical in the Governing Board table but listed under MECH in the faculty table of the same 2026 document.
+- Pages used: https://files.mlrit.ac.in/uploads/AICTE_Mandatory_Disclosure-2025-26_FINAL.pdf , https://mlrit.ac.in/departments/cse
+
+## Band 201-300: Maharaja Sayajirao University of Baroda (check)
+Official site: https://msubaroda.ac.in
+
+- Department of Textile Chemistry: Listed as In-charge Head of Department.
+- Water Resources Engineering and Management Institute (WREMI): Head is titled Director, not HOD.
+- Pages used: https://msubaroda.ac.in/academics/FTE/HeadsoftheDepartments
+
 ## Band 101-150: Maharishi Markandeshwar University, Mullana (missing)
 Official site: https://www.mmumullana.org/
 
 - Nothing could be read: no_department_list_found.
 - HOD data may be in the MMEC mandatory disclosure PDF (https://mmumullana.org/wp-content/uploads/2026/02/Mandatory-disclosure-2025.pdf), which could not be read.
+
+## Band 201-300: Maharshi Dayanand University (gaps)
+Official site: https://mdu.ac.in
+
+- No head email for 7 of 8: Civil Engineering, Computer Science & Engineering, Mechanical Engineering, Electronics & Communication Engineering, Electrical Engineering, Biotechnology Engineering, Applied Sciences.
+- No HOD names or emails on the UIET department pages (head block empty); only the Dean of UIET is published.
+- University Institute of Engineering and Technology (UIET) - Dean's office: This is the Dean of the engineering faculty, not a department head; email uses the older mdurohtak.ac.in domain.
+- Pages used: https://mdu.ac.in/ASPX/Officers.aspx?Dean=17
+
+## Band 201-300: Maharshi Karve Stree Shikshan Samstha's Cummins College of Engineering for Women (check)
+Official site: https://cumminscollege.org
+
+- Contact-us HOD table and department pages disagree on the head for CE, E&TC, IT, I&C and BSH; confirm which is current.
+- Computer Engineering: Contact-us page names Prof. Dr. Sunita Jahirabadkar as HOD Computer Engineering; department page names Dr. Sandhya Arora.
+- Electronics & Telecommunication: Contact-us page names Prof. Dr. Sharada Ohatkar as HOD; department page names Dr. Ashwini M. Deshpande.
+- Information Technology: Contact-us page names Prof. Dr. Anagha Kulkarni as HOD; department page names Dr. Makarand Velankar (HOD-IT).
+- Instrumentation & Control: Page gives two addresses 'hodinstru@cumminscollege.in/vaishali.upadhye@cumminscollege.in'; contact-us page names Prof. Dr. Dipali Ramdasi as HOD.
+- Basic Sciences and Humanities (F.Y. B.Tech): Same department page also lists Dr. Madhuri Purandare as HoD Basic Sciences and Humanities in the Board of Studies table; contact-us page also names Purandare. Musale is titled Head of First Year Engineering.
+- Pages used: https://cumminscollege.org/academics/departments/computer-engineering/ , https://cumminscollege.org/academics/departments/electronics-and-telecommunication/ , https://cumminscollege.org/academics/departments/information-technology/
+
+## Band 201-300: Mahatama Jyotiba Phule Rohikhand University, Bareilly (check)
+Official site: https://mjpru.ac.in
+
+- Applied sciences (Chemistry, Physics, Mathematics) and Pharmacy pages not checked.
+- Pages used: https://mjpru.ac.in/DepartmentArtificial_IntelligenceDataScience.aspx , https://mjpru.ac.in/computer_science_information_technology.aspx , https://mjpru.ac.in/dep_of_chemical_eng.aspx
 
 ## Band 101-150: Mahindra University (gaps)
 Official site: https://www.mahindrauniversity.edu.in
@@ -1248,11 +1747,44 @@ Official site: https://www.mahindrauniversity.edu.in
 - Department of Mechanical and Aerospace Engineering: HOD named on department page; his profile shows no email.
 - Pages used: https://www.mahindrauniversity.edu.in/department-of-mechanical-engineering/ , https://www.mahindrauniversity.edu.in/faculty/dr-aditya-abburi/
 
+## Band 201-300: Malla Reddy Engineering College (gaps)
+Official site: https://mrdu.edu.in
+
+- No head email for 3 of 10: Computer Science (IoT), Cyber Security (CSE-CS), Data Science (CSE-DS).
+- Institution is now Malla Reddy (MR) Deemed to be University; two HOD emails are personal Gmail addresses; heads of IoT, Cyber Security and Data Science not checked.
+- Computer Science & Engineering (CSE); Electrical & Electronics Engineering: Email is a personal Gmail address, not on the institution's domain.
+- Mechanical Engineering; Civil Engineering; Artificial Intelligence & Machine Learning (AIML): Uses the older mrec.ac.in domain.
+- Pages used: https://mrdu.edu.in/academics/departments/aiml?tab=hod , https://mrdu.edu.in/academics/departments/civil?tab=hod , https://mrdu.edu.in/academics/departments/cse?tab=hod
+
+## Band 201-300: Malla Reddy Engineering College for Women (Autonomous) (gaps)
+Official site: https://mallareddyecw.com
+
+- No head email for 10 of 10: Computer Science and Engineering, CSE - Artificial Intelligence & Machine Learning, CSE - Data Science, CSE - Cyber Security, CSE - Internet of Things, Information Technology, Electronics and Communication Engineering, Electrical and Electronics Engineering, Humanities and Sciences (H & S), Master of Business Administration.
+- No HOD emails on the HOD pages checked (names only); HOD pages of the other 8 departments not checked.
+- Pages used: https://mallareddyecw.com/Home/CSEHOD , https://mallareddyecw.com/Home/ECEHOD
+
 ## Band 101-150: Manav Rachna International Institute of Research and Studies (missing)
 Official site: https://manavrachna.edu.in/
 
 - Nothing could be read: fetch_refused.
 - Retry the per-department hods-message pages (CSE, ME, Applied Science, Biotechnology, ECE, Civil) when the redirect loop is fixed.
+
+## Band 201-300: Manav Rachna University (gaps)
+Official site: https://manavrachna.edu.in/mru
+
+- No head email for 3 of 3: Department of Computer Science & Technology, Department of Electronics and Communication, Department of Mechanical Engineering.
+- No HOD emails published; names only (Quick Contacts gives phones).
+- Department of Computer Science & Technology: Same page also lists Dr Chandni Magoo as Associate HOD.
+- Pages used: https://manavrachna.edu.in/mru/school-of-engineering/faculty/teaching-faculty , https://rd.manavrachna.edu.in/mru/school-of-engineering/department-of-mechanical-engineering/about-us/hod-message
+
+## Band 201-300: Marwadi University (gaps)
+Official site: https://www.marwadiuniversity.ac.in
+
+- No head email for 8 of 8: Mechanical Engineering, Electrical Engineering, Computer Engineering, Civil Engineering, Information Technology, Chemical Engineering, Information & Communication Technology, Automobile Engineering.
+- No HOD emails published; only the Mechanical HoD is named. Other heads need manual lookup.
+- Electrical Engineering: Page shows an 'HoD, Department of Electrical Engineering' block but the name did not come through in the text read.
+- Computer Engineering: Program page read via WebFetch showed 'HoD, Department of Computer Engineering' without a name; the URL now returns Page Not Found in the browser.
+- Pages used: https://marwadiuniversity.ac.in/bachelor-of-engineering/mechanical-engineering
 
 ## Band 151-200: Maulana Abul Kalam Azad University of Technology (gaps)
 Official site: https://makautwb.ac.in
@@ -1337,6 +1869,39 @@ Official site: https://nitte.edu.in/nmamit/
 - Humanities: Named as 'Chief warden & Head, Humanities Dept.' in a committee listing, so the email may be given for the warden role.
 - Pages used: https://nitte.edu.in/board-of-studies.php , https://nitte.edu.in/nmamit/department-computer-science.php , https://nitte.edu.in/nmamit/img/Mandatory.pdf
 
+## Band 201-300: Narula Institute of Technology (gaps)
+Official site: https://www.nit.ac.in
+
+- No head email for 12 of 12: Computer Science and Engineering, Electronics and Communications Engineering, Information Technology, Electrical Engineering, Civil Engineering, Mechanical Engineering, Electronics and Computer Science, Basic Science and Humanities, Computer Science and Technology, Computer Science and Business Systems, Computer Science and Engineering (AI & ML), Computer Science and Engineering (Data Science).
+- No HOD emails published; names only. Mechanical and Basic Science & Humanities heads not named on readable pages.
+- Computer Science and Engineering: The old CSE microsite (nit.ac.in/cse/HODs%20Message.html, undated) names Mr. Jayanta Pal as HOD; the current department page names Prof. (Dr.) Papri Ghosh, so I recorded the current page.
+- Electronics and Communications Engineering: The WebFetch result came from a cached copy dated 2026-09-24.
+- Information Technology: The WebFetch result came from a cached copy dated 2026-09-16.
+- Civil Engineering; Electronics and Computer Science; Computer Science and Technology; Computer Science and Business Systems; Computer Science and Engineering (AI & ML); Computer Science and Engineering (Data Science): No HOD email; only info@nit.ac.in.
+- Mechanical Engineering: Department page has an HOD message block with a photo, but shows no name or email (re-checked).
+- Basic Science and Humanities: Page returned only a 'You are being redirected...' stub.
+- Pages used: https://www.nit.ac.in/civil-engineering.php , https://www.nit.ac.in/computer-science-business-systems.php , https://www.nit.ac.in/computer-science-engineering-aiml.php
+
+## Band 201-300: National Engineering College (gaps)
+Official site: https://nec.edu.in/
+
+- No head email for 2 of 8: Information Technology, Artificial Intelligence And Data science.
+- Check Cloudflare-hidden HOD emails in a browser (ECE, Mech, EEE, Civil decoded; IT and AI&DS could not be read); IT page names two different heads.
+- Mechanical Engineering: Email decoded from the Cloudflare email-protection link on the page; confirm in a browser. Name is from the faculty table ("Professor and Head"); the contact block says only "The Head of the Department".
+- Electronics and Communication Engineering; Electrical and Electronics Engineering: Email decoded from the Cloudflare email-protection link on the page; confirm in a browser.
+- Civil Engineering: Email decoded from the Cloudflare email-protection link on the page; confirm in a browser. The page does not name the head.
+- Information Technology: Contact block names Dr.K.G Srinivasagan as head but the faculty table lists Dr.R.Muthukkumar as Professor & Head; HOD email is Cloudflare-hidden and could not be read.
+- Artificial Intelligence And Data science: No HOD email shown on the page.
+- Pages used: https://nec.edu.in/artificial-intelligence-and-data-science-3/ , https://nec.edu.in/department-of-civil/ , https://nec.edu.in/department-of-ece/
+
+## Band 201-300: National Institute of Advanced Manufacturing Technology (gaps)
+Official site: https://niamt.ac.in/
+
+- No head email for 6 of 6: Foundry and Forge Technology, Mechanical & Manufacturing Engineering, Materials and Metallurgical Engineering, Applied Sciences and Humanities, Electronics & Computer Engineering, Environmental Engineering.
+- Most niamt.ac.in pages refused fetch (robots.txt unreachable); open department and People > Head of Department pages in a browser for names and emails.
+- Mechanical & Manufacturing Engineering: Name read from an undated stored copy of the page; no email on the page. Home menu calls it Mechanical Engineering.
+- Pages used: https://niamt.ac.in/UserView/UserView.aspx?TypeID=1225
+
 ## Band 151-200: National Institute of Engineering (gaps)
 Official site: https://www.nie.ac.in
 
@@ -1373,6 +1938,13 @@ Official site: https://nituk.ac.in
 - Civil Engineering: Role-based address listed for 'Head, Department Of Civil Engineering'; no personal name given.
 - Computer Science & Engineering; Mechanical Engineering; Humanities and Social Sciences: Role-based address; no personal name given.
 - Pages used: https://nituk.ac.in/civil-engineering/contact , https://nituk.ac.in/computer-science-engineering/contact , https://nituk.ac.in/humanities-and-social-science/contact
+
+## Band 201-300: National Institute of Technology, Andhra Pradesh (check)
+Official site: https://nitandhra.ac.in
+
+- Science and humanities department heads not covered (central directory failed).
+- Computer Science and Engineering: Page also lists a personal address, nageshbhattu@nitandhra.ac.in; designation given as Assistant Professor and Head of the Department.
+- Pages used: https://nitandhra.ac.in/dept/chem/contact , https://nitandhra.ac.in/dept/civil/contact , https://nitandhra.ac.in/dept/cse/contact
 
 ## Band 101-150: National Institute of Technology, Arunachal Pradesh (gaps)
 Official site: https://www.nitap.ac.in
@@ -1444,6 +2016,17 @@ Official site: https://nerist.ac.in
 - Centre for Management Studies: Email written as 'sch[AT]nerist(dot)ac(dot)in'; page also lists a gmail address.
 - Pages used: https://nerist.ac.in/agricultural-engineering-department/faculty/ , https://nerist.ac.in/centre-for-management-studies/faculty/ , https://nerist.ac.in/chemistry/faculty/
 
+## Band 201-300: P.E.S. College of Engineering (gaps)
+Official site: https://pesce.ac.in/
+
+- No head email for 18 of 18: Automobile Engineering, Civil Engineering, Computer Science & Engineering, Computer Science & Engineering (AI & ML), Computer Science & Engineering (Data Science), Computer Science & Business System, Electronics & Communication engineering, Electronics and communication (VLSI Design And Technology), Electrical & Electronics engineering, Industrial & Production engineering, Information Science & engineering, Mechanical engineering, Robotics and Artificial Intelligence Engineering, Master of Computer Applications, Master of Bussiness Administration, Mathematics, Physics, Chemistry.
+- Not revisited in retry 6 (time); department pages still need opening in a browser for heads and emails.
+- Computer Science & Engineering: Page also calls Dr. H P Mohan Kumar "Professor & Head" in a guides table; email Cloudflare-hidden.
+- Computer Science & Engineering (Data Science): Page also lists Dr. Anitha M L as Professor and Head of Department in a guides table; email Cloudflare-hidden.
+- Electronics & Communication engineering; Mechanical engineering: Email Cloudflare-hidden.
+- Electronics and communication (VLSI Design And Technology): Named as "Associate Professor & HoD(VLSI)" on the ECE page; email Cloudflare-hidden.
+- Pages used: https://pesce.ac.in/dep-electrionics-communication-engg.php , https://pesce.ac.in/dep-mechanical-engg.php , https://pesce.ac.in/department-computer-science.php
+
 ## Band 101-150: PES University (gaps)
 Official site: https://www.pes.edu
 
@@ -1460,6 +2043,68 @@ Official site: https://psgitech.ac.in
 - No HOD emails published; names only.
 - Pages used: http://psgitech.ac.in/deans
 
+## Band 201-300: PSNA College of Engineering and Technology (missing)
+Official site: https://www.psnacet.edu.in/
+
+- Nothing could be read: fetch_refused.
+- Site refused every fetch; open the department Contact Us pages in a browser.
+
+## Band 201-300: Padmashree Dr. D. Y. Patil Vidyapeeth, Mumbai (gaps)
+Official site: https://dypatil.edu/
+
+- No head email for 11 of 11: Computer Engineering, Electronics & Telecommunication Engineering, Information Technology, Computer Science and Engineering (AIML), Artificial Intelligence and Data Science, Computer Science & Business Systems, Electronics & Computer Engineering, Electrical & Instrumentation Engineering, Cyber Security (Digital Forensics), Nano Science and Technology, Engineering Sciences.
+- No HOD emails published; names only for Computer (older rait.ac.in page) and EXTC; telephone directory page refused fetch.
+- Computer Engineering: Name from the older rait.ac.in site (undated); the current dypatil.edu department page names no head.
+- Pages used: https://dypatil.edu/schools/electronics-telecommunication-engineering-teaching-faculty , https://rait.ac.in/rait/departments/computer.php
+
+## Band 201-300: Panimalar Engineering College (gaps)
+Official site: https://www.panimalar.ac.in/
+
+- No head email for 9 of 10: Electronics and Communication Engineering, Electrical and Electronics Engineering, Mechanical Engineering, Information Technology, Artificial Intelligence and Data Science, Artificial Intelligence and Machine Learning, Civil Engineering, Electronics and Instrumentation Engineering, Science and Humanities.
+- HOD emails missing for all but CSE; Civil, EIE and Science & Humanities pages not opened.
+- Artificial Intelligence and Data Science: Only the first 100000 characters of the page were read.
+- Pages used: https://panimalar.ac.in/btech-artificial-intelligence-data-science.php , https://www.panimalar.ac.in/be-computer-science-and-engineering.php , https://www.panimalar.ac.in/be-electrical-and-electronics-engineering.php
+
+## Band 201-300: Pimpri Chinchwad College of Engineering, Pune (gaps)
+Official site: http://www.pccoepune.com
+
+- No head email for 5 of 8: Computer Engineering, Information Technology, CSE (AI & ML), Computer Engineering (Regional Language), First Year Engineering.
+- HOD emails missing for Computer, IT and AI&ML; ENTC page gives the HOD address but no name; other departments not opened.
+- Information Technology: HOD Desk section shows Pccoeitdept@gmail.com, a department Gmail address not labelled as the head's, so not recorded.
+- Mechanical Engineering; Civil Engineering: Domain is pccoepune.org while the site is pccoepune.com.
+- Electronics & Telecommunication Engineering: Generic HOD address; the contact page does not name the head and also lists ajit.patil@pccoepune.org unlabelled.
+- Pages used: https://aiml.pccoepune.com/aiml-hod , https://civil.pccoepune.com/pages/contact/contact_us.php , https://computer.pccoepune.com/computer-hod
+
+## Band 201-300: Prasad V Potluri Siddhartha Institue of Technology (check)
+Official site: https://www.pvpsiddhartha.ac.in/
+
+- Department of Computer Science & Engineering; Department of CIVIL Engineering; Department of Information Technology; Department of Mechanical Engineering; Department of Electrical and Electronics Engineering; Department of Electronics & Communication Engineering; Department of Business Administration; Department of Freshman Engineering: Generic HOD address.
+- Pages used: https://www.pvpsiddhartha.ac.in/contact_us_new.html
+
+## Band 201-300: Presidency University, Bengaluru (gaps)
+Official site: https://presidencyuniversity.in/
+
+- No head email for 10 of 10: Department of Civil Engineering, Department of Electrical and Electronics Engineering, Department of Electronics and Communication Engineering, Department of Mechanical Engineering, Department of Petroleum Engineering, Department of Physics, Department of Chemistry, Department of Mathematics, Department of Languages, Department of Learning & Development.
+- No HOD emails published; names only for Civil, EEE, ECE and Mechanical; other departments not checked.
+- Pages used: https://presidencyuniversity.in/school/school-of-engineering/department/department-of-civil-engineering/about-us , https://presidencyuniversity.in/school/school-of-engineering/department/department-of-electrical-electronics-engineering/about-us , https://presidencyuniversity.in/school/school-of-engineering/department/department-of-electronics-and-communication-engineering/about-us
+
+## Band 201-300: Prince Shri Venkateshwara Padmavathy Engineering College (gaps)
+Official site: https://psvpec.in
+
+- No head email for 5 of 9: Electrical and Electronics Engineering, Civil Engineering, Science And Humanities, MBA, M.E – Applied Electronics.
+- EEE and Civil HOD emails not published; Science & Humanities, MBA and M.E. Applied Electronics pages not checked.
+- Civil Engineering: Same page lists him as Assistant Professor in the faculty section while calling him Head of the Department.
+- Pages used: https://psvpec.in/b-tech-information-technology , https://psvpec.in/civil-engineering , https://psvpec.in/computer-science-and-engineering
+
+## Band 201-300: Puducherry Technological University (gaps)
+Official site: https://ptuniv.edu.in
+
+- No head email for 14 of 14: Civil Engineering, Mechanical Engineering, Electronics and Communication Engineering, Computer Science and Engineering, Electrical and Electronics Engineering, Electronics and Instrumentation Engineering, Chemical Engineering, Information Technology, Mechatronics, Mathematics, Physics, Chemistry, MBA, Humanities and Social Science.
+- Main site needs a browser (JS-only); HOD emails not found; names are from a Nov 2024 document and were summarised, so spellings should be checked.
+- Civil Engineering; Mechanical Engineering; Electronics and Communication Engineering; Computer Science and Engineering; Electrical and Electronics Engineering; Electronics and Instrumentation Engineering; Chemical Engineering; Information Technology; Mathematics; Physics; Chemistry; MBA; Humanities and Social Science: Source dated Nov 2024.
+- Mechatronics: Listed as Professor and Coordinator, not Head; source dated Nov 2024.
+- Pages used: https://cms.ptuniv.edu.in/file_contents/AICTE_PTU_MDC_24_Nov_2024.pdf
+
 ## Band 101-150: Punjab Engineering College (check)
 Official site: https://pec.ac.in
 
@@ -1475,6 +2120,33 @@ Official site: https://pec.ac.in
 - Metallurgical & Materials Engineering: Written as 'headmett*[at]pec.edu.in' (converted); generic head address on pec.edu.in while the site is pec.ac.in.
 - Production & Industrial Engineering: Written as 'headprod*[at]pec.edu.in' (converted); generic head address on pec.edu.in while the site is pec.ac.in.
 - Pages used: https://pec.ac.in/node/5668
+
+## Band 201-300: QIS College of Engineering and Technology (gaps)
+Official site: https://qiscet.edu.in
+
+- No head email for 16 of 19: COMPUTER SCIENCE AND ENGINEERING, COMPUTER SCIENCE AND ENGINEERING(DATA SCIENCE), QUANTUM COMPUTING (QC), COMPUTER SCIENCE AND ENGINEERING AND BUSINESS SYSTEMS, ARTIFICIAL INTELLIGENCE, ARTIFICIAL INTELLIGENCE & DATA SCIENCE, CSE ARTIFICIAL INTELLIGENCE & MACHINE LEARNING, CSE INTERNET OF THINGS & CYBER SECURITY INCLUDING BLOCKCHAIN TECHNOLOGY, COMPUTER SCIENCE & INFORMATION TECHNOLOGY, ELECTRICAL AND ELECTRONICS ENGINEERING, CIVIL ENGINEERING, MECHANICAL ENGINEERING, BASIC SCIENCE AND HUMANITIES, MASTER OF COMPUTER APPLICATIONS, MASTER OF BUSINESS ADMINISTRATION, BACHELOR OF COMPUTER APPLICATION.
+- HODs for 16 departments not found; department menus/HOD links need a browser to follow.
+- ELECTRONICS ENGINEERING (VLSI Design and Technology): The ECE HOD page with info=VLSI shows the ECE head instead, so the two official pages differ.
+- Pages used: https://qiscet.edu.in/qiscet/DEPARTMENTS_ece_hod.php?info=ECE , https://qiscet.edu.in/qiscet/DEPARTMENTS_eevt_hod.php , https://qiscet.edu.in/qiscet/DEPARTMENTS_it_hod.php
+
+## Band 201-300: R. M. K. College of Engineering and Technology (gaps)
+Official site: https://www.rmkcet.ac.in
+
+- No head email for 5 of 7: Computer Science and Engineering, Artificial Intelligence and Data Science, Computer Science and Engineering (Cyber Security), Electronics Engineering (VLSI Design and Technology), Science and Humanities.
+- HOD emails missing for CSE, AI&DS, CSE(CS), VLSI and S&H; heads named in a 2024 document; current department pages show blank HOD fields.
+- Electronics and Communication Engineering: Source dated 2024; the current ECE page leaves the head's name and email blank.
+- Mechanical Engineering: Source dated 2024; the same document shows zero intake for Mechanical.
+- Artificial Intelligence and Data Science; Computer Science and Engineering (Cyber Security); Science and Humanities: Source dated 2024.
+- Electronics Engineering (VLSI Design and Technology): Source dated 2024; also written as Subadra Murugan in the same document.
+- Pages used: https://www.rmkcet.ac.in/cse-hod.php , https://www.rmkcet.ac.in/docs/MANDATORY%20DISCLOSURE%202024.pdf
+
+## Band 201-300: R.M.D Engineering College (check)
+Official site: https://rmd.ac.in
+
+- Department menu not readable; EEE, EIE, Mechanical, AI&DS and other departments' HOD pages not found and need a browser.
+- Department of Computer Science and Engineering: Page also gives a personal Gmail address for the head.
+- Department of Electronics and Communication Engineering; Department of Information Technology: Page also gives a personal Yahoo address for the head.
+- Pages used: https://rmd.ac.in/dept/aiml/hod.html , https://rmd.ac.in/dept/csbs/hod.html , https://rmd.ac.in/dept/cse/hod.html
 
 ## Band 101-150: R.V. College of Engineering (check)
 Official site: https://rvce.edu.in
@@ -1499,12 +2171,30 @@ Official site: https://rvce.edu.in
 - Chemistry: Undated PDF; it also lists the personal address maheshr@rvce.edu.in.
 - Pages used: https://www.rvce.edu.in/sites/default/files/List%20of%20Key%20Executives_HoDs_Dean_Associate%20Deans.pdf
 
+## Band 201-300: REVA University (gaps)
+Official site: https://www.reva.edu.in
+
+- No head email for 6 of 7: School of Electrical and Electronics Engineering, School of Electronics and Communication Engineering, School of Mechanical Engineering, School of Civil Engineering, School of Design Engineering, Department of Agricultural Engineering.
+- Director emails not published for most engineering schools; School of Design Engineering, Agricultural Engineering and School of Computing and IT not checked.
+- School of Computer Science and Engineering: Head is titled Director of the school, not HOD.
+- School of Electrical and Electronics Engineering: Page names no Director; Dr. Raghu C N is listed as Dean.
+- School of Electronics and Communication Engineering: Titled Director.
+- School of Mechanical Engineering: Titled Associate Professor & Director.
+- School of Civil Engineering: Titled Director & Associate Professor.
+- Pages used: https://www.reva.edu.in/school-of-computer-science-and-engineering-overview , https://www.reva.edu.in/school/school-of-civil-engineering , https://www.reva.edu.in/school/school-of-electrical-and-electronics-engineering
+
 ## Band 151-200: RMK Engineering College (gaps)
 Official site: https://www.rmkec.ac.in
 
 - No head email for 13 of 13: Civil Engineering, Computer Science and Engineering, Computer Science and Engineering (Artificial Intelligence), Computer Science and Engineering and Business Systems, Computer Science and Engineering (AR/VR and Media Design), Electrical and Electronics Engineering, Electronics and Communication Engineering, Electronics and Communication Engineering (Advanced Communication Technology), Electronics and Communication Engineering (VLSI Design and Technology), Information Technology, Mechanical Engineering, Science and Humanities, Master of Business Administration (MBA).
 - fetch budget: read the remaining department HOD pages (rmkec.ac.in/2023/<dept>/hod/); none seen so far publish an HOD email.
 - Pages used: https://rmkec.ac.in/2023/dep_civil_eng/hod , https://www.rmkec.ac.in/2023/computerscience_eng/hod/
+
+## Band 201-300: Rabindranath Tagore University, Bhopal (gaps)
+Official site: https://rntu.ac.in
+
+- No head email for 5 of 5: Department of Computer Science & Engineering, Department of Electrical & Electronics Engineering, Department of Electronics and Communication Engineering, Department of Civil Engineering, Department of Mechanical Engineering.
+- No HOD names or emails published on department pages; only the Dean of Engineering is listed.
 
 ## Band 101-150: Rajalakshmi Engineering College (gaps)
 Official site: https://www.rajalakshmi.org
@@ -1513,6 +2203,24 @@ Official site: https://www.rajalakshmi.org
 - Only CSE covered; read each dept-*-faculty.php page for the other departments' heads. No HOD emails seen.
 - Computer Science and Engineering: No email given for the head on the faculty page.
 - Pages used: https://rajalakshmi.org/dept-cse-faculty.php
+
+## Band 201-300: Rajalakshmi Institute of Technology (missing)
+Official site: https://ritchennai.edu.in
+
+- Nothing could be read: page_empty_or_js_only.
+- Site is JavaScript-only; needs a browser to read departments and HODs.
+
+## Band 201-300: Rajeev Gandhi Memorial College of Engineering & Technology (gaps)
+Official site: https://rgmcet.edu.in
+
+- No head email for 14 of 15: Electrical & Electronics Engineering, Mechanical Engineering, Electronics & Communication Engineering, Computer Science & Engineering, Computer Science & Engineering (Data Science), Computer Science & Engineering & Business Systems, Computer Science & Engineering (AI & ML), Computer Science & Engineering (Cyber Security), Master of Computer Applications, Management Studies, Mathematics, Physics, Chemistry, English.
+- HOD emails not clearly published; department 'Contact Us' addresses (hcse@, hece@, heee@, hme@) need a person to confirm they belong to the head; most departments not checked.
+- Civil Engineering: Email is a personal Gmail address, not on the college domain, though listed under 'Contact Us - HOD'.
+- Electrical & Electronics Engineering: Page names no head; 'Contact Us' shows heee@rgmcet.edu.in without an HOD label.
+- Mechanical Engineering: 'Contact Us' shows hme@rgmcet.edu.in without an HOD label; name also spelled Tirupathi on the page.
+- Electronics & Communication Engineering: 'Contact Us' shows hece@rgmcet.edu.in without an HOD label.
+- Computer Science & Engineering: Page names no head; 'Contact Us' shows hcse@rgmcet.edu.in without an HOD label.
+- Pages used: https://rgmcet.edu.in/department-of-ce , https://rgmcet.edu.in/department-of-ece , https://rgmcet.edu.in/department-of-me
 
 ## Band 151-200: Ramdeobaba University (gaps)
 Official site: https://rbunagpur.in
@@ -1523,6 +2231,30 @@ Official site: https://rbunagpur.in
 - Department of Information Technology and Security: Email domain rknec.edu differs from rbunagpur.in, and this older-style page is not linked from the current department menu.
 - Pages used: https://rbunagpur.in/Departments/IT/people.aspx?d=2
 
+## Band 201-300: Rathinam Technical Campus (gaps)
+Official site: https://rathinamtechnicalcampus.com
+
+- No head email for 11 of 11: CSE, S&H, MBA, MCA, Mechanical Engineering, Agricultural Engineering, Information Technology, Artificial Intelligence & Data Science, Electronics & Communication Engineering, Biomedical Engineering, Biotech Engineering.
+- No HOD emails published; names only, partly from a 2023 document; department pages could not be found.
+- Mechanical Engineering; Agricultural Engineering: Source dated 2023.
+- Pages used: https://rathinamtechnicalcampus.com/anti-ragging-cell/ , https://rathinamtechnicalcampus.com/wp-content/uploads/2023/07/BOS-All-Dept.-Boards-N_compressed.pdf
+
+## Band 201-300: SNS College of Technology (gaps)
+Official site: http://snsct.org
+
+- No head email for 11 of 22: aerospace engineering, ARTIFICIAL INTELLIGENCE AND DATA SCIENCE, COMPUTER APPLICATIONS, COMPUTER SCIENCE AND DESIGN, COMPUTER SCIENCE AND TECHNOLOGY, COMPUTER SCIENCE AND ENGINEERING(INTERNET OF THINGS AND CYBER SECURITY INCLUDING BLOCK CHAIN TECHNOLOGY), food technology, MECHANICAL AND MECHATRONICS (ADDITIVE MANUFACTURING), MECHATRONICS ENGINEERING, SCIENCE & HUMANITIES, MBA PROGRAMMES.
+- Fill heads for Aerospace, AI&DS, Computer Applications, CS&Design, CS&Technology, CSE(IoT), Food Technology, Mechatronics, Additive Manufacturing, Science & Humanities and MBA from their faculty-profile pages.
+- aerospace engineering: Faculty profile page (courses_ae_facultyprofile32) has an unsigned HOD message and names no head.
+- Agricultural Engineering: Email is the head's personal address, not a generic HoD address; page title wrongly says computer science and engineering.
+- ARTIFICIAL INTELLIGENCE & MACHINE LEARNING: The AIML head's listed address is hod.it@snsct.org, which looks like the IT department's address.
+- ARTIFICIAL INTELLIGENCE AND DATA SCIENCE: Department page has no Faculty Profile link and names no head.
+- BIO-MEDICAL ENGINEERING: Page title wrongly says computer science and engineering.
+- INFORMATION TECHNOLOGY: Listed as 'Professor & Head (dean cse & IT)'; the address is the dean's, not an HoD address.
+- MECHANICAL ENGINEERING: Page gives the role as 'hod - Academics / MECH', and its title wrongly says computer science and engineering.
+- SCIENCE & HUMANITIES: Faculty page names no overall HoD; it lists Dr. A. VISWANATHAN as Professor & Dean (dean.sh@snsct.org), not as head.
+- Chemistry (Science & Humanities): Listed as 'Professor & Head' in the Chemistry section of the Science & Humanities faculty page.
+- Pages used: https://snsct.org/courses_ae_facultyprofile103/ , https://snsct.org/courses_ae_facultyprofile112 , https://snsct.org/courses_ae_facultyprofile253/
+
 ## Band 101-150: SVKM's Narsee Monjee Institute of Management Studies (check)
 Official site: https://www.nmims.edu
 
@@ -1531,6 +2263,23 @@ Official site: https://www.nmims.edu
 - Data Science: The page shows siba.panda@nmims.edu but the email link behind it goes to a different person's address (sarada.Samantaray@nmims.edu).
 - Master of Computer Application: Listed as a section head, not a head of department.
 - Pages used: https://engineering.nmims.edu/about-mpstme/administration
+
+## Band 201-300: Saveetha Engineering College (gaps)
+Official site: https://saveetha.ac.in/
+
+- No head email for 11 of 17: Agricultural Engineering, Artificial Intelligence & Data Science, Artificial Intelligence & Machine Learning, Bio Medical Engineering, Chemical Engineering, Civil Engineering, Computer Science and Engineering (Cyber Security), Computer Science and Engineering (Internet of Things), Electrical & Electronics Engineering, Medical Electronics, Master of Business Administration.
+- Faculty pages give head names only; fill emails for EEE, AI&DS, AI&ML, Civil, Biomedical, Chemical, and heads for Agricultural, Medical Electronics, CSE (Cyber Security), CSE (IoT) and MBA.
+- Agricultural Engineering; Medical Electronics: Faculty page lists no head.
+- Artificial Intelligence & Data Science: Listed as Professor & Head and Associate Dean; no email on the faculty page.
+- Artificial Intelligence & Machine Learning; Bio Medical Engineering; Civil Engineering: No email on the faculty page.
+- Chemical Engineering: Listed as 'Associate Professor & HOD (I/C)'; no email on the faculty page.
+- Computer Science and Engineering: Named as 'HOD/CSE' in the anti-ragging committee list of the mandatory disclosure, not on a department page; personal address.
+- Electronics & Communication Engineering: Email from the anti-ragging committee list; the ECE faculty page also names Dr. Srigitha S Nath as Professor and Head but shows no email.
+- Electronics & Instrumentation Engineering: The same PDF spells the address differently elsewhere ('merlineinmbamalar@saveetha.ac.in'), so one is a typo.
+- Information Technology: Named as 'HOD/IT' in the anti-ragging squad list, not on a department page.
+- Science and Humanities: Named as 'HOD/S&H' in the anti-ragging squad list; the same PDF also lists 'Dr. K Ruth Isabels' as 'HOD/ Maths' (ruthisabels@saveetha.ac.in).
+- Master of Business Administration: Faculty page lists Dr. G. Ramasundaram as Professor and Dean, not as head.
+- Pages used: https://saveetha.ac.in/artificial-intelligence-data-science/faculty-aids/ , https://saveetha.ac.in/artificial-intelligence-machine-learning/faculty-aiml/ , https://saveetha.ac.in/bio-medical-engineering/faculty-bio-medical-engineering/
 
 ## Band 101-150: Sharda University (gaps)
 Official site: https://www.sharda.ac.in
@@ -1562,6 +2311,13 @@ Official site: https://smvdu.ac.in
 - School of Mathematics: Named as 'I/c Head, SoM' in the Dec 2024 telephone directory only; no email.
 - Pages used: https://smvdu.ac.in/academics/faculty-of-engineering/school-of-civil-engineering/ , https://smvdu.ac.in/academics/faculty-of-engineering/school-of-computer-science-engineering/ , https://smvdu.ac.in/academics/faculty-of-engineering/school-of-electrical-engineering
 
+## Band 201-300: Shri Vile Parle Kelavani Mandal's Dwarkadas J. Sanghvi College of Engineering (gaps)
+Official site: https://www.djsce.ac.in/
+
+- No head email for 9 of 9: Electronics and Telecommunication Engg, Information Technology, Computer Engineering, Mechanical Engineering, Computer Science and Engineering (Data Science), Artificial Intelligence and Machine Learning, Artificial Intelligence (AI) and Data Science, Computer Science and Engineering (IOT and Cyber Security with Block Chain Technology), Basic Science & Humanities.
+- No HOD emails published; heads named for 2 departments only. Department 'Faculty Members' tabs (courses.php pages) should be checked for the other heads.
+- Pages used: https://www.djsce.ac.in/courses.php?course_id=4&sr_no=64#view , https://www.djsce.ac.in/ug-computer-engineering
+
 ## Band 101-150: Siddaganga Institute of Technology (gaps)
 Official site: https://sit.ac.in
 
@@ -1575,6 +2331,29 @@ Official site: https://sit.ac.in
 - Chemistry: A web.sit.ac.in profile (?p=11657) lists Dr. H. S. Lalithamba as 'Professor, HOD' (hsl@sit.ac.in) but does not name the department, so it was not paired.
 - Pages used: https://sit.ac.in/electrical-and-electronics-engineering/ , https://web.sit.ac.in/?p=11406 , https://web.sit.ac.in/?p=12439
 
+## Band 201-300: Sikkim Manipal Institute of Technology (gaps)
+Official site: https://www.smu.edu.in/smit/
+
+- No head email for 1 of 14: Department of Psychology.
+- Confirm current heads of EEE, Mechanical, Chemistry and Mathematics (pages conflict) and find the Psychology head.
+- Department of Computer Science & Engineering: Page also gives a personal address, udit.c@smit.smu.edu.in, beside the HOD address.
+- Department of Electrical & Electronics Engineering: The same page lists Dr. Amit Kumar Singh as 'Professor & HOD' in the faculty section, and Ansari's profile says Ansari was HOD until June 2025, so the contact block may be out of date.
+- Department of Mechanical Engineering: The same page's faculty list gives Dr. Manish Kumar Roy as 'Associate Professor & HOD', so the current head is unclear.
+- Department of Chemistry: Same page lists Prof. (Dr.) Nayan Kamal Bhattacharyya as 'Professor & Head, Department of Chemistry, 31 May 2021 - Present' in that person's experience entry, so the current head is unclear.
+- Department of Mathematics: Same page's faculty section lists Dr Archit Ajay Yajnik as 'Addtional Professor & HOD', so the current head is unclear.
+- Department of Physics: Address uses smu.edu.in, unlike the other departments' smit.smu.edu.in addresses.
+- Department of Physical Education & Sports: Listed as 'HoD (In charge)'; the email sits in a contact block titled Convenor & Sr. Sports Officer and is a personal address.
+- Department of Psychology: Page names no head; its only contact block is the Physical Education convenor's.
+- Pages used: https://www.smu.edu.in/smit/dept-of-Artificial-intelligence-and-Data-science.php , https://www.smu.edu.in/smit/dept-of-Electronics-communication-engineering.php , https://www.smu.edu.in/smit/dept-of-chemistry.php
+
+## Band 201-300: Silicon University, Odisha, Bhubaneswar (gaps)
+Official site: https://silicon.ac.in/
+
+- No head email for 1 of 7: Integrated Healthcare Technology.
+- Find the Integrated Healthcare Technology head by hand.
+- Integrated Healthcare Technology: Department page and its linked 'Know Your Faculty' page name no head.
+- Pages used: https://silicon.ac.in/bbsr-home/department-of-basic-sciences-humanities/ , https://silicon.ac.in/bbsr-home/department-of-computer-applications/ , https://silicon.ac.in/bbsr-home/department-of-computer-science-engineering
+
 ## Band 151-200: Sona College of Technology (gaps)
 Official site: https://www.sonatech.ac.in
 
@@ -1582,6 +2361,34 @@ Official site: https://www.sonatech.ac.in
 - HOD emails missing for most departments; check each department's faculty page (e.g. sonatech.ac.in/<dept>/...faculty...) for the head.
 - Mechanical Engineering: Search listing titled Dr. D. SENTHIL KUMAR 'Professor / HOD' (senthilkumard@sonatech.ac.in), but the profile page itself does not state he is HOD, so not recorded.
 - Pages used: https://sonatech.ac.in/cse/sona-pg-faculty-cse.php
+
+## Band 201-300: Sree Vidyanikethan Engineering College (check)
+Official site: https://www.mbu.asia/school-of-engineering/
+
+- Computing departments (CSE, IT and related), which were part of the former SVEC, now sit in MBU's School of Computing; their heads were not collected.
+- Dept. Electronics and Communication Engineering; Dept. Electrical and Electronics Engineering; Dept. of Civil Engineering: Page belongs to Mohan Babu University, the successor of SVEC.
+- Dept. of Mechanical Engineering: Titled 'Program Head' rather than HOD; page belongs to Mohan Babu University.
+- Pages used: https://www.mbu.asia/dept-of-civil-engineering-2/ , https://www.mbu.asia/dept-of-electrical-and-electronics-engineering/ , https://www.mbu.asia/dept-of-electronics-and-communication-engineering/
+
+## Band 201-300: Sri Eshwar College of Engineering (gaps)
+Official site: https://sece.ac.in/
+
+- No head email for 7 of 12: Computer Science Engineering (Artificial Intelligence & Machine Learning), Artificial Intelligence & Data Science (AI&DS), Computer Science Engineering (Cybersecurity), Computer Science & Business Systems (CSBS), Computer & Communication Engineering (CCE), Electronics Engineering (VLSI Design and Technology), Science & Humanities (S&H).
+- Check the heads of AI&ML, AI&DS, Cybersecurity, CSBS, CCE, VLSI and S&H on their department pages. On every page read, the shown HoD address and its mailto link differ (the link goes to <dept>_support@sece.ac.in).
+- Computer Science and Engineering (CSE): The shown address's mailto link goes to cse_support@sece.ac.in.
+- Electronics & Communication Engineering (ECE): The shown address's mailto link goes to ece_support@sece.ac.in.
+- Electrical & Electronics Engineering (EEE): The shown address's mailto link goes to eee_suppport@sece.ac.in.
+- Information Technology (IT): The shown address's mailto link goes to it_support@sece.ac.in.
+- Mechanical Engineering (MECH): The shown address's mailto link goes to mech_support@sece.ac.in.
+- Pages used: https://sece.ac.in/department-computer-science-engineering-2/ , https://sece.ac.in/department-electrical-electronics-engineering/ , https://sece.ac.in/department-electronics-communication-engineering/
+
+## Band 201-300: Sri Manakula Vinayagar Engineering College (gaps)
+Official site: https://smvec.ac.in/
+
+- No head email for 19 of 19: Electrical and Electronics Engineering, Electronics and Communication Engineering, Computer Science Engineering, Information Technology, Instrumentation and Control Engineering, Mechanical Engineering, Civil Engineering, Biomedical Engineering, Mechatronics, Computer Science and Engineering and Business Systems (CSBS), Computer and Communication Engineering (CCE), Artificial Intelligence and Data Science (AI & DS), School of Architecture, Department of Management Studies, Master of Computer Applications (MCA), Mathematics, Physics, Chemistry, English.
+- Not revisited in retry 6 (time); HOD emails and the remaining heads still need a browser read of department pages.
+- Electrical and Electronics Engineering; Electronics and Communication Engineering; Computer Science Engineering; Mechanical Engineering: The HoD email on the page is hidden by Cloudflare email protection and could not be read.
+- Pages used: https://smvec.ac.in/department-of-computer-science-and-engineering/ , https://smvec.ac.in/department-of-electrical-and-electronics-engineering/ , https://smvec.ac.in/department-of-electronics-and-communication-engineering/
 
 ## Band 151-200: Sri Ramakrishna Engineering College (gaps)
 Official site: https://srec.ac.in
@@ -1613,6 +2420,69 @@ Official site: https://sairam.edu.in
 - CSE (AI & ML): Document writes the department as 'AIML'; named in the Equal Opportunity Cell table, January 2026.
 - MU: Listed as 'Professor &HOD Mech& Automation' in the grievance table, January 2026.
 - Pages used: https://sairam.edu.in/people/ , https://sairam.edu.in/wp-content/uploads/2026/02/SSEC-MD-Feb-2026.docx.pdf
+
+## Band 201-300: Sri Venkateswara College of Engineering (gaps)
+Official site: http://www.svce.ac.in/
+
+- No head email for 14 of 14: Chemistry, Mathematics, Physics, Automobile Engineering, Biotechnology, Chemical Engineering, Civil Engineering, Computer Science Engineering, Electrical & Electronics Engineering, Electronics & Communication Engineering, Humanities & Social Sciences, Information Technology, Mechanical Engineering, Marine Engineering.
+- No HOD emails found; heads named only in a 2024 document. The SVCE Contacts and Intercom Directory PDFs (robots-blocked for the fetcher) and the department People pages should be checked in a browser.
+- Automobile Engineering; Biotechnology; Chemical Engineering; Civil Engineering; Computer Science Engineering; Electrical & Electronics Engineering; Electronics & Communication Engineering; Information Technology; Mechanical Engineering; Marine Engineering: Head named only in the October 2024 Academic Council constitution, so may be out of date.
+- Pages used: https://svce.ac.in/wp-content/uploads/2024/10/Constitution-of-Academic-Council-Oct-2024.pdf
+
+## Band 201-300: Sri Venkateswara College of Engineering and Technology (gaps)
+Official site: https://svcetedu.org/
+
+- No head email for 11 of 18: Artificial Intelligence, AI & DS, CSE(AI&ML), CSE(IOT), CSE(DS), CSE(AI), CSE(CS), Computer Science and Business Systems (CSBS), Electronics & Communication Engineering, Master of Business Administration, Bachelor of Computer Applications.
+- Read the ECE HOD email on the ECE page by hand, and the HOD blocks for the CSE specialisations, AI, MBA and BCA pages.
+- AI & DS: Page names Mrs. S.KOKILA as HOD but its profile text says the department is headed by Dr. M. Lavanya; the only nearby email, hodcsm@svcetedu.org, sits under another faculty member.
+- Electronics & Communication Engineering: Email not found: the fetched page text (about 120,000 characters, read in full) and the contact-information page show no HOD email; the faculty table lists Dr. D.SRIHARI as Professor & Hod.
+- Mechanical Engineering: The same page's faculty table lists Dr. S. Arunsaco as Associate Professor while the profile and contact block say HOD & Professor.
+- Pages used: https://svcetedu.org/ai-ds-department , https://svcetedu.org/civil-department , https://svcetedu.org/cse-department
+
+## Band 201-300: Sri Venkateswara College of Engineering, Tirupati (gaps)
+Official site: https://svce.edu.in/
+
+- No head email for 12 of 12: Computer Science & Engineering, CSE - AI & ML, CSE - Data Science, CSE - Cyber Security, Information Technology, Electronics & Communication Engineering, Electrical & Electronics Engineering, Mechanical Engineering, Civil Engineering, Master of Business Administration, Master of Computer Applications, Science & Humanities.
+- No HOD names or emails published on department pages.
+- Computer Science & Engineering: Page shows only a 'HOD-CSE' heading with no name or email.
+- Electronics & Communication Engineering: Page shows only a 'HOD-ECE' heading with no name or email.
+
+## Band 201-300: Sri Venkateswara University (check)
+Official site: https://svuniversity.edu.in
+
+- ECE, Mechanical, Civil and Chemical heads come from HOD tabs with personal webmail; confirm official addresses if needed.
+- Computer Science and Engineering: HOD tab also lists a second, gmail address (svuvivek@gmail.com).
+- Electrical and Electronics Engineering: HOD tab also lists a gmail address (chandu.jinka@gmail.com).
+- Electronics and Communication Engineering; Civil Engineering: Named in the department page's HOD tab (checked in browser), which gives designation Professor but not the word Head; personal webmail address.
+- Mechanical Engineering: Named in the department page's HOD tab (checked in browser), which gives designation Professor but not the word Head; personal webmail address. A second address kdharmereddy@yahoo.co.in is also listed.
+- Chemical Engineering: Named in the department page's HOD tab (checked in browser), which gives designation Professor but not the word Head; personal webmail address. Bio elsewhere on the page calls this person an Assistant Professor.
+- Pages used: https://svuniversity.edu.in/departments_engg/chemical-engineering/ , https://svuniversity.edu.in/departments_engg/civil-engineering/ , https://svuniversity.edu.in/departments_engg/computer-science-and-engineering/
+
+## Band 201-300: St. Joseph's Institute of Technology (gaps)
+Official site: https://stjosephstechnology.ac.in/
+
+- No head email for 8 of 9: Computer Science and Engineering, CSE (Cyber Security), Electronics and Communication Engineering, Electrical and Electronics Engineering, Information Technology, Artificial Intelligence and Data Science, Science and Humanities, MBA.
+- HOD names only on faculty pages; only Mech has an HOD email (with a typo domain); CYS, AI&DS, S&H, MBA not checked.
+- Electrical and Electronics Engineering: Faculty page lists no head.
+- Mechanical Engineering: Domain is spelled 'stjosephstechnoloy' (missing g), likely a typo for the college domain; no head named.
+- Pages used: https://stjosephstechnology.ac.in/web/cse/teaching.php , https://stjosephstechnology.ac.in/web/ece/teaching.php , https://stjosephstechnology.ac.in/web/it/teaching.php
+
+## Band 201-300: St. Josephs College of Engineering (gaps)
+Official site: https://stjosephs.ac.in/
+
+- No head email for 6 of 6: Computer Science and Engineering, Electronics and Communication Engineering, Electrical and Electronics Engineering, Mechanical Engineering, Chemical Engineering, Mechatronics.
+- Names only; no HOD emails; full department list not confirmed (site timed out in browser).
+- Computer Science and Engineering: Read from a stored copy; live page timed out in browser.
+- Electronics and Communication Engineering; Mechanical Engineering; Chemical Engineering: Read from a stored copy.
+- Electrical and Electronics Engineering: Page shows the title 'Professor & Head' with no name.
+- Mechatronics: Department established 2024; no head named.
+- Pages used: https://stjosephs.ac.in/DW/CSE/index.html , https://stjosephs.ac.in/DW/Chemical/index.html , https://stjosephs.ac.in/DW/ECE/index.html
+
+## Band 201-300: Teerthanker Mahaveer University (gaps)
+Official site: https://www.tmu.ac.in/
+
+- No head email for 5 of 5: Computer Science and Engineering, Mechanical Engineering, Civil Engineering, Electrical Engineering, Electronics and Communication Engineering.
+- No department pages or HOD names found on the official site; CCSIT college page not checked.
 
 ## Band 151-200: Tezpur University (gaps)
 Official site: https://www.tezu.ernet.in
@@ -1667,6 +2537,15 @@ Official site: https://www.allduniv.ac.in
 - Biochemistry: The page also lists akpandey23@rediffmail.com.
 - Earth and planetary Science: The page also lists ssdasepsau@gmail.com.
 - Pages used: https://allduniv.ac.in/hod
+
+## Band 201-300: Uttaranchal University (gaps)
+Official site: https://uudoon.in/
+
+- No head email for 5 of 5: Computer Science and Engineering (Uttaranchal Institute of Technology), Civil Engineering, Aerospace Engineering, Mechanical Engineering, School of Applied & Life Sciences.
+- No HOD names or emails published; only directors named.
+- Computer Science and Engineering (Uttaranchal Institute of Technology): Dr. Sumit Chaudhary is named Professor & Director of the institute, not HOD of a department.
+- School of Applied & Life Sciences: Named as Director, School of Applied & Life Sciences on the governance page, not as HOD.
+- Pages used: https://www.uudoon.in/
 
 ## Band 151-200: Vallurupalli Nageswara Rao Vignana Jyothi Institute of Engineering and Technology (gaps)
 Official site: https://vnrvjiet.ac.in
@@ -1751,11 +2630,28 @@ Official site: https://vistas.ac.in
 - Department of Civil Engineering: Head is 'Assistant Professor & Head i/c'; No HOD email published; the page gives only the general vels@vistas.ac.in address.
 - Pages used: https://vistas.ac.in/school-of-engineering-technology/
 
+## Band 201-300: Vidya Jyothi Institute of Technology (gaps)
+Official site: https://vjit.edu.in/
+
+- No head email for 10 of 10: Computer Science and Engineering, Electronics and Communication Engineering, Electrical and Electronics Engineering, Information Technology, Mechanical Engineering, Civil Engineering, CSE (Data Science), CSE (AI & ML), MBA, Humanities & Sciences.
+- HOD names published; no HOD emails.
+- MBA; Humanities & Sciences: Not checked.
+- Pages used: https://vjit.edu.in/civil/ , https://vjit.edu.in/cse-aiml/ , https://vjit.edu.in/cse-ds/
+
 ## Band 151-200: Vignan Institute of Technology and Science (gaps)
 Official site: https://vignanits.ac.in
 
 - No head email for 12 of 12: CSE, CSE (AI & ML), CSE (Data Science), CSE (IT), AI & ML, AI & DS, EIE, ECE, EEE, Mechanical, Civil, BS&H.
 - No HOD names or emails read; department pages need a browser (cse.php refused the fetch).
+
+## Band 201-300: Vignan's Institute of Information Technology (gaps)
+Official site: https://vignaniit.edu.in/
+
+- No head email for 8 of 12: Civil Engineering, Information Technology, Electronics & Computer Engineering, CSE (Artificial Intelligence), CSE (Data Science), CSE (Cyber Security), Artificial Intelligence & Data Science, Basic Science & Humanities.
+- Not revisited in retry 6 (time); the 8 department cards other than CSE/ECE/EEE/ME still need a browser read.
+- Computer Science & Engineering; Electronics & Communication Engineering; Electrical & Electronics Engineering; Mechanical Engineering: Generic HOD address shown in the department's Contact Information block.
+- Civil Engineering; Information Technology; Electronics & Computer Engineering; CSE (Artificial Intelligence); CSE (Data Science); CSE (Cyber Security); Artificial Intelligence & Data Science; Basic Science & Humanities: Department page not read (each opens only by clicking a card in the JS site).
+- Pages used: https://vignaniit.edu.in/department/cse , https://vignaniit.edu.in/department/ece , https://vignaniit.edu.in/department/eee
 
 ## Band 101-150: Vishwakarma Institute of Technology (check)
 Official site: https://www.vit.edu
@@ -1776,6 +2672,14 @@ Official site: https://www.vtu.ac.in
 - Computer Science and Engineering: Name is written in Kannada on the page (Dr. S. A. Angadi); title is Chairperson; generic chair address.
 - Electronics and Communication Engineering: Name is written in Kannada on the page (Dr. Meghana Kulkarni); title is Chairperson.
 - Pages used: https://vtu.ac.in/%e0%b2%8e%e0%b2%b2%e0%b3%86%e0%b2%95%e0%b3%8d%e0%b2%9f%e0%b3%8d%e0%b2%b0%e0%b2%be%e0%b2%a8%e0%b2%bf%e0%b2%95%e0%b3%8d%e0%b2%b8%e0%b3%8d-%e0%b2%ae%e0%b2%a4%e0%b3%8d%e0%b2%a4%e0%b3%81-%e0%b2%95%e0%b2%ae/ , https://vtu.ac.in/%e0%b2%95%e0%b2%82%e0%b2%aa%e0%b3%8d%e0%b2%af%e0%b3%82%e0%b2%9f%e0%b2%b0%e0%b3%8d-%e0%b2%b8%e0%b2%be%e0%b2%af%e0%b2%bf%e0%b2%a8%e0%b3%8d%e0%b2%b8%e0%b3%8d-%e0%b2%ae%e0%b2%a4%e0%b3%8d%e0%b2%a4%e0%b3%81/
+
+## Band 201-300: Walchand College of Engineering, Sangli (gaps)
+Official site: https://walchandsangli.ac.in/
+
+- No head email for 11 of 11: Civil Engineering, Applied Mechanics, Mechanical Engineering, Electrical Engineering, Electronics Engineering, Computer Science and Engineering, Information Technology, Robotics and Automation, Artificial Intelligence and Machine Learning, Design, Humanities and Sciences.
+- No HOD emails published; names only.
+- Design: No HoD for Design listed on the Heads and Deans page.
+- Pages used: https://walchandsangli.ac.in/about/heads-and-deans/
 
 ## Band 151-200: Yeshwantrao Chavan College of Engineering (gaps)
 Official site: https://ycce.edu

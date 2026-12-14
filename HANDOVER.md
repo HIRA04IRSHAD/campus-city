@@ -38,7 +38,7 @@ Before starting it, check:
 8. **GitHub access trouble.** Pushes started failing with 403 "Claude doesn't have GitHub access". The owner reinstalled the Claude GitHub App (All repositories, read and write) and re-linked GitHub on claude.ai. After a few retries the push went through. If it happens again: reconnect at https://claude.ai/customize/connectors?auth_start=github&auth_start_force=1, check the app at https://github.com/apps/claude/installations/select_target, or start a new session.
 9. **Hand-off.** This file was written so work can continue in a new session.
 10. **All NIRF rankings and a picker (2026-12-13).** The owner asked for all rankings, a selector for which ranking to sort by, and as many universities as possible. All 16 NIRF 2025 lists were copied from nirfindia.org (read through a browser, since it blocks automated downloads) into `data/nirf-2025/`. `scripts/build-rankings.mjs` matches them to existing buildings and writes `data/rankings.json`; 210 matched and 426 institutions were added as new buildings in new districts. QS, THE and ARWU were not added because no free, consistent copy was reachable.
-11. **Departments and HOD emails, top 200 (2026-12-13).** The owner changed the earlier rule and asked for departments and HOD emails taken from colleges' official websites, starting with the top 50 of NIRF Engineering 2025, then the next 50, then the 50 colleges in the 101-150 band, then the 51 in the 151-200 band. The pages were read one by one with web fetch tools and the cloud browser (no scraper script in the repo). 194 of the 201 colleges gave data: 2,133 departments, 1,124 with a head's email, each with a source link. The owner asked for a separate list of colleges with missing or doubtful data to fix by hand at the end, kept up to date with every batch: `data/departments-review.md`.
+11. **Departments and HOD emails, top 300 (2026-12-13 and 14).** The owner changed the earlier rule and asked for departments and HOD emails taken from colleges' official websites, starting with the top 50 of NIRF Engineering 2025, then the next 50, then the 50 colleges in the 101-150 band, then the 51 in the 151-200 band, then the 99 in the 201-300 band. The pages were read one by one with web fetch tools and the cloud browser (no scraper script in the repo). 287 of the 300 colleges gave data: 3,037 departments, 1,407 with a head's email, each with a source link. The owner asked for a separate list of colleges with missing or doubtful data to fix by hand at the end, kept up to date with every batch: `data/departments-review.md`.
 
 ## GitHub access
 
@@ -58,7 +58,7 @@ Pushing works again as of 2026-12-13. The site is served from `main`. A session 
 | `index.html`, `app.js`, `style.css` | The site. Three.js 0.170 from jsDelivr via importmap. |
 | `data/institutes.json` | 734 colleges. Built by `scripts/fetch-institutes.mjs` from Wikipedia ranking infoboxes (NIRF) and Wikidata (website, location, logo). |
 | `data/submissions.json` | Approved community entries, merged by name at load time. Approve by pasting the issue's JSON here. |
-| `data/departments.json` | Departments and head (HOD) names and emails for 194 of the top 201 NIRF Engineering 2025 colleges (ranks 1 to 100 and the 101-150 and 151-200 bands), read from each college's own site on 2026-12-13, with a source link per entry (format in README). |
+| `data/departments.json` | Departments and head (HOD) names and emails for 287 of the 300 colleges in NIRF Engineering 2025 (ranks 1 to 100 and the 101-150, 151-200 and 201-300 bands), read from each college's own site on 2026-12-13 and 14 (each college's date is in `checkedAt`), with a source link per entry (format in README). |
 | `data/departments-review.md` | Colleges with missing or doubtful department data, to fix by hand. **Keep it up to date with every new batch** (owner's request); the owner will fill it in at the end. |
 | `scripts/fetch-institutes.mjs` | Rebuilds `institutes.json`. Needs Wikipedia and Wikidata access. |
 | `data/nirf-2025/` | The 16 official NIRF 2025 lists as text, plus `aliases.json` (hand-checked NIRF name to building name). |
@@ -80,7 +80,7 @@ Run the site locally with `python -m http.server 5173` in the repo folder.
 
 The owner first had a scraper removed ("do not add a scraper back"). On 2026-12-13 the owner changed this and asked for departments and HOD emails taken from colleges' official websites, in batches of 50 by NIRF Engineering 2025 rank. That is now allowed. The pages were read with web fetch tools and the cloud browser and checked word for word; no scraper script is kept in the repo.
 
-What `data/departments.json` holds now (read 2026-12-13): ranks 1 to 100 and the 101-150 and 151-200 bands, 194 colleges with data, 2,133 departments, 1,124 with a head's email, each with the page it was published on.
+What `data/departments.json` holds now (read 2026-12-13 and 14): all 300 NIRF Engineering 2025 colleges, 287 with data, 3,037 departments, 1,407 with a head's email, each with the page it was published on.
 - Only what the official page states. Fields are left empty rather than guessed. Emails written as `x[at]y[dot]in` or as a handle plus a stated domain were written out in full. Where a page gives a head two addresses (a role mailbox and a personal one), both are kept, comma-separated.
 - Some colleges are organised into schools with Deans or Chairs (VIT, SASTRA, KIIT, LPU, Manipal Institute of Technology, Chitkara: Dean; IIT Mandi: Chair; AMU: Chairperson). Those entries carry `headTitle` and the card shows that word instead of HOD. IIIT Hyderabad has research centres, which are listed instead.
 - Deliberately left out: Amrita ECE's general department address, BITS Pilani Mechanical's email (it does not belong to the named head), Kalasalingam's head names (only in a 2022 document).
@@ -95,7 +95,7 @@ Site side: a college with entries shows "Depts: N listed, M with HOD email" on h
 
 ## Open items, in rough priority
 
-1. Departments and HOD emails for colleges beyond the top 200 (the 201-300 band, 99 colleges, same method), adding to `data/departments-review.md` each time. The owner fills the review list at the end.
+1. Departments and HOD emails for colleges outside the NIRF Engineering list (same method), adding to `data/departments-review.md` each time. The owner fills the review list at the end.
 2. **QS / THE / ARWU ranks.** Not added. Wikipedia infoboxes carry them only per institute, with mixed years, and Wikipedia was not reachable from the cloud session in bulk. If a free, consistent list is found, add it as another entry in `rankings.json` and it will appear in the picker.
 3. Add websites, coordinates and govt/private type for the 426 NIRF-only buildings, and check the few possible duplicates noted in the README.
 4. Real opening hours, from institute submissions.

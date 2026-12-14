@@ -9,7 +9,7 @@ Districts: **IITs** (downtown), **NITs**, **IIITs & IISERs**, **State & Govt col
 - **Ranking picker**: choose any of the 16 NIRF 2025 lists (Engineering, Overall, Universities, Research, Innovation, State public universities, Management, Medical, Dental, Pharmacy, Law, Architecture, Agriculture, SDG, Open universities, Skill universities) or the older Wikipedia NIRF Engineering ranks. The city re-sorts so the best ranked stand tallest in the middle of each district, and the panel lists every ranked institution in order (click one to fly to it). Tick "Show only institutions in this ranking" to hide the rest.
 - **Height** = rank in the chosen list (log scale; red beacon = top of the list). Short grey towers are not ranked in that list. NIRF publishes exact ranks at the top and bands (for example 101-150) further down; a band is shown as the band and sorts at its midpoint.
 - **Lit windows** = open right now (IST). Hours are typical office hours (Mon–Fri 09:00–17:30) unless an institute submits its own.
-- **Hover** shows the contact card. **Click** opens the website, or, for the top 200 NIRF Engineering colleges, pins the card with each department and its head's email. On phones, tap shows the card with a "Visit website" button.
+- **Hover** shows the contact card. **Click** opens the website, or, for the 300 NIRF Engineering colleges, pins the card with each department and its head's email. On phones, tap shows the card with a "Visit website" button.
 - **Search** flies to an institute. **Filters** toggle districts or show only what's open.
 
 ## Run locally
@@ -48,7 +48,7 @@ Known gaps: only colleges with a Wikipedia article are included, so many small p
 
 ## Departments and HOD emails (`data/departments.json`)
 
-Departments and their heads for 194 of the top 201 colleges in NIRF Engineering 2025 (ranks 1 to 100 and the 101-150 and 151-200 bands), read from each college's own website on 2026-12-13: 2,133 departments, 1,124 with the head's email. Every entry links to the page it was published on, and nothing was guessed: if a page didn't name a head or give an email, the field is empty. Colleges run by schools show the head as Dean, Director, Chair, Chairperson or Program Chair, as the college's own page titles them. Colleges with missing or doubtful entries are listed in `data/departments-review.md` for checking by hand.
+Departments and their heads for 287 of the 300 colleges in NIRF Engineering 2025, read from each college's own website on 2026-12-13 and 14: 3,037 departments, 1,407 with the head's email. Every entry links to the page it was published on, and nothing was guessed: if a page didn't name a head or give an email, the field is empty. Colleges run by schools show the head as Dean, Director, Chair, Chairperson or Program Chair, as the college's own page titles them. Colleges with missing or doubtful entries are listed in `data/departments-review.md` for checking by hand.
 
 Entries are keyed by building id: `{"institutes": {"Q858662": {"checkedAt": "YYYY-MM-DD", "headTitle": "HOD (optional, e.g. Dean)", "departments": [{"name": "...", "url": "...", "hod": {"name": "...", "email": "...", "source": "page the name or email is published on"}}]}}}`. `name` and `email` are each optional; `email` can hold two addresses separated by a comma.
 
